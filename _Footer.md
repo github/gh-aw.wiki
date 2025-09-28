@@ -1,2 +1,1 @@
----
-this is a footer.
+Content may be AI generated.
