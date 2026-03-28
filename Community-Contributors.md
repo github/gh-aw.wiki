@@ -1,8 +1,22 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (252 resolved as of 2026-03-27).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (255 resolved as of 2026-03-28).
 
-## Recent Additions (2026-03-27)
+## Recent Additions (2026-03-28)
+
+### @bryanchen-d
+
+- [#23265](https://github.com/github/gh-aw/issues/23265) Agent fails with "Failed to get response from the AI model; retried 5 times" after noop safe-output — 2026-03-28 — direct issue
+
+### @eaftan
+
+- [#18412](https://github.com/github/gh-aw/issues/18412) User feedback: Actions run page should link to .md file instead of .lock.yml — 2026-03-28 — direct issue
+
+### @strawgate
+
+- [#19982](https://github.com/github/gh-aw/issues/19982) safe-outputs: preserve merge/rebase commit history in code-push flow — 2026-03-27 — direct issue
+
+## Previous Additions (2026-03-27)
 
 ### @deyaaeldeen
 
