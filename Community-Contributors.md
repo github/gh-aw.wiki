@@ -1,8 +1,18 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (255 resolved as of 2026-03-28).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (257 resolved as of 2026-03-29).
 
-## Recent Additions (2026-03-28)
+## Recent Additions (2026-03-29)
+
+### @eaftan
+
+- [#23257](https://github.com/github/gh-aw/issues/23257) bug: missing-tool and missing-data have surprising create-issue behavior depending on implicit vs explicit enablement — 2026-03-28 — direct issue
+
+### @look
+
+- [#23258](https://github.com/github/gh-aw/issues/23258) missing-tool: workflow completes successfully when MCP script tools fail — 2026-03-28 — direct issue
+
+## Previous Additions (2026-03-28)
 
 ### @bryanchen-d
 
@@ -15,8 +25,6 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 ### @strawgate
 
 - [#19982](https://github.com/github/gh-aw/issues/19982) safe-outputs: preserve merge/rebase commit history in code-push flow — 2026-03-27 — direct issue
-
-## Previous Additions (2026-03-27)
 
 ### @deyaaeldeen
 
