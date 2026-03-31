@@ -1,8 +1,42 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (257 resolved as of 2026-03-29).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (268 resolved as of 2026-03-31).
 
-## Recent Additions (2026-03-29)
+## Recent Additions (2026-03-31)
+
+### @bbonafed
+
+- [#23566](https://github.com/github/gh-aw/issues/23566) Feature Request: GitHub OIDC token support for custom HTTP MCP server authentication — 2026-03-31 — direct issue
+
+### @dholmes
+
+- [#23578](https://github.com/github/gh-aw/issues/23578) Can not fetch members from org when using an app token — 2026-03-31 — direct issue
+
+### @grahame-white
+
+- [#23643](https://github.com/github/gh-aw/issues/23643) defect: YAML indentation bug in compiler causes job permissions block to be mis-indented — 2026-03-31 — direct issue
+- [#23093](https://github.com/github/gh-aw/issues/23093) BUG: 'GH_HOST' set with GITHUB_OUTPUT (not env or env-threaded), breaking Process Safe Outputs on GHES — 2026-03-31 — direct issue
+
+### @j-srodka
+
+- [#23485](https://github.com/github/gh-aw/issues/23485) Generated jobs lack a compile-stable runner override/inheritance mechanism — 2026-03-30 — direct issue
+- [#23484](https://github.com/github/gh-aw/issues/23484) Compiled <safe-output-tools> can omit custom safe-output tools/jobs — 2026-03-29 — direct issue
+- [#23483](https://github.com/github/gh-aw/issues/23483) Custom safe-output jobs cannot declare needs / ordering relative to generated jobs — 2026-03-29 — direct issue
+- [#23482](https://github.com/github/gh-aw/issues/23482) Compiler-generated repo-memory push concurrency is broader than the actual write surface — 2026-03-30 — direct issue
+
+### @jaroslawgajewski
+
+- [#23558](https://github.com/github/gh-aw/issues/23558) push_repo_memory fails with sparse-checkout error on first run when creating orphan branch — 2026-03-30 — direct issue
+
+### @pholleran
+
+- [#23572](https://github.com/github/gh-aw/issues/23572) Lock file generator drops permissions on agent job and omits them on detection job — 2026-03-30 — direct issue
+
+### @PureWeen
+
+- [#23567](https://github.com/github/gh-aw/issues/23567) `roles: [read]` documented as available but rejected by compiler — 2026-03-30 — direct issue
+
+## Previous Additions (2026-03-29)
 
 ### @eaftan
 
