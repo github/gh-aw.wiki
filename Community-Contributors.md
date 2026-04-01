@@ -1,8 +1,27 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (268 resolved as of 2026-03-31).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (273 resolved as of 2026-04-01).
 
-## Recent Additions (2026-03-31)
+## Recent Additions (2026-04-01)
+
+### @deyaaeldeen
+
+- [#23198](https://github.com/github/gh-aw/issues/23198) Feature: allow restricting Copilot CLI built-in tools via frontmatter — 2026-04-01 — direct issue
+
+### @jaroslawgajewski
+
+- [#23779](https://github.com/github/gh-aw/issues/23779) "Check workflow file timestamps" step fails with ERR_CONFIG when workflow runs cross-repo via org rulesets — 2026-04-01 — direct issue
+
+### @johnpreed
+
+- [#23777](https://github.com/github/gh-aw/issues/23777) `gh aw update` rewrites local `imports:` to cross-repo paths that fail at runtime — 2026-04-01 — direct issue
+- [#23212](https://github.com/github/gh-aw/issues/23212) gh aw add rewrites {{#import shared/X.md}} with incorrect cross-repo path (resolves from repo root instead of .github/workflows/) — 2026-04-01 — direct issue
+
+### @strawgate
+
+- [#23768](https://github.com/github/gh-aw/issues/23768) Compiled \<safe-output-tools\> prompt inlines ${{ }} expressions, re-triggering expression-size limit — 2026-04-01 — direct issue
+
+## Previous Additions (2026-03-31)
 
 ### @bbonafed
 
