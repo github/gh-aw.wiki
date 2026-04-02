@@ -1,12 +1,38 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (273 resolved as of 2026-04-01).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (291 resolved as of 2026-04-02).
 
-## Recent Additions (2026-04-01)
+## Recent Additions (2026-04-02)
+
+### @corygehr
+
+- [#23944](https://github.com/github/gh-aw/issues/23944) [Issue] add-comment for Discussion doesn't allow for replies to a threaded comment reply — 2026-04-02 — direct issue
+
+### @dsyme
+
+- [#23936](https://github.com/github/gh-aw/issues/23936) Invalide temporary ID should probably not fail PR creation — 2026-04-02 — direct issue
+
+### @szabta89
+
+- [#24037](https://github.com/github/gh-aw/issues/24037) Conclusion job concurrency is static per workflow and cannot be customized — 2026-04-02 — direct issue
+
+## Previous Additions (2026-04-01)
+
+### @ajfeldman6
+
+- [#23924](https://github.com/github/gh-aw/issues/23924) Error: "Failed to add workflow" during Quick Start Guide for creating an agentic workflow — 2026-04-01 — direct issue
+
+### @corygehr
+
+- [#23753](https://github.com/github/gh-aw/issues/23753) Request: Allow commenting, editing posts within a Discussion — 2026-04-01 — direct issue
 
 ### @deyaaeldeen
 
 - [#23198](https://github.com/github/gh-aw/issues/23198) Feature: allow restricting Copilot CLI built-in tools via frontmatter — 2026-04-01 — direct issue
+
+### @ericstj
+
+- [#23766](https://github.com/github/gh-aw/issues/23766) Feature request: allow for templating of steps — 2026-04-01 — direct issue
 
 ### @jaroslawgajewski
 
@@ -17,11 +43,23 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 - [#23777](https://github.com/github/gh-aw/issues/23777) `gh aw update` rewrites local `imports:` to cross-repo paths that fail at runtime — 2026-04-01 — direct issue
 - [#23212](https://github.com/github/gh-aw/issues/23212) gh aw add rewrites {{#import shared/X.md}} with incorrect cross-repo path (resolves from repo root instead of .github/workflows/) — 2026-04-01 — direct issue
 
+### @kbreit-insight
+
+- [#23725](https://github.com/github/gh-aw/issues/23725) create-code-scanning-alert safe-output doesn't seem to work as it should — 2026-04-01 — direct issue
+
 ### @strawgate
 
 - [#23768](https://github.com/github/gh-aw/issues/23768) Compiled \<safe-output-tools\> prompt inlines ${{ }} expressions, re-triggering expression-size limit — 2026-04-01 — direct issue
 
+### @yskopets
+
+- [#23914](https://github.com/github/gh-aw/issues/23914) add_labels.cjs only fetches first page of labels (pagination bug) — 2026-04-01 — direct issue
+
 ## Previous Additions (2026-03-31)
+
+### @abillingsley
+
+- [#23736](https://github.com/github/gh-aw/issues/23736) Make `create-pull-request` auto-close issue behavior configurable — 2026-03-31 — direct issue
 
 ### @bbonafed
 
@@ -54,6 +92,22 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 ### @PureWeen
 
 - [#23567](https://github.com/github/gh-aw/issues/23567) `roles: [read]` documented as available but rejected by compiler — 2026-03-30 — direct issue
+
+### @Rubyj
+
+- [#21432](https://github.com/github/gh-aw/issues/21432) MCP safe-output tools not accessible to Codex in AWF chroot on self-hosted runners (file permission issue) — 2026-03-31 — direct issue
+
+### @srgibbs99
+
+- [#22939](https://github.com/github/gh-aw/issues/22939) BUG: AWF agent cannot reach Postgres started via `services:` — 2026-03-31 — direct issue
+
+### @strawgate
+
+- [#21144](https://github.com/github/gh-aw/issues/21144) AWF agent PATH misses GITHUB_PATH additions — 2026-03-31 — direct issue
+
+### @Henry-Shan
+
+- [#23461](https://github.com/github/gh-aw/issues/23461) gh pr checkout fails when GH_HOST points at a local proxy host while git remotes use the real GitHub host — 2026-03-31 — direct issue
 
 ## Previous Additions (2026-03-29)
 
