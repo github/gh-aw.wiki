@@ -1,8 +1,35 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (291 resolved as of 2026-04-02).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (298 resolved as of 2026-04-03).
 
-## Recent Additions (2026-04-02)
+## Recent Additions (2026-04-03)
+
+### @ferryhinardi
+
+- [#24128](https://github.com/github/gh-aw/issues/24128) Threat detection compile path ignores workflow network.allowed domains — 2026-04-03 — direct issue
+
+### @jaroslawgajewski
+
+- [#24036](https://github.com/github/gh-aw/issues/24036) Lock file integrity check should resolve the lock file from the reusable workflow source repository — 2026-04-02 — direct issue
+
+### @salekseev
+
+- [#24135](https://github.com/github/gh-aw/issues/24135) Support expression-based safe-outputs github-token from auth job outputs — 2026-04-03 — direct issue
+
+### @strawgate
+
+- [#24199](https://github.com/github/gh-aw/issues/24199) Remote workflow_call appears broken — 2026-04-03 — direct issue
+- [#23935](https://github.com/github/gh-aw/issues/23935) Integrity check fails for cross-repo workflow_call: GITHUB_WORKFLOW_REF points to caller, not callee — 2026-04-03 — direct issue
+
+### @virenpepper
+
+- [#23765](https://github.com/github/gh-aw/issues/23765) engine: claude — squid proxy rejects chroot localhost connections (transaction-end-before-headers) — 2026-04-02 — direct issue
+
+### @yaananth
+
+- [#24125](https://github.com/github/gh-aw/issues/24125) Safe outputs MCP server returns success but outputs.jsonl is empty (v0.65.5) — 2026-04-02 — direct issue
+
+## Previous Additions (2026-04-02)
 
 ### @corygehr
 
