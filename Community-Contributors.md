@@ -1,8 +1,62 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (298 resolved as of 2026-04-03).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (316 resolved as of 2026-04-04).
 
-## Recent Additions (2026-04-03)
+## Recent Additions (2026-04-04)
+
+### @bbonafed
+
+- [#23724](https://github.com/github/gh-aw/issues/23724)
+
+### @Esomoire-consultancy-Company
+
+- [#20207](https://github.com/github/gh-aw/issues/20207)
+
+### @glitch-ux
+
+- [#24403](https://github.com/github/gh-aw/issues/24403)
+
+### @grahame-white
+
+- [#23092](https://github.com/github/gh-aw/issues/23092)
+
+### @johnwilliams-12
+
+- [#20508](https://github.com/github/gh-aw/issues/20508)
+
+### @microsasa
+
+- [#20833](https://github.com/github/gh-aw/issues/20833)
+
+### @Rubyj
+
+- [#20283](https://github.com/github/gh-aw/issues/20283)
+
+### @strawgate
+
+- [#24422](https://github.com/github/gh-aw/issues/24422)
+
+### @tomasmed
+
+- [#20157](https://github.com/github/gh-aw/issues/20157)
+
+## Previous Additions (2026-04-03)
+
+### @adamhenson
+
+- [#24282](https://github.com/github/gh-aw/issues/24282)
+
+### @bbonafed
+
+- [#24323](https://github.com/github/gh-aw/issues/24323)
+
+### @chrisfregly
+
+- [#23963](https://github.com/github/gh-aw/issues/23963)
+
+### @corygehr
+
+- [#24355](https://github.com/github/gh-aw/issues/24355)
 
 ### @ferryhinardi
 
@@ -10,7 +64,18 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 ### @jaroslawgajewski
 
+- [#24372](https://github.com/github/gh-aw/issues/24372)
+- [#24371](https://github.com/github/gh-aw/issues/24371)
+- [#24259](https://github.com/github/gh-aw/issues/24259)
 - [#24036](https://github.com/github/gh-aw/issues/24036) Lock file integrity check should resolve the lock file from the reusable workflow source repository — 2026-04-02 — direct issue
+
+### @jeffhandley
+
+- [#24384](https://github.com/github/gh-aw/issues/24384)
+
+### @kbreit-insight
+
+- [#23940](https://github.com/github/gh-aw/issues/23940)
 
 ### @salekseev
 
