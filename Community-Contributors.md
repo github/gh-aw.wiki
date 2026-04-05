@@ -1,8 +1,26 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (316 resolved as of 2026-04-04).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (320 resolved as of 2026-04-05).
 
-## Recent Additions (2026-04-04)
+## Recent Additions (2026-04-05)
+
+### @jaroslawgajewski
+
+- [#24373](https://github.com/github/gh-aw/issues/24373) feat: OTLP trace export from agent runtime — 2026-04-05 — direct issue
+
+### @MattSkala
+
+- [#24567](https://github.com/github/gh-aw/issues/24567) Invalid tavily MCP search link and config in docs — 2026-04-05 — direct issue
+
+### @straub
+
+- [#24569](https://github.com/github/gh-aw/issues/24569) Bug: `github_mcp_app_token` activation output silently skipped — regression introduced in #24251 — 2026-04-05 — direct issue
+
+### @yskopets
+
+- [#24573](https://github.com/github/gh-aw/issues/24573) Bug: duplicate 'Generate GitHub App token' step in activation job when checkout + tools.github used with top-level github-app — 2026-04-05 — direct issue
+
+## Previous Additions (2026-04-04)
 
 ### @bbonafed
 
@@ -201,35 +219,6 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 - [#23461](https://github.com/github/gh-aw/issues/23461) gh pr checkout fails when GH_HOST points at a local proxy host while git remotes use the real GitHub host — 2026-03-31 — direct issue
 
-## Previous Additions (2026-03-29)
+## Previous Additions (2026-03-29 and earlier)
 
-### @eaftan
-
-- [#23257](https://github.com/github/gh-aw/issues/23257) bug: missing-tool and missing-data have surprising create-issue behavior depending on implicit vs explicit enablement — 2026-03-28 — direct issue
-
-### @look
-
-- [#23258](https://github.com/github/gh-aw/issues/23258) missing-tool: workflow completes successfully when MCP script tools fail — 2026-03-28 — direct issue
-
-## Previous Additions (2026-03-28)
-
-### @bryanchen-d
-
-- [#23265](https://github.com/github/gh-aw/issues/23265) Agent fails with "Failed to get response from the AI model; retried 5 times" after noop safe-output — 2026-03-28 — direct issue
-
-### @eaftan
-
-- [#18412](https://github.com/github/gh-aw/issues/18412) User feedback: Actions run page should link to .md file instead of .lock.yml — 2026-03-28 — direct issue
-
-### @strawgate
-
-- [#19982](https://github.com/github/gh-aw/issues/19982) safe-outputs: preserve merge/rebase commit history in code-push flow — 2026-03-27 — direct issue
-
-### @deyaaeldeen
-
-- [#23024](https://github.com/github/gh-aw/issues/23024) push_repo_memory fails with ENOBUFS on large repos after disabling sparse checkout — 2026-03-26 — direct issue
-
-### @grahame-white
-
-- [#23088](https://github.com/github/gh-aw/issues/23088) BUG: 'setup-cli' action referenced by mutable tag instead of commit SHA in maintenance workflow — 2026-03-26 — direct issue
-- [#23083](https://github.com/github/gh-aw/issues/23083) Agentic Plan: Improve gh aw upgrade warning for github/gh-aw-actions/setup when no GitHub Releases exist — 2026-03-26 — direct issue
+See README.md for full history of all attributed community contributions.
