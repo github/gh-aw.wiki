@@ -1,6 +1,22 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (320 resolved as of 2026-04-05).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (325 resolved as of 2026-04-06).
+
+## Recent Additions (2026-04-06)
+
+### @bbonafed
+
+- [#23900](https://github.com/github/gh-aw/issues/23900) Fix: Flexible import path resolution and cross-repo agent imports — 2026-04-06 — direct issue
+
+### @dagecko
+
+- [#24743](https://github.com/github/gh-aw/issues/24743) CI/CD Security Hardening: Extract tokens and secrets from run blocks into env mappings — 2026-04-06 — direct issue
+
+### @samuelkahessay
+
+- [#24756](https://github.com/github/gh-aw/issues/24756) gh-aw treats a comment-based review verdict as successful even when the agent only reported tool failures — 2026-04-06 — direct issue
+- [#24755](https://github.com/github/gh-aw/issues/24755) bot-gated PR review runs can disappear with no review check or surfaced skip reason — 2026-04-06 — direct issue
+- [#24754](https://github.com/github/gh-aw/issues/24754) gh-aw MCP server exposes 8 CLI tools but not `checks`, forcing review workflows to shell out to `gh aw checks` — 2026-04-05 — direct issue
 
 ## Recent Additions (2026-04-05)
 
