@@ -1,6 +1,25 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (325 resolved as of 2026-04-06).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (330 resolved as of 2026-04-07).
+
+## Recent Additions (2026-04-07)
+
+### @bbonafed
+
+- [#24918](https://github.com/github/gh-aw/issues/24918) Cross-repo workflow_call: hash check fails because github.workflow_ref and GITHUB_EVENT_NAME resolve to caller, not callee — 2026-04-07 — direct issue
+- [#24896](https://github.com/github/gh-aw/issues/24896) Runtime import resolver does not handle repo-root-absolute paths (leading /) — 2026-04-07 — direct issue
+
+### @seangibeault
+
+- [#24905](https://github.com/github/gh-aw/issues/24905) Feature: support `assignees` on `create-pull-request` for `protected-files: fallback-to-issue` — 2026-04-07 — direct issue
+
+### @wtgodbe
+
+- [#24921](https://github.com/github/gh-aw/issues/24921) Agent denied network access via curl to explicitly allowed domains; sometimes gives up entirely — 2026-04-07 — direct issue
+
+### @yskopets
+
+- [#24897](https://github.com/github/gh-aw/issues/24897) Cross-repo checkout fails: GitHub Actions suppresses checkout_app_token_0 job output as secret — 2026-04-07 — direct issue
 
 ## Recent Additions (2026-04-06)
 
@@ -18,65 +37,9 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 - [#24755](https://github.com/github/gh-aw/issues/24755) bot-gated PR review runs can disappear with no review check or surfaced skip reason — 2026-04-06 — direct issue
 - [#24754](https://github.com/github/gh-aw/issues/24754) gh-aw MCP server exposes 8 CLI tools but not `checks`, forcing review workflows to shell out to `gh aw checks` — 2026-04-05 — direct issue
 
-## Recent Additions (2026-04-05)
+## Previous Additions (2026-04-05 and earlier)
 
-### @jaroslawgajewski
-
-- [#24373](https://github.com/github/gh-aw/issues/24373) feat: OTLP trace export from agent runtime — 2026-04-05 — direct issue
-
-### @MattSkala
-
-- [#24567](https://github.com/github/gh-aw/issues/24567) Invalid tavily MCP search link and config in docs — 2026-04-05 — direct issue
-
-### @straub
-
-- [#24569](https://github.com/github/gh-aw/issues/24569) Bug: `github_mcp_app_token` activation output silently skipped — regression introduced in #24251 — 2026-04-05 — direct issue
-
-### @yskopets
-
-- [#24573](https://github.com/github/gh-aw/issues/24573) Bug: duplicate 'Generate GitHub App token' step in activation job when checkout + tools.github used with top-level github-app — 2026-04-05 — direct issue
-
-## Previous Additions (2026-04-04)
-
-### @bbonafed
-
-- [#23724](https://github.com/github/gh-aw/issues/23724)
-
-### @Esomoire-consultancy-Company
-
-- [#20207](https://github.com/github/gh-aw/issues/20207)
-
-### @glitch-ux
-
-- [#24403](https://github.com/github/gh-aw/issues/24403)
-
-### @grahame-white
-
-- [#23092](https://github.com/github/gh-aw/issues/23092)
-
-### @johnwilliams-12
-
-- [#20508](https://github.com/github/gh-aw/issues/20508)
-
-### @microsasa
-
-- [#20833](https://github.com/github/gh-aw/issues/20833)
-
-### @Rubyj
-
-- [#20283](https://github.com/github/gh-aw/issues/20283)
-
-### @strawgate
-
-- [#24422](https://github.com/github/gh-aw/issues/24422)
-
-### @tomasmed
-
-- [#20157](https://github.com/github/gh-aw/issues/20157)
-
-## Previous Additions (2026-04-03)
-
-### @adamhenson
+See README.md for full history of all attributed community contributions.
 
 - [#24282](https://github.com/github/gh-aw/issues/24282)
 
