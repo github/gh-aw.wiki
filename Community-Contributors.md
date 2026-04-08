@@ -1,6 +1,16 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (330 resolved as of 2026-04-07).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (332 resolved as of 2026-04-08).
+
+## Recent Additions (2026-04-08)
+
+### @j-srodka
+
+- [#25199](https://github.com/github/gh-aw/issues/25199) Configurable or documented runs-on for generated agentics maintenance workflow (self-hosted fleets) — 2026-04-08 — direct issue
+
+### @salekseev
+
+- [#25122](https://github.com/github/gh-aw/issues/25122) checkout.token from custom jobs: fails at runtime when token-minting action masks output — 2026-04-08 — direct issue
 
 ## Recent Additions (2026-04-07)
 
@@ -39,7 +49,7 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 ## Previous Additions (2026-04-05 and earlier)
 
-See README.md for full history of all attributed community contributions.
+See README.md for full history.
 
 - [#24282](https://github.com/github/gh-aw/issues/24282)
 
@@ -200,4 +210,4 @@ See README.md for full history of all attributed community contributions.
 
 ## Previous Additions (2026-03-29 and earlier)
 
-See README.md for full history of all attributed community contributions.
+See README.md for full history.
