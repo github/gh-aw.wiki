@@ -1,6 +1,68 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (332 resolved as of 2026-04-08).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (352 resolved as of 2026-04-11).
+
+## Recent Additions (2026-04-11)
+
+### @benvillalobos
+
+- [#25717](https://github.com/github/gh-aw/issues/25717) — 2026-04-11 — direct issue
+
+### @bryanchen-d
+
+- [#25719](https://github.com/github/gh-aw/issues/25719) — 2026-04-11 — direct issue
+
+## Recent Additions (2026-04-10)
+
+### @adamhenson
+
+- [#25345](https://github.com/github/gh-aw/issues/25345) — 2026-04-10 — direct issue
+
+### @bbonafed
+
+- [#25224](https://github.com/github/gh-aw/issues/25224) — 2026-04-10 — direct issue
+
+### @corygehr
+
+- [#25680](https://github.com/github/gh-aw/issues/25680) — 2026-04-10 — direct issue
+
+### @dbudym-cs
+
+- [#22913](https://github.com/github/gh-aw/issues/22913) — 2026-04-10 — direct issue
+
+### @deyaaeldeen
+
+- [#25573](https://github.com/github/gh-aw/issues/25573) — 2026-04-10 — direct issue
+
+### @drehelis
+
+- [#25304](https://github.com/github/gh-aw/issues/25304) — 2026-04-10 — direct issue
+
+### @IEvangelist
+
+- [#25467](https://github.com/github/gh-aw/issues/25467) — 2026-04-10 — direct issue
+
+### @johnpreed
+
+- [#25687](https://github.com/github/gh-aw/issues/25687) — 2026-04-10 — direct issue
+
+### @Mossaka
+
+- [#21644](https://github.com/github/gh-aw/issues/21644) — 2026-04-10 — direct issue
+
+### @salekseev
+
+- [#25137](https://github.com/github/gh-aw/issues/25137) — 2026-04-10 — direct issue
+
+## Recent Additions (2026-04-09)
+
+### @chrisfregly
+
+- [#25349](https://github.com/github/gh-aw/issues/25349) — 2026-04-09 — direct issue
+
+### @JanKrivanek
+
+- [#25439](https://github.com/github/gh-aw/issues/25439) — 2026-04-09 — direct issue
 
 ## Recent Additions (2026-04-08)
 
@@ -8,9 +70,27 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 - [#25199](https://github.com/github/gh-aw/issues/25199) Configurable or documented runs-on for generated agentics maintenance workflow (self-hosted fleets) — 2026-04-08 — direct issue
 
+### @bryanknox
+
+- [#25351](https://github.com/github/gh-aw/issues/25351) — 2026-04-08 — direct issue
+
+### @deyaaeldeen
+
+- [#25359](https://github.com/github/gh-aw/issues/25359) — 2026-04-08 — direct issue
+
+### @pholleran
+
+- [#25313](https://github.com/github/gh-aw/issues/25313) — 2026-04-08 — direct issue
+
 ### @salekseev
 
 - [#25122](https://github.com/github/gh-aw/issues/25122) checkout.token from custom jobs: fails at runtime when token-minting action masks output — 2026-04-08 — direct issue
+
+### @yskopets
+
+- [#25363](https://github.com/github/gh-aw/issues/25363) — 2026-04-08 — direct issue
+- [#25362](https://github.com/github/gh-aw/issues/25362) — 2026-04-08 — direct issue
+- [#25125](https://github.com/github/gh-aw/issues/25125) — 2026-04-08 — direct issue
 
 ## Recent Additions (2026-04-07)
 
@@ -50,103 +130,6 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 ## Previous Additions (2026-04-05 and earlier)
 
 See README.md for full history.
-
-- [#24282](https://github.com/github/gh-aw/issues/24282)
-
-### @bbonafed
-
-- [#24323](https://github.com/github/gh-aw/issues/24323)
-
-### @chrisfregly
-
-- [#23963](https://github.com/github/gh-aw/issues/23963)
-
-### @corygehr
-
-- [#24355](https://github.com/github/gh-aw/issues/24355)
-
-### @ferryhinardi
-
-- [#24128](https://github.com/github/gh-aw/issues/24128) Threat detection compile path ignores workflow network.allowed domains — 2026-04-03 — direct issue
-
-### @jaroslawgajewski
-
-- [#24372](https://github.com/github/gh-aw/issues/24372)
-- [#24371](https://github.com/github/gh-aw/issues/24371)
-- [#24259](https://github.com/github/gh-aw/issues/24259)
-- [#24036](https://github.com/github/gh-aw/issues/24036) Lock file integrity check should resolve the lock file from the reusable workflow source repository — 2026-04-02 — direct issue
-
-### @jeffhandley
-
-- [#24384](https://github.com/github/gh-aw/issues/24384)
-
-### @kbreit-insight
-
-- [#23940](https://github.com/github/gh-aw/issues/23940)
-
-### @salekseev
-
-- [#24135](https://github.com/github/gh-aw/issues/24135) Support expression-based safe-outputs github-token from auth job outputs — 2026-04-03 — direct issue
-
-### @strawgate
-
-- [#24199](https://github.com/github/gh-aw/issues/24199) Remote workflow_call appears broken — 2026-04-03 — direct issue
-- [#23935](https://github.com/github/gh-aw/issues/23935) Integrity check fails for cross-repo workflow_call: GITHUB_WORKFLOW_REF points to caller, not callee — 2026-04-03 — direct issue
-
-### @virenpepper
-
-- [#23765](https://github.com/github/gh-aw/issues/23765) engine: claude — squid proxy rejects chroot localhost connections (transaction-end-before-headers) — 2026-04-02 — direct issue
-
-### @yaananth
-
-- [#24125](https://github.com/github/gh-aw/issues/24125) Safe outputs MCP server returns success but outputs.jsonl is empty (v0.65.5) — 2026-04-02 — direct issue
-
-## Previous Additions (2026-04-02)
-
-### @corygehr
-
-- [#23944](https://github.com/github/gh-aw/issues/23944) [Issue] add-comment for Discussion doesn't allow for replies to a threaded comment reply — 2026-04-02 — direct issue
-
-### @dsyme
-
-- [#23936](https://github.com/github/gh-aw/issues/23936) Invalide temporary ID should probably not fail PR creation — 2026-04-02 — direct issue
-
-### @szabta89
-
-- [#24037](https://github.com/github/gh-aw/issues/24037) Conclusion job concurrency is static per workflow and cannot be customized — 2026-04-02 — direct issue
-
-## Previous Additions (2026-04-01)
-
-### @ajfeldman6
-
-- [#23924](https://github.com/github/gh-aw/issues/23924) Error: "Failed to add workflow" during Quick Start Guide for creating an agentic workflow — 2026-04-01 — direct issue
-
-### @corygehr
-
-- [#23753](https://github.com/github/gh-aw/issues/23753) Request: Allow commenting, editing posts within a Discussion — 2026-04-01 — direct issue
-
-### @deyaaeldeen
-
-- [#23198](https://github.com/github/gh-aw/issues/23198) Feature: allow restricting Copilot CLI built-in tools via frontmatter — 2026-04-01 — direct issue
-
-### @ericstj
-
-- [#23766](https://github.com/github/gh-aw/issues/23766) Feature request: allow for templating of steps — 2026-04-01 — direct issue
-
-### @jaroslawgajewski
-
-- [#23779](https://github.com/github/gh-aw/issues/23779) "Check workflow file timestamps" step fails with ERR_CONFIG when workflow runs cross-repo via org rulesets — 2026-04-01 — direct issue
-
-### @johnpreed
-
-- [#23777](https://github.com/github/gh-aw/issues/23777) `gh aw update` rewrites local `imports:` to cross-repo paths that fail at runtime — 2026-04-01 — direct issue
-- [#23212](https://github.com/github/gh-aw/issues/23212) gh aw add rewrites {{#import shared/X.md}} with incorrect cross-repo path (resolves from repo root instead of .github/workflows/) — 2026-04-01 — direct issue
-
-### @kbreit-insight
-
-- [#23725](https://github.com/github/gh-aw/issues/23725) create-code-scanning-alert safe-output doesn't seem to work as it should — 2026-04-01 — direct issue
-
-### @strawgate
 
 - [#23768](https://github.com/github/gh-aw/issues/23768) Compiled \<safe-output-tools\> prompt inlines ${{ }} expressions, re-triggering expression-size limit — 2026-04-01 — direct issue
 
