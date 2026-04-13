@@ -1,8 +1,44 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (352 resolved as of 2026-04-11).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (367 resolved as of 2026-04-13).
+
+## Recent Additions (2026-04-13)
+
+### @yskopets
+
+- [#25959](https://github.com/github/gh-aw/issues/25959) bug: push_repo_memory job runs when workflow is triggered by a bot comment (pre_activation skipped) — 2026-04-13 — direct issue
+
+## Recent Additions (2026-04-12)
+
+### @bbonafed
+
+- [#24949](https://github.com/github/gh-aw/issues/24949) Cross-org workflow_call: resolve_host_repo, checkout, and hash check all fail — 2026-04-12 — direct issue
+
+### @camposbrunocampos
+
+- [#23726](https://github.com/github/gh-aw/issues/23726) assign_to_agent: allow multiple assignments to same issue when pull_request_repo differs — 2026-04-12 — direct issue
+
+### @neta-vega
+
+- [#25895](https://github.com/github/gh-aw/issues/25895) slash_command: scope option to restrict trigger event types — 2026-04-12 — direct issue
+
+### @susmahad
+
+- [#25866](https://github.com/github/gh-aw/issues/25866) Strict mode: allow secrets.* in step-level with: for action steps in pre-agent custom steps — 2026-04-12 — direct issue
+
+### @wtgodbe
+
+- [#25130](https://github.com/github/gh-aw/issues/25130) Temporary ID references in patch content are not resolved before `git am` — 2026-04-12 — direct issue
 
 ## Recent Additions (2026-04-11)
+
+### @apenab
+
+- [#25626](https://github.com/github/gh-aw/issues/25626) MCP servers blocked by policy on GHE — unable to find "MCP servers in Copilot" policy setting — 2026-04-11 — direct issue
+
+### @bbonafed
+
+- [#25646](https://github.com/github/gh-aw/issues/25646) Compiler does not forward OIDC env vars to MCP Gateway `docker run` command — 2026-04-11 — direct issue
 
 ### @benvillalobos
 
@@ -11,6 +47,31 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 ### @bryanchen-d
 
 - [#25719](https://github.com/github/gh-aw/issues/25719) — 2026-04-11 — direct issue
+
+### @devantler
+
+- [#25768](https://github.com/github/gh-aw/issues/25768) Support temporary ID resolution for `update_issue` and `add_comment` targeting — 2026-04-11 — direct issue
+- [#25767](https://github.com/github/gh-aw/issues/25767) Compiler does not auto-infer `workflows: write` on GitHub App tokens when `allowed-files` targets `.github/workflows/` — 2026-04-11 — direct issue
+
+### @JanKrivanek
+
+- [#25656](https://github.com/github/gh-aw/issues/25656) Safe-output tool 'create_pull_request_review_comment' not found at runtime despite correct declaration — 2026-04-11 — direct issue
+
+### @kbreit-insight
+
+- [#24930](https://github.com/github/gh-aw/issues/24930) SARIF upload gives "Resource not accessible by integration" error — 2026-04-11 — direct issue
+
+### @susmahad
+
+- [#25710](https://github.com/github/gh-aw/issues/25710) Strict mode blocks secrets.* in step env: bindings — no secure path for workflows that need external secret managers — 2026-04-11 — direct issue
+
+### @theletterf
+
+- [#25494](https://github.com/github/gh-aw/issues/25494) Copilot CLI exits with code 1 silently when compiled with v0.67.3 (pre-release) — 2026-04-11 — direct issue
+
+### @yskopets
+
+- [#25833](https://github.com/github/gh-aw/issues/25833) safeoutputs create_pull_request fails with ENOBUFS on large diffs (spawnSync buffer overflow) — 2026-04-11 — direct issue
 
 ## Recent Additions (2026-04-10)
 
@@ -139,57 +200,7 @@ See README.md for full history.
 
 ## Previous Additions (2026-03-31)
 
-### @abillingsley
-
-- [#23736](https://github.com/github/gh-aw/issues/23736) Make `create-pull-request` auto-close issue behavior configurable — 2026-03-31 — direct issue
-
-### @bbonafed
-
-- [#23566](https://github.com/github/gh-aw/issues/23566) Feature Request: GitHub OIDC token support for custom HTTP MCP server authentication — 2026-03-31 — direct issue
-
-### @dholmes
-
-- [#23578](https://github.com/github/gh-aw/issues/23578) Can not fetch members from org when using an app token — 2026-03-31 — direct issue
-
-### @grahame-white
-
-- [#23643](https://github.com/github/gh-aw/issues/23643) defect: YAML indentation bug in compiler causes job permissions block to be mis-indented — 2026-03-31 — direct issue
-- [#23093](https://github.com/github/gh-aw/issues/23093) BUG: 'GH_HOST' set with GITHUB_OUTPUT (not env or env-threaded), breaking Process Safe Outputs on GHES — 2026-03-31 — direct issue
-
-### @j-srodka
-
-- [#23485](https://github.com/github/gh-aw/issues/23485) Generated jobs lack a compile-stable runner override/inheritance mechanism — 2026-03-30 — direct issue
-- [#23484](https://github.com/github/gh-aw/issues/23484) Compiled <safe-output-tools> can omit custom safe-output tools/jobs — 2026-03-29 — direct issue
-- [#23483](https://github.com/github/gh-aw/issues/23483) Custom safe-output jobs cannot declare needs / ordering relative to generated jobs — 2026-03-29 — direct issue
-- [#23482](https://github.com/github/gh-aw/issues/23482) Compiler-generated repo-memory push concurrency is broader than the actual write surface — 2026-03-30 — direct issue
-
-### @jaroslawgajewski
-
-- [#23558](https://github.com/github/gh-aw/issues/23558) push_repo_memory fails with sparse-checkout error on first run when creating orphan branch — 2026-03-30 — direct issue
-
-### @pholleran
-
-- [#23572](https://github.com/github/gh-aw/issues/23572) Lock file generator drops permissions on agent job and omits them on detection job — 2026-03-30 — direct issue
-
-### @PureWeen
-
-- [#23567](https://github.com/github/gh-aw/issues/23567) `roles: [read]` documented as available but rejected by compiler — 2026-03-30 — direct issue
-
-### @Rubyj
-
-- [#21432](https://github.com/github/gh-aw/issues/21432) MCP safe-output tools not accessible to Codex in AWF chroot on self-hosted runners (file permission issue) — 2026-03-31 — direct issue
-
-### @srgibbs99
-
-- [#22939](https://github.com/github/gh-aw/issues/22939) BUG: AWF agent cannot reach Postgres started via `services:` — 2026-03-31 — direct issue
-
-### @strawgate
-
-- [#21144](https://github.com/github/gh-aw/issues/21144) AWF agent PATH misses GITHUB_PATH additions — 2026-03-31 — direct issue
-
-### @Henry-Shan
-
-- [#23461](https://github.com/github/gh-aw/issues/23461) gh pr checkout fails when GH_HOST points at a local proxy host while git remotes use the real GitHub host — 2026-03-31 — direct issue
+See README.md for full list. Key contributors: @abillingsley (#23736), @bbonafed (#23566), @dholmes (#23578), @grahame-white (#23643, #23093), @j-srodka (#23485, #23484, #23483, #23482), @jaroslawgajewski (#23558), @pholleran (#23572), @PureWeen (#23567), @Rubyj (#21432), @srgibbs99 (#22939), @strawgate (#21144), @Henry-Shan (#23461).
 
 ## Previous Additions (2026-03-29 and earlier)
 
