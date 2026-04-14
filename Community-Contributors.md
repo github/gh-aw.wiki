@@ -1,11 +1,33 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (367 resolved as of 2026-04-13).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (377 resolved as of 2026-04-14).
+
+## Recent Additions (2026-04-14)
+
+### @arthurfvives
+
+- [#25993](https://github.com/github/gh-aw/issues/25993) Mention Gemini AI engine in introduction how-they-work docs — 2026-04-14 — direct issue
+
+### @bbonafed
+
+- [#26043](https://github.com/github/gh-aw/issues/26043) on.github-token not propagated to checkout and hash check steps in activation job (breaks cross-org workflow_call) — 2026-04-14 — direct issue
+
+### @wtgodbe
+
+- [#26057](https://github.com/github/gh-aw/issues/26057) bug: resolveIssueNumber should strip surrounding quotes from `item_number` values — 2026-04-14 — direct issue
+
+### @yskopets
+
+- [#26120](https://github.com/github/gh-aw/issues/26120) docs: add working-directory navigation example to side-repo-ops pattern — 2026-04-14 — direct issue
+- [#26101](https://github.com/github/gh-aw/issues/26101) Docs: add top-level github-app to Allowed Import Fields in imports reference — 2026-04-14 — direct issue
+- [#26085](https://github.com/github/gh-aw/issues/26085) Support env field in shared imports — 2026-04-14 — direct issue
+- [#26080](https://github.com/github/gh-aw/issues/26080) engine.max-turns is silently dropped when engine config is sourced from a shared import — 2026-04-14 — direct issue
 
 ## Recent Additions (2026-04-13)
 
 ### @yskopets
 
+- [#26067](https://github.com/github/gh-aw/issues/26067) Remove Docker dependency from `gh aw compile --validate` — 2026-04-13 — direct issue
 - [#25959](https://github.com/github/gh-aw/issues/25959) bug: push_repo_memory job runs when workflow is triggered by a bot comment (pre_activation skipped) — 2026-04-13 — direct issue
 
 ## Recent Additions (2026-04-12)
@@ -107,6 +129,10 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 - [#25687](https://github.com/github/gh-aw/issues/25687) — 2026-04-10 — direct issue
 
+### @lukeed
+
+- [#20552](https://github.com/github/gh-aw/issues/20552) cli: support merging via squash — 2026-04-10 — direct issue
+
 ### @Mossaka
 
 - [#21644](https://github.com/github/gh-aw/issues/21644) — 2026-04-10 — direct issue
@@ -114,6 +140,10 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 ### @salekseev
 
 - [#25137](https://github.com/github/gh-aw/issues/25137) — 2026-04-10 — direct issue
+
+### @tore-unumed
+
+- [#19703](https://github.com/github/gh-aw/issues/19703) Agent imports: .github/agents/ path does not resolve — must be under .github/workflows/ — 2026-04-10 — direct issue
 
 ## Recent Additions (2026-04-09)
 
@@ -153,55 +183,10 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 - [#25362](https://github.com/github/gh-aw/issues/25362) — 2026-04-08 — direct issue
 - [#25125](https://github.com/github/gh-aw/issues/25125) — 2026-04-08 — direct issue
 
-## Recent Additions (2026-04-07)
+## Previous Additions (2026-04-06 and earlier)
 
-### @bbonafed
-
-- [#24918](https://github.com/github/gh-aw/issues/24918) Cross-repo workflow_call: hash check fails because github.workflow_ref and GITHUB_EVENT_NAME resolve to caller, not callee — 2026-04-07 — direct issue
-- [#24896](https://github.com/github/gh-aw/issues/24896) Runtime import resolver does not handle repo-root-absolute paths (leading /) — 2026-04-07 — direct issue
-
-### @seangibeault
-
-- [#24905](https://github.com/github/gh-aw/issues/24905) Feature: support `assignees` on `create-pull-request` for `protected-files: fallback-to-issue` — 2026-04-07 — direct issue
-
-### @wtgodbe
-
-- [#24921](https://github.com/github/gh-aw/issues/24921) Agent denied network access via curl to explicitly allowed domains; sometimes gives up entirely — 2026-04-07 — direct issue
-
-### @yskopets
-
-- [#24897](https://github.com/github/gh-aw/issues/24897) Cross-repo checkout fails: GitHub Actions suppresses checkout_app_token_0 job output as secret — 2026-04-07 — direct issue
-
-## Recent Additions (2026-04-06)
-
-### @bbonafed
-
-- [#23900](https://github.com/github/gh-aw/issues/23900) Fix: Flexible import path resolution and cross-repo agent imports — 2026-04-06 — direct issue
-
-### @dagecko
-
-- [#24743](https://github.com/github/gh-aw/issues/24743) CI/CD Security Hardening: Extract tokens and secrets from run blocks into env mappings — 2026-04-06 — direct issue
-
-### @samuelkahessay
-
-- [#24756](https://github.com/github/gh-aw/issues/24756) gh-aw treats a comment-based review verdict as successful even when the agent only reported tool failures — 2026-04-06 — direct issue
-- [#24755](https://github.com/github/gh-aw/issues/24755) bot-gated PR review runs can disappear with no review check or surfaced skip reason — 2026-04-06 — direct issue
-- [#24754](https://github.com/github/gh-aw/issues/24754) gh-aw MCP server exposes 8 CLI tools but not `checks`, forcing review workflows to shell out to `gh aw checks` — 2026-04-05 — direct issue
-
-## Previous Additions (2026-04-05 and earlier)
-
-See README.md for full history.
-
-- [#23768](https://github.com/github/gh-aw/issues/23768) Compiled \<safe-output-tools\> prompt inlines ${{ }} expressions, re-triggering expression-size limit — 2026-04-01 — direct issue
-
-### @yskopets
-
-- [#23914](https://github.com/github/gh-aw/issues/23914) add_labels.cjs only fetches first page of labels (pagination bug) — 2026-04-01 — direct issue
-
-## Previous Additions (2026-03-31)
-
-See README.md for full list. Key contributors: @abillingsley (#23736), @bbonafed (#23566), @dholmes (#23578), @grahame-white (#23643, #23093), @j-srodka (#23485, #23484, #23483, #23482), @jaroslawgajewski (#23558), @pholleran (#23572), @PureWeen (#23567), @Rubyj (#21432), @srgibbs99 (#22939), @strawgate (#21144), @Henry-Shan (#23461).
-
-## Previous Additions (2026-03-29 and earlier)
-
-See README.md for full history.
+See README.md for full history. Key recent contributors:
+- 2026-04-07: @bbonafed (#24918, #24896), @seangibeault (#24905), @wtgodbe (#24921), @yskopets (#24897)
+- 2026-04-06: @bbonafed (#23900), @dagecko (#24743), @samuelkahessay (#24756, #24755, #24754)
+- 2026-04-01: @strawgate (#23768), @yskopets (#23914)
+- 2026-03-31: @abillingsley (#23736), @bbonafed (#23566), @dholmes (#23578), @grahame-white (#23643, #23093), @j-srodka (#23485–#23482), @jaroslawgajewski (#23558), @pholleran (#23572), @PureWeen (#23567), @Rubyj (#21432), @srgibbs99 (#22939), @strawgate (#21144), @Henry-Shan (#23461)
