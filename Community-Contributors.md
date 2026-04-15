@@ -1,6 +1,41 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (377 resolved as of 2026-04-14).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (388 resolved as of 2026-04-15).
+
+### @corygehr
+
+- [#26270](https://github.com/github/gh-aw/issues/26270) Bug: `dispatch-workflow` safe-output causes `CAPIError: 400 Bad Request` in strict mode — 2026-04-15 — direct issue
+- [#26268](https://github.com/github/gh-aw/issues/26268) `add-comment`: `reply_to_id` not documented in tool schema, causing agents to skip it — 2026-04-14 — direct issue
+
+### @kthompson
+
+- [#25550](https://github.com/github/gh-aw/issues/25550) Latest Copilot CLI v1.0.22 blocks safeoutputs MCP server — 2026-04-15 — direct issue
+
+### @MatthewLabasan-NBCU
+
+- [#26289](https://github.com/github/gh-aw/issues/26289) bug: Workflow call failing to fetch .github repository (Exit Code 128) — 2026-04-15 — direct issue
+
+### @pgaskin
+
+- [#26156](https://github.com/github/gh-aw/issues/26156) bug: multiple critical issues in push_signed_commits — 2026-04-15 — direct issue
+
+### @susmahad
+
+- [#26276](https://github.com/github/gh-aw/issues/26276) `safe-outputs.actions` custom action tools not exposed to agent MCP toolset — 2026-04-14 — direct issue
+
+### @tadelesh
+
+- [#26001](https://github.com/github/gh-aw/issues/26001) copilot-driver --resume fails with 'No authentication information found' after transient AI model error — 2026-04-14 — direct issue
+
+### @yskopets
+
+- [#26345](https://github.com/github/gh-aw/issues/26345) audit-workflows: agent incorrectly classifies all workflows as Copilot-engine due to false positive string matching — 2026-04-15 — direct issue
+- [#26280](https://github.com/github/gh-aw/issues/26280) bug: tools.github: false does not override tools.github.* from a shared import — 2026-04-14 — direct issue
+- [#26279](https://github.com/github/gh-aw/issues/26279) feat: support checkout field in importable shared workflows — 2026-04-14 — direct issue
+
+### @arthurfvives
+
+- [#26223](https://github.com/github/gh-aw/issues/26223) Feature: Auto-detect available models or gracefully fallback on 400 errors (Copilot Pro/Education) — 2026-04-14 — direct issue
 
 ## Recent Additions (2026-04-14)
 
