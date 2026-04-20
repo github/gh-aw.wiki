@@ -1,6 +1,16 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (412 resolved as of 2026-04-18).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (414 resolved as of 2026-04-20).
+
+## Recent Additions (2026-04-19 through 2026-04-20)
+
+### @bbonafed
+
+- [#26719](https://github.com/github/gh-aw/issues/26719) pre-steps outputs unavailable to safe_outputs/conclusion/activation jobs that mint GitHub App tokens — 2026-04-19 — direct issue
+
+### @jsoref
+
+- [#27230](https://github.com/github/gh-aw/issues/27230) Types of parameters 'options' and 'encoding' are incompatible. -- Type 'string' is not assignable to type 'WriteFileOptions | undefined'. — 2026-04-19 — direct issue
 
 ## Recent Additions (2026-04-16 through 2026-04-18)
 
