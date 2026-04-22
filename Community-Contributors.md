@@ -1,6 +1,20 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (414 resolved as of 2026-04-20).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (425 resolved as of 2026-04-22).
+
+## Recent Additions (2026-04-20 through 2026-04-22)
+
+- @ahmadabdalla: [#27473](https://github.com/github/gh-aw/issues/27473)
+- @bbonafed: [#27472](https://github.com/github/gh-aw/issues/27472)
+- @corygehr: [#27638](https://github.com/github/gh-aw/issues/27638)
+- @Daidanny008: [#27402](https://github.com/github/gh-aw/issues/27402)
+- @JasonYeMSFT: [#27424](https://github.com/github/gh-aw/issues/27424)
+- @jtracey93: [#26176](https://github.com/github/gh-aw/issues/26176)
+- @microsasa: [#27715](https://github.com/github/gh-aw/issues/27715)
+- @PureWeen: [#27655](https://github.com/github/gh-aw/issues/27655)
+- @tinytelly: [#27282](https://github.com/github/gh-aw/issues/27282)
+- @verkyyi: [#27407](https://github.com/github/gh-aw/issues/27407)
+- @zkoppert: [#27741](https://github.com/github/gh-aw/issues/27741)
 
 ## Recent Additions (2026-04-19 through 2026-04-20)
 
