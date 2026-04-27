@@ -1,6 +1,14 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (425 resolved as of 2026-04-22).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (453 resolved as of 2026-04-26).
+
+## Recent Additions (2026-04-23 through 2026-04-26)
+
+- @sg650: [#28612](https://github.com/github/gh-aw/issues/28612) Add `gh aw run` guidance to the dispatcher agent template
+- @mrjf: [#28471](https://github.com/github/gh-aw/issues/28471) create_pull_request 100-file limit counts full branch diff, not per-push diff
+- @edgeq: [#28315](https://github.com/github/gh-aw/issues/28315) [Bug] protected-files object form fails compilation despite being documented
+- @edgeq: [#28308](https://github.com/github/gh-aw/issues/28308) [Bug] gh aw add writes short-form source: path that breaks gh aw update for cross-repo workflows
+- @petercort: [#28307](https://github.com/github/gh-aw/issues/28307) gh aw audit hangs on GitHub Runner output when job step names contain angle brackets
 
 ## Recent Additions (2026-04-20 through 2026-04-22)
 
