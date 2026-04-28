@@ -1,6 +1,19 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (453 resolved as of 2026-04-26).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (463 resolved as of 2026-04-28).
+
+## Recent Additions (2026-04-27 through 2026-04-28)
+
+- @b2pacific: [#28720](https://github.com/github/gh-aw/issues/28720) Agentic plan: strengthen engines table wrapper coverage (#28716)
+- @danielmeppiel: [#28678](https://github.com/github/gh-aw/issues/28678) Feature request: first-class label-name filter on `pull_request_target.types: [labeled]` (avoid red "skip via exit 1" idiom)
+- @JamesNK: [#28867](https://github.com/github/gh-aw/issues/28867) Only push repo memory on success
+- @JamesNK: [#28704](https://github.com/github/gh-aw/issues/28704) repo-memory file size limits are very small
+- @mdashrraf: [#28657](https://github.com/github/gh-aw/issues/28657) was curious how gh-aw thinks about agent actions...
+- @NikolajBjorner: [#28812](https://github.com/github/gh-aw/issues/28812) Gh add does not recursively include shared markdowns
+- @PureWeen: [#28767](https://github.com/github/gh-aw/issues/28767) Activation job missing pull-requests:write for slash_command reactions on PR comments
+- @theletterf: [#28895](https://github.com/github/gh-aw/issues/28895) PR labels can be applied too late for opened-event required-label checks
+- @theletterf: [#28691](https://github.com/github/gh-aw/issues/28691) Safe-output sanitizer escapes template delimiters inside GitHub suggestion blocks
+- @theletterf: [#28672](https://github.com/github/gh-aw/issues/28672) shared/apm.md checkout step fails in private caller repos with metadata-only token
 
 ## Recent Additions (2026-04-23 through 2026-04-26)
 
@@ -36,77 +49,22 @@ See the [Community Contributions](https://github.com/github/gh-aw#-community-con
 
 ## Recent Additions (2026-04-16 through 2026-04-18)
 
-### @AlexDeMichieli
-
-- [#26645](https://github.com/github/gh-aw/issues/26645) environment: frontmatter does not propagate to activation job — environment-level secrets fail validation — 2026-04-16 — direct issue
-
-### @bbonafed
-
-- [#26045](https://github.com/github/gh-aw/issues/26045) bug: sandbox agent fails with `Argument list too long` (E2BIG) when prompt + env exceed ARG_MAX — 2026-04-16 — direct issue
-
-### @bmerkle
-
-- [#26621](https://github.com/github/gh-aw/issues/26621) problem after gh aw update: Two different actions share the exact same commit SHA — 2026-04-16 — direct issue
-
-### @bryanchen-d
-
-- [#26696](https://github.com/github/gh-aw/issues/26696) MCP Gateway: port 80 health check fails with no retry on transient container startup delay — 2026-04-16 — direct issue
-- [#26487](https://github.com/github/gh-aw/issues/26487) markdown.md 4-backtick rule is over-applied to standalone code blocks (e.g. mermaid) — 2026-04-15 — direct issue
-
-### @Calidus
-
-- [#26923](https://github.com/github/gh-aw/issues/26923) Safe-output patch generator uses triggering repo's default branch instead of configured `base_branch` — 2026-04-18 — direct issue
-
-### @corygehr
-
-- [#26539](https://github.com/github/gh-aw/issues/26539) `app-id` deprecation warning — migrate to `client-id` in GitHub App token generation — 2026-04-16 — direct issue
-
-### @deyaaeldeen
-
-- [#26486](https://github.com/github/gh-aw/issues/26486) Compiled lock file requests broader permissions than workflow needs (discussions:write, pull-requests:write) — 2026-04-16 — direct issue
-
-### @edburns
-
-- [#26920](https://github.com/github/gh-aw/issues/26920) 🐳 MCP Fail Whale: `gh aw mcp-server` writes diagnostic banners to `stdout`, poisoning the JSON-RPC stream — 2026-04-17 — direct issue
-
-### @IEvangelist
-
-- [#26908](https://github.com/github/gh-aw/issues/26908) Feature request: dynamic/per-run base branch for `create_pull_request` safe output — 2026-04-17 — direct issue
-
-### @jamesadevine
-
-- [#26407](https://github.com/github/gh-aw/issues/26407) ecosystem_domains.json: add lean ecosystem entry — 2026-04-15 — direct issue
-- [#26406](https://github.com/github/gh-aw/issues/26406) ecosystem_domains.json: python entry contains crates.io domains — 2026-04-15 — direct issue
-
-### @jeffhandley
-
-- [#26799](https://github.com/github/gh-aw/issues/26799) Likely false-positive match on single-string role test assert — 2026-04-17 — direct issue
-- [#26788](https://github.com/github/gh-aw/issues/26788) Misleading compiler error when 'roles' is set to a string instead of an array — 2026-04-17 — direct issue
-
-### @lupinthe14th
-
-- [#26542](https://github.com/github/gh-aw/issues/26542) safe-outputs: activation config and handler config have different protected_files for Claude engine workflows — 2026-04-16 — direct issue
-- [#26441](https://github.com/github/gh-aw/issues/26441) gh aw compile v0.68.1 pins actions/github-script@v9 to two different SHAs — 2026-04-15 — direct issue
-
-### @neta-vega
-
-- [#26447](https://github.com/github/gh-aw/issues/26447) Support configurable `runs-on` for the generated agentics-maintenance workflow — 2026-04-15 — direct issue
-
-### @rspurgeon
-
-- [#26475](https://github.com/github/gh-aw/issues/26475) Compiler emits annotated tag object SHA for gh-aw-actions pins; Renovate rewrites to peeled commit SHA — 2026-04-15 — direct issue
-
-### @seangibeault
-
-- [#26910](https://github.com/github/gh-aw/issues/26910) Safe outputs `create-pull-request` / `add-reviewer` don't support team reviewers (spec says they should) — 2026-04-17 — direct issue
-
-### @yskopets
-
-- [#26922](https://github.com/github/gh-aw/issues/26922) Refactor *.cjs scripts to support SideRepoOps pattern natively — 2026-04-18 — direct issue
-- [#26569](https://github.com/github/gh-aw/issues/26569) agent: "Redact secrets in logs" step emits 3 warnings — EACCES permission denied on MCP log files — 2026-04-18 — direct issue
-- [#26468](https://github.com/github/gh-aw/issues/26468) default value in `${{ github.aw.import-inputs.* }}` expressions is not being resolved in shared imports — 2026-04-15 — direct issue
-- [#26358](https://github.com/github/gh-aw/issues/26358) Support auto-generation of agentics-maintenance.yml for target repository in SideRepoOps pattern — 2026-04-15 — direct issue
-- [#26346](https://github.com/github/gh-aw/issues/26346) audit-workflows: gh aw logs MCP tool fails with 'unable to find git executable in PATH' — 2026-04-15 — direct issue
+- @AlexDeMichieli: [#26645](https://github.com/github/gh-aw/issues/26645)
+- @bbonafed: [#26045](https://github.com/github/gh-aw/issues/26045)
+- @bmerkle: [#26621](https://github.com/github/gh-aw/issues/26621)
+- @bryanchen-d: [#26696](https://github.com/github/gh-aw/issues/26696), [#26487](https://github.com/github/gh-aw/issues/26487)
+- @Calidus: [#26923](https://github.com/github/gh-aw/issues/26923)
+- @corygehr: [#26539](https://github.com/github/gh-aw/issues/26539)
+- @deyaaeldeen: [#26486](https://github.com/github/gh-aw/issues/26486)
+- @edburns: [#26920](https://github.com/github/gh-aw/issues/26920)
+- @IEvangelist: [#26908](https://github.com/github/gh-aw/issues/26908)
+- @jamesadevine: [#26407](https://github.com/github/gh-aw/issues/26407), [#26406](https://github.com/github/gh-aw/issues/26406)
+- @jeffhandley: [#26799](https://github.com/github/gh-aw/issues/26799), [#26788](https://github.com/github/gh-aw/issues/26788)
+- @lupinthe14th: [#26542](https://github.com/github/gh-aw/issues/26542), [#26441](https://github.com/github/gh-aw/issues/26441)
+- @neta-vega: [#26447](https://github.com/github/gh-aw/issues/26447)
+- @rspurgeon: [#26475](https://github.com/github/gh-aw/issues/26475)
+- @seangibeault: [#26910](https://github.com/github/gh-aw/issues/26910)
+- @yskopets: [#26922](https://github.com/github/gh-aw/issues/26922), [#26569](https://github.com/github/gh-aw/issues/26569), [#26468](https://github.com/github/gh-aw/issues/26468), [#26358](https://github.com/github/gh-aw/issues/26358), [#26346](https://github.com/github/gh-aw/issues/26346)
 
 ## Recent Additions (2026-04-13 through 2026-04-15)
 
