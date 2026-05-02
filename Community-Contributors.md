@@ -1,6 +1,19 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (463 resolved as of 2026-04-28).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (468 resolved as of 2026-05-01).
+
+## Recent Additions (2026-04-29 through 2026-05-01)
+
+### Newly Attributed (Tier 0)
+- @JamesNK: [#28867](https://github.com/github/gh-aw/issues/28867) Only push repo memory on success
+- @JamesNK: [#28704](https://github.com/github/gh-aw/issues/28704) repo-memory file size limits are very small
+
+### Pending Review (Tier 4)
+- @JamesNK: [#28868](https://github.com/github/gh-aw/issues/28868) Hang and timeout while running workflow
+- @askpaisa: [#28389](https://github.com/github/gh-aw/issues/28389) create_pull_request returns patch file instead of creating PR when multiple PRs exist
+- @viktoriyabogdanova: [#27556](https://github.com/github/gh-aw/issues/27556) [aw-failures] Workflow timing out at 40min — MCP get_file_contents 37–71s per call, LLM turns 4–10min
+- @Ray961123: [#26175](https://github.com/github/gh-aw/issues/26175) Question: Why do some GitHub Actions steps intermittently have no logs (data-log-url) after completion?
+- @Henry-Shan: [#23268](https://github.com/github/gh-aw/issues/23268) Add agentic workflow: Proactive Dependency Auto-Remediation for Dependabot PRs
 
 ## Recent Additions (2026-04-27 through 2026-04-28)
 
