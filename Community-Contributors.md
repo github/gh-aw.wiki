@@ -1,19 +1,22 @@
 # Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (468 resolved as of 2026-05-01).
+See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (467 resolved as of 2026-05-08).
 
-## Recent Additions (2026-04-29 through 2026-05-01)
+## Recent Additions (2026-05-07 through 2026-05-08)
 
 ### Newly Attributed (Tier 0)
-- @JamesNK: [#28867](https://github.com/github/gh-aw/issues/28867) Only push repo memory on success
-- @JamesNK: [#28704](https://github.com/github/gh-aw/issues/28704) repo-memory file size limits are very small
+- @anthonymastreanvae: [#30897](https://github.com/github/gh-aw/issues/30897) `gh aw compile` pins `actions/github-script@v8` to the v9 SHA when dynamic resolution fails
+- @yskopets: [#30872](https://github.com/github/gh-aw/issues/30872) add_comment.cjs: invocation.workflowRepo resolved but discarded when building footer run URL
+- @kkruel8100: [#30867](https://github.com/github/gh-aw/issues/30867) [compiler-bug] Cross-repo safe-outputs PR creation broken — allowed-repos ${{ }} expressions never resolved, all dynamic workflows affected
+- @bryanchen-d: [#30866](https://github.com/github/gh-aw/issues/30866) AWF JSON-config printf emits unescaped `$schema`, bash expands to empty key, AWF rejects with `config. is not supported`
+- @norrietaylor: [#30733](https://github.com/github/gh-aw/issues/30733) safe-outputs: update-project co-presence regresses handler-derived issues:write to issues:read in minted App token
 
-### Pending Review (Tier 4)
+### Pending Review (Tier 3)
 - @JamesNK: [#28868](https://github.com/github/gh-aw/issues/28868) Hang and timeout while running workflow
 - @askpaisa: [#28389](https://github.com/github/gh-aw/issues/28389) create_pull_request returns patch file instead of creating PR when multiple PRs exist
 - @viktoriyabogdanova: [#27556](https://github.com/github/gh-aw/issues/27556) [aw-failures] Workflow timing out at 40min — MCP get_file_contents 37–71s per call, LLM turns 4–10min
 - @Ray961123: [#26175](https://github.com/github/gh-aw/issues/26175) Question: Why do some GitHub Actions steps intermittently have no logs (data-log-url) after completion?
-- @Henry-Shan: [#23268](https://github.com/github/gh-aw/issues/23268) Add agentic workflow: Proactive Dependency Auto-Remediation for Dependabot PRs
+- @samuelkahessay: [#22585](https://github.com/github/gh-aw/issues/22585) Feature request: force-rerun semantic for workflow_dispatch against the same bound issue
 
 ## Recent Additions (2026-04-27 through 2026-04-28)
 
