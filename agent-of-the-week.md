@@ -2,3 +2,4 @@
 
 - 2026-03-23 | contribution-check
 - 2026-04-06 | agentic-observability-kit
+- 2026-05-13 | ci-failure-doctor
