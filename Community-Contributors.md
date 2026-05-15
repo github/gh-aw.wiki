@@ -2,6 +2,11 @@
 
 See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in README.md for the full list of attributed community issues (472 resolved as of 2026-05-13).
 
+## Recent Additions (2026-05-14 through 2026-05-15)
+
+### ⚠️ Attribution Candidates Need Review (Tier 4)
+- @app/github-actions: [#31178](https://github.com/github/gh-aw/issues/31178) [aw-failures] Claude workflows hit max-turns burning every turn on Bash permission denials (Step Name Alignment, Design Decision Gate) — closed 2026-05-14
+
 ## Recent Additions (2026-05-07 through 2026-05-13)
 
 ### Newly Attributed (Tier 0)
