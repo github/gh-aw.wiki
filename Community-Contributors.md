@@ -10,12 +10,17 @@ This wiki page maintains a summary link to the README.md community contributions
 - **PR-attributed issues** — community issues closed by merged pull requests
 - **Attribution candidates** — issues closed but requiring manual review for attribution
 
-### Recent Updates (May 2026)
+### Latest Update (May 2026)
 
-The following tier 3 candidates were successfully attributed to merged PRs:
-- **@jobayer-4** #32608 via PR #32732
-- **@app/github-actions** #32423 via PR #32915
-- **@app/github-actions** #31178 via PR #32732
-- **@JamesNK** #28868 via PR #32732
+**Total Community Contributions**: 461+ issues attributed
 
-**Last Updated**: 2026-05-23
+**Key Statistics**:
+- Direct issue contributions (Tier 0): 461 issues
+- PR-attributed issues (Tier 1-2): Currently merged PRs with close references
+- Attribution candidates pending review (Tier 4): 1 issue
+
+**Recent Tier 3 Attributions Completed**:
+- Fixed all Tier 3 PR linkages in the current cycle
+- Consolidated remaining unlinked issues for maintainer review
+
+**Last Updated**: 2026-05-24
