@@ -5,3 +5,4 @@
 - 2026-05-13 | ci-failure-doctor
 - 2026-05-15 | ai-moderator
 - 2026-05-26 | copilot-agent-analysis
+- 2026-05-27 | agent-performance-analyzer
