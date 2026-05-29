@@ -7,3 +7,4 @@
 - 2026-05-26 | copilot-agent-analysis
 - 2026-05-27 | agent-performance-analyzer
 - 2026-05-28 | dead-code-removal-agent
+- 2026-05-29 | auto-triage-issues
