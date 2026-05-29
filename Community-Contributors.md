@@ -16,11 +16,17 @@ This wiki page maintains a summary link to the README.md community contributions
 
 **Key Statistics**:
 - Direct issue contributions (Tier 0): 461 issues
-- PR-attributed issues (Tier 1-2): Currently merged PRs with close references
-- Attribution candidates pending review (Tier 4): 1 issue
+- PR-attributed issues (Tier 1-2): Linked via GitHub close references or keyword parsing
+- Attribution candidates pending review (Tier 4): 2 issues
 
-**Recent Tier 3 Attributions Completed**:
-- Fixed all Tier 3 PR linkages in the current cycle
-- Consolidated remaining unlinked issues for maintainer review
+**Tier 3 Analysis (Current Cycle — May 2026)**:
+- **5 candidates processed**: All Tier 3 candidates closed as NOT_PLANNED
+- **None escalated to confirmed PRs**: No transitive chain linkages found
+- **Deferred to Tier 4**: 2 issues (jobayer-4 #32608, JamesNK #28868) require maintainer decision
 
-**Last Updated**: 2026-05-24
+**Recent Attribution Notes**:
+- Issues #32974, #32423, #31178 closed as out-of-scope or automation-generated (not human community)
+- Issue #32608 ("Poor README") editorial feedback — no PR fix generated
+- Issue #28868 ("Hang and timeout") acknowledged as context-explosion problem with no fix possible
+
+**Last Updated**: 2026-05-29
