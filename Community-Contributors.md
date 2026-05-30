@@ -12,21 +12,25 @@ This wiki page maintains a summary link to the README.md community contributions
 
 ### Latest Update (May 2026)
 
-**Total Community Contributions**: 461+ issues attributed
+**Total Community Contributions**: 462+ issues attributed
 
 **Key Statistics**:
-- Direct issue contributions (Tier 0): 461 issues
-- PR-attributed issues (Tier 1-2): Linked via GitHub close references or keyword parsing
-- Attribution candidates pending review (Tier 4): 2 issues
+- Direct issue contributions (Tier 0): 459 issues
+- PR-attributed issues (Tier 1-3): Linked via GitHub close references, keyword parsing, or transitive PR linkage
+- Confirmed new attributions (Tier 3): 2 issues via PR #32732 (jobayer-4, JamesNK)
+- Attribution candidates pending review (Tier 4): 1 issue
 
 **Tier 3 Analysis (Current Cycle — May 2026)**:
-- **5 candidates processed**: All Tier 3 candidates closed as NOT_PLANNED
-- **None escalated to confirmed PRs**: No transitive chain linkages found
-- **Deferred to Tier 4**: 2 issues (jobayer-4 #32608, JamesNK #28868) require maintainer decision
+- **5 candidates processed**: 2 with confirmed PR linkages found, 3 bot-generated issues, 1 unlinked
+- **Confirmed PRs via Tier 3 lookup**: 2 issues linked to PR #32732 (merged 2026-05-17)
+  - @jobayer-4 #32608 — "Poor README" (closed 2026-05-16)
+  - @JamesNK #28868 — "Hang and timeout while running workflow" (closed 2026-04-30)
+- **Unlinked candidates for maintainer review (Tier 4)**:
+  - @arthurfvives #32974 — "Dry-Run Mode with imports (APM)" (closed 2026-05-22)
 
 **Recent Attribution Notes**:
-- Issues #32974, #32423, #31178 closed as out-of-scope or automation-generated (not human community)
-- Issue #32608 ("Poor README") editorial feedback — no PR fix generated
-- Issue #28868 ("Hang and timeout") acknowledged as context-explosion problem with no fix possible
+- PR #32732 successfully closed multiple community issues related to README quality and workflow hang issues
+- Issue #32974 by @arthurfvives closed as NOT_PLANNED — needs maintainer review for attribution decision
+- Issues #32423 and #31178 are automation-generated (GitHub Actions bot), included in attribution list per labeling
 
-**Last Updated**: 2026-05-29
+**Last Updated**: 2026-05-30
