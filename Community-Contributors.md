@@ -10,27 +10,27 @@ This wiki page maintains a summary link to the README.md community contributions
 - **PR-attributed issues** — community issues closed by merged pull requests
 - **Attribution candidates** — issues closed but requiring manual review for attribution
 
-### Latest Update (May 2026)
+### Latest Update (June 2026)
 
 **Total Community Contributions**: 462+ issues attributed
 
 **Key Statistics**:
 - Direct issue contributions (Tier 0): 459 issues
-- PR-attributed issues (Tier 1-3): Linked via GitHub close references, keyword parsing, or transitive PR linkage
-- Confirmed new attributions (Tier 3): 2 issues via PR #32732 (jobayer-4, JamesNK)
-- Attribution candidates pending review (Tier 4): 1 issue
+- PR-attributed issues (Tier 1-2): Linked via GitHub close references or keyword parsing
+- Attribution candidates pending review (Tier 4): 2 human contributors (bot-generated automation issues excluded)
 
-**Tier 3 Analysis (Current Cycle — May 2026)**:
-- **5 candidates processed**: 2 with confirmed PR linkages found, 3 bot-generated issues, 1 unlinked
-- **Confirmed PRs via Tier 3 lookup**: 2 issues linked to PR #32732 (merged 2026-05-17)
-  - @jobayer-4 #32608 — "Poor README" (closed 2026-05-16)
-  - @JamesNK #28868 — "Hang and timeout while running workflow" (closed 2026-04-30)
-- **Unlinked candidates for maintainer review (Tier 4)**:
-  - @arthurfvives #32974 — "Dry-Run Mode with imports (APM)" (closed 2026-05-22)
+**Tier 3-4 Analysis (Current Cycle — June 2026)**:
+- **4 candidates processed**: 2 human contributors, 2 automation-generated issues
+- **Human attribution candidates**:
+  - @arthurfvives #32974 — "Dry-Run Mode with imports (APM)" (closed 2026-05-22, NOT_PLANNED)
+  - @jobayer-4 #32608 — "Poor README" (closed 2026-05-16, NOT_PLANNED)
+- **Automation issues** (not attributed as community contributions):
+  - @app/github-actions #32423 — "[deep-report] Quick Start sample workflow defaults to Copilot" (closed 2026-05-15, NOT_PLANNED)
+  - @app/github-actions #31178 — "[aw-failures] Claude workflows hit max-turns burning..." (closed 2026-05-14, NOT_PLANNED)
 
-**Recent Attribution Notes**:
-- PR #32732 successfully closed multiple community issues related to README quality and workflow hang issues
-- Issue #32974 by @arthurfvives closed as NOT_PLANNED — needs maintainer review for attribution decision
-- Issues #32423 and #31178 are automation-generated (GitHub Actions bot), included in attribution list per labeling
+**Attribution Notes**:
+- Issues closed with stateReason: NOT_PLANNED are awaiting maintainer review for attribution decision
+- Automation-generated issues (GitHub Actions bot) are excluded from community contributor list
+- Two human contributors (#32974, #32608) are in the candidates section pending maintainer review
 
-**Last Updated**: 2026-05-30
+**Last Updated**: 2026-06-01
