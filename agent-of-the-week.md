@@ -9,3 +9,4 @@
 - 2026-05-28 | dead-code-removal-agent
 - 2026-05-29 | auto-triage-issues
 - 2026-06-01 | architecture-guardian
+- 2026-06-02 | scout
