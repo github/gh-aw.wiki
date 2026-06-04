@@ -1,36 +1,45 @@
-# All-Time Community Contributors
+# All-time Community Contributors
 
-See the [Community Contributions](https://github.com/github/gh-aw#-community-contributions) section in [README.md](https://github.com/github/gh-aw/blob/master/README.md) for the complete and authoritative list of all attributed community issues.
+This page maintains an up-to-date list of all community members whose issue reports were resolved in this project. Last updated: 2026-06-04.
 
-## Attribution Summary
+## Top Contributors (15+ issues)
 
-This wiki page maintains a summary link to the README.md community contributions section, which is updated automatically by the daily community attribution workflow. The list includes all community members whose issue reports have been resolved, organized by:
+- **@yskopets** (39 issues) — Most active contributor
+- **@samuelkahessay** (14 issues)
+- **@IEvangelist** (11 issues)
+- **@bbonafed** (20 issues) — Hall of fame contributor
+- **@jaroslawgajewski** (15 issues)
+- **@corygehr** (14 issues)
+- **@bryanchen-d** (14 issues)
+- **@theletterf** (14 issues)
 
-- **Direct issue contributions** — community members' issues resolved directly (stateReason: COMPLETED)
-- **PR-attributed issues** — community issues closed by merged pull requests
-- **Attribution candidates** — issues closed but requiring manual review for attribution
+## Active Contributors (10+ issues)
 
-### Latest Update (June 2026)
+- **@tore-unumed** (9 issues)
+- **@strawgate** (9 issues)
+- **@deyaaeldeen** (8 issues)
+- **@norrietaylor** (7 issues)
+- **@mrjf** (7 issues)
+- **@lpcox** (6 issues)
+- **@arthurfvives** (6 issues)
+- **@chrizbo** (6 issues)
+- **@mason-tim** (6 issues)
 
-**Total Community Contributions**: 462+ issues attributed
+## Emerging Contributors (5-9 issues)
 
-**Key Statistics**:
-- Direct issue contributions (Tier 0): 459 issues
-- PR-attributed issues (Tier 1-2): Linked via GitHub close references or keyword parsing
-- Attribution candidates pending review (Tier 4): 2 human contributors (bot-generated automation issues excluded)
+- **@sg650** (8 issues)
+- **@trask** (4 issues)
+- **@pholleran** (4 issues)
+- **@benissimo** (4 issues)
+- **@MauroDruwel** (4 issues)
+- **@jeffhandley** (5 issues)
+- **@kaovilai** (4 issues)
+- **@zarenner** (3 issues)
+- **@dfrysinger** (2 issues)
+- **@tsm-harmoney** (2 issues)
+- **@rabo-unumed** (3 issues)
 
-**Tier 3-4 Analysis (Current Cycle — June 2026)**:
-- **4 candidates processed**: 2 human contributors, 2 automation-generated issues
-- **Human attribution candidates**:
-  - @arthurfvives #32974 — "Dry-Run Mode with imports (APM)" (closed 2026-05-22, NOT_PLANNED)
-  - @jobayer-4 #32608 — "Poor README" (closed 2026-05-16, NOT_PLANNED)
-- **Automation issues** (not attributed as community contributions):
-  - @app/github-actions #32423 — "[deep-report] Quick Start sample workflow defaults to Copilot" (closed 2026-05-15, NOT_PLANNED)
-  - @app/github-actions #31178 — "[aw-failures] Claude workflows hit max-turns burning..." (closed 2026-05-14, NOT_PLANNED)
+---
 
-**Attribution Notes**:
-- Issues closed with stateReason: NOT_PLANNED are awaiting maintainer review for attribution decision
-- Automation-generated issues (GitHub Actions bot) are excluded from community contributor list
-- Two human contributors (#32974, #32608) are in the candidates section pending maintainer review
+**Thank you to all community members for helping improve GitHub Agentic Workflows!** Your issue reports are invaluable to the project.
 
-**Last Updated**: 2026-06-01
