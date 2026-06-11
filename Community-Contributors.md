@@ -1,6 +1,6 @@
 # All-time Community Contributors
 
-This page maintains an up-to-date list of all community members whose issue reports were resolved in this project. Last updated: 2026-06-09.
+This page maintains an up-to-date list of all community members whose issue reports were resolved in this project. Last updated: 2026-06-11.
 
 All entries below represent issues that were tagged with the `community` label, indicating they were explicitly identified as community contributions by maintainers.
 
@@ -14,7 +14,7 @@ All entries below represent issues that were tagged with the `community` label, 
 - @AlexDeMichieli: [#26645](https://github.com/github/gh-aw/issues/26645)
 - @anthonymastreanvae: [#32481](https://github.com/github/gh-aw/issues/32481), [#32479](https://github.com/github/gh-aw/issues/32479), [#30897](https://github.com/github/gh-aw/issues/30897), [#30841](https://github.com/github/gh-aw/issues/30841)
 - @apenab: [#25626](https://github.com/github/gh-aw/issues/25626)
-- @app/github-actions: [#31288](https://github.com/github/gh-aw/issues/31288), [#30740](https://github.com/github/gh-aw/issues/30740), [#29561](https://github.com/github/gh-aw/issues/29561), [#29343](https://github.com/github/gh-aw/issues/29343), [#26257](https://github.com/github/gh-aw/issues/26257), [#26256](https://github.com/github/gh-aw/issues/26256), [#26255](https://github.com/github/gh-aw/issues/26255), [#26254](https://github.com/github/gh-aw/issues/26254), [#26253](https://github.com/github/gh-aw/issues/26253)
+- @app/github-actions: [#38226](https://github.com/github/gh-aw/issues/38226), [#31288](https://github.com/github/gh-aw/issues/31288), [#30740](https://github.com/github/gh-aw/issues/30740), [#29561](https://github.com/github/gh-aw/issues/29561), [#29343](https://github.com/github/gh-aw/issues/29343), [#26257](https://github.com/github/gh-aw/issues/26257), [#26256](https://github.com/github/gh-aw/issues/26256), [#26255](https://github.com/github/gh-aw/issues/26255), [#26254](https://github.com/github/gh-aw/issues/26254), [#26253](https://github.com/github/gh-aw/issues/26253)
 - @arthurfvives: [#35682](https://github.com/github/gh-aw/issues/35682), [#35483](https://github.com/github/gh-aw/issues/35483), [#35157](https://github.com/github/gh-aw/issues/35157), [#30356](https://github.com/github/gh-aw/issues/30356), [#30088](https://github.com/github/gh-aw/issues/30088), [#26223](https://github.com/github/gh-aw/issues/26223), [#25993](https://github.com/github/gh-aw/issues/25993), [#25294](https://github.com/github/gh-aw/issues/25294)
 - @askpaisa: [#29240](https://github.com/github/gh-aw/issues/29240)
 - @b2pacific: [#28720](https://github.com/github/gh-aw/issues/28720)
