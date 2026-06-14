@@ -783,3 +783,24 @@ _For the complete list of all contributors and their contributions, see [README.
 ### @zkoppert
 - [#27741](https://github.com/github/gh-aw/issues/27741) Generated cleanup step missing chmod for firewall/audit directory — 2026-04-22 — direct issue
 
+
+---
+
+## ⚠️ Attribution Candidates Needing Review
+
+The following community issues were closed during this period but could not be automatically linked to a specific merged PR. Please verify whether they should be credited:
+
+### @arthurfvives
+- [#32974](https://github.com/github/gh-aw/issues/32974) Dry-Run Mode with imports (APM) — 2026-05-22 — closed NOT_PLANNED, no confirmed PR linkage found
+
+### @app/github-actions
+- [#36674](https://github.com/github/gh-aw/issues/36674) [deep-report] Quick-start docs: add Claude subscription-token-not-supported callout and define "frontmatter" — 2026-06-03 — closed NOT_PLANNED, no confirmed PR linkage found
+
+### @brase
+- [#36651](https://github.com/github/gh-aw/issues/36651) cross-repo create-pull-request can succeed and then fail with allowed-repos ERR_VALIDATION — 2026-06-03 — closed NOT_PLANNED, no confirmed PR linkage found
+
+### @jobayer-4
+- [#32608](https://github.com/github/gh-aw/issues/32608) Poor README — 2026-05-16 — closed NOT_PLANNED, no confirmed PR linkage found
+
+### @pelikhan
+- [#35783](https://github.com/github/gh-aw/issues/35783) Automatic cleanup of branches — 2026-06-03 — closed NOT_PLANNED, no confirmed PR linkage found
