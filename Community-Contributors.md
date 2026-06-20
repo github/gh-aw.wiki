@@ -1,6 +1,6 @@
 # All-time Community Contributors
 
-This page maintains an up-to-date list of all community members whose issue reports were resolved in this project. Last updated: 2026-06-19.
+This page maintains an up-to-date list of all community members whose issue reports were resolved in this project. Last updated: 2026-06-20.
 
 All entries below represent issues that were tagged with the `community` label, indicating they were explicitly identified as community contributions by maintainers.
 
@@ -9,7 +9,6 @@ All entries below represent issues that were tagged with the `community` label, 
 - **145+ community contributors** recognized
 - **470+ resolved community-identified issues**
 - **Tier 0–2**: Direct issues and GitHub-native closes (confirmed)
-- **Tier 3–4**: Candidates awaiting verification
 
 ## Latest Updates
 
@@ -23,7 +22,7 @@ The following community members have had their issues resolved in this project:
 2. **@corygehr** — 19 direct issues
 3. **@bbonafed** — 16 direct issues
 4. **@IEvangelist** — 12 direct issues
-5. **@jaroslawgajewski** — 12 direct issues
+5. **@jaroslawgajewski** — 11 direct issues
 6. **@tore-unumed** — 10 direct issues
 7. **@theletterf** — 14 direct issues
 8. **@bryanchen-d** — 13 direct issues
