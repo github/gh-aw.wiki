@@ -12,3 +12,4 @@
 - 2026-06-02 | scout
 - 2026-06-15 | aw-failure-investigator
 - 2026-06-19 | dead-code-removal-agent
+- 2026-06-29 | agent-persona-explorer
