@@ -14,4 +14,3 @@
 - 2026-06-19 | dead-code-removal-agent
 - 2026-06-29 | agent-persona-explorer
 - 2026-06-29 | design-decision-gate
-- 2026-07-03 | test-quality-sentinel
