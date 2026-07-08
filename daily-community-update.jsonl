@@ -1,0 +1,1 @@
+{"timestamp": "2026-07-08T03:30:31Z", "task": "daily-community-update", "status": "completed", "pr_created": true, "branch": "community-update-1783481492", "files_changed": 1, "contributors": 154, "issues_in_window": 124, "tier0_2_attributed": 430, "notes": "Updated README with pre-formatted Tier 0-2 data. Tier 3 candidates (5) and Tier 4 deferred for next run or manual review."}
