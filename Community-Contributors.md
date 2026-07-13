@@ -10,35 +10,33 @@ Thank you to all community members who have contributed issues and ideas to GitH
 
 The following community members have had the most issues resolved:
 
-- [@yskopets](https://github.com/yskopets) — 45 issues
+- [@yskopets](https://github.com/yskopets) — 51 issues
+- [@corygehr](https://github.com/corygehr) — 17 issues
+- [@theletterf](https://github.com/theletterf) — 14 issues
 - [@bryanchen-d](https://github.com/bryanchen-d) — 13 issues
 - [@IEvangelist](https://github.com/IEvangelist) — 12 issues
 - [@sg650](https://github.com/sg650) — 12 issues
 - [@app/github-actions](https://github.com/app/github-actions) — 10 issues (automation)
 - [@bbonafed](https://github.com/bbonafed) — 10 issues
 - [@tore-unumed](https://github.com/tore-unumed) — 10 issues
-- [@theletterf](https://github.com/theletterf) — 14 issues
-- [@corygehr](https://github.com/corygehr) — 17 issues
-- [@alondahari](https://github.com/alondahari) — 9 issues
 - [@anthonymastreanvae](https://github.com/anthonymastreanvae) — 10 issues
+- [@alondahari](https://github.com/alondahari) — 10 issues
 - [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 9 issues
 
 ## Recent Updates
 
-**Last Updated**: 2026-07-11
+**Last Updated**: 2026-07-13
 
 ### Tier 3 Attribution Processing (this run)
 
-The following community issue was reviewed during this run:
-- [@austenstone](https://github.com/austenstone): [#42874](https://github.com/github/gh-aw/issues/42874) — reviewed, no PR linkage found, marked NOT_PLANNED
+Five Tier 3 candidates were reviewed:
+- [@austenstone](https://github.com/austenstone): [#42874](https://github.com/github/gh-aw/issues/42874) — closed NOT_PLANNED, no PR linkage
+- [@martinbriley](https://github.com/martinbriley): [#42842](https://github.com/github/gh-aw/issues/42842) — closed NOT_PLANNED, no PR linkage
+- [@github-actions](https://github.com/github-actions): [#41256](https://github.com/github/gh-aw/issues/41256) — closed NOT_PLANNED (automation), no PR linkage
+- [@github-actions](https://github.com/github-actions): [#41255](https://github.com/github/gh-aw/issues/41255) — closed NOT_PLANNED (automation), no PR linkage
+- [@theletterf](https://github.com/theletterf): [#39904](https://github.com/github/gh-aw/issues/39904) — closed NOT_PLANNED, no PR linkage
 
-### Tier 4 Items (Ambiguous/Deferred)
-
-The following community issues closed during the review window but could not be linked to specific merged PRs:
-- [@martinbriley](https://github.com/martinbriley): [#42842](https://github.com/github/gh-aw/issues/42842) — reviewed, no PR linkage found, marked NOT_PLANNED
-- [@theletterf](https://github.com/theletterf): [#39904](https://github.com/github/gh-aw/issues/39904) — reviewed, no PR linkage found, marked NOT_PLANNED
-
-Note: Bot-generated issues ([#41256](https://github.com/github/gh-aw/issues/41256), [#41255](https://github.com/github/gh-aw/issues/41255)) authored by @app/github-actions are not counted as human contributions.
+**Result**: No new attributions added (all closed issues were marked NOT_PLANNED without PR resolution).
 
 ---
 
