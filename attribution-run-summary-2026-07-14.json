@@ -1,0 +1,64 @@
+{
+  "run_date": "2026-07-14T03:30:16.838+00:00",
+  "workflow": "Daily Community Attribution Updater",
+  "status": "completed",
+  
+  "attribution_summary": {
+    "tier0_completed_issues": 837,
+    "unique_contributors": 157,
+    "automation_bots": 1,
+    "total_recognized": 158
+  },
+  
+  "tier3_processing": {
+    "candidates_reviewed": 5,
+    "candidates_confirmed": 0,
+    "reason": "All 5 candidates were closed with state_reason: NOT_PLANNED (no resolution without PR linkage)"
+  },
+  
+  "tier4_candidates_for_review": [
+    {
+      "number": 42874,
+      "author": "austenstone",
+      "title": "[bug] Intake Triage agent job: MODULE_NOT_FOUND for merge_awf_model_multipliers.cjs",
+      "closed_date": "2026-07-04",
+      "state_reason": "NOT_PLANNED"
+    },
+    {
+      "number": 42842,
+      "author": "martinbriley",
+      "title": "Request that the sentiment functionality emit events for sentiment analysis",
+      "closed_date": "2026-07-05",
+      "state_reason": "NOT_PLANNED"
+    },
+    {
+      "number": 39904,
+      "author": "theletterf",
+      "title": "docs-pr-ai-menu: transient GitHub API 502 causes permanent workflow failure (no retries)",
+      "closed_date": "2026-06-18",
+      "state_reason": "NOT_PLANNED"
+    }
+  ],
+  
+  "contributor_count_changes": [
+    {
+      "author": "alondahari",
+      "old_count": 10,
+      "new_count": 11,
+      "change": "+1"
+    },
+    {
+      "author": "github-antoine-brechon",
+      "old_count": 3,
+      "new_count": 4,
+      "change": "+1"
+    }
+  ],
+  
+  "deliverables": {
+    "readme_updated": true,
+    "wiki_page_updated": true,
+    "pull_request_created": true,
+    "pr_branch": "community-attribution-update-2026-07-14"
+  }
+}

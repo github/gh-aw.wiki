@@ -4,7 +4,7 @@ Thank you to all community members who have contributed issues and ideas to GitH
 
 ## Contributors Overview
 
-**Total community members recognized**: 156 human contributors + 1 automation bot = 157 total
+**Total community members recognized**: 157 human contributors + 1 automation bot = 158 total
 
 ### Top Contributors (by issues resolved)
 
@@ -20,14 +20,15 @@ The following community members have had the most issues resolved:
 - [@bbonafed](https://github.com/bbonafed) — 10 issues
 - [@tore-unumed](https://github.com/tore-unumed) — 10 issues
 - [@anthonymastreanvae](https://github.com/anthonymastreanvae) — 10 issues
-- [@alondahari](https://github.com/alondahari) — 10 issues
+- [@alondahari](https://github.com/alondahari) — 11 issues
 - [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 9 issues
+- [@github-antoine-brechon](https://github.com/github-antoine-brechon) — 4 issues
 
 ## Recent Updates
 
-**Last Updated**: 2026-07-13
+**Last Updated**: 2026-07-14
 
-### Tier 3 Attribution Processing (this run)
+### Tier 3 Attribution Processing (this run — 2026-07-14)
 
 Five Tier 3 candidates were reviewed:
 - [@austenstone](https://github.com/austenstone): [#42874](https://github.com/github/gh-aw/issues/42874) — closed NOT_PLANNED, no PR linkage
