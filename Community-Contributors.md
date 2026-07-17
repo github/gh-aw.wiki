@@ -4,53 +4,55 @@ Thank you to all community members who have contributed issues and ideas to GitH
 
 ## Contributors Overview
 
-**Total community members recognized**: 161 human contributors + 1 automation bot = 162 total
+**Total community members recognized**: 265 contributors from Tiers 0-2 + 1 automation bot = 266 total
 
-### Top Contributors (by issues resolved)
+### Recent Updates
 
-The following community members have had the most issues resolved:
+**Last Updated**: 2026-07-17
 
-- [@yskopets](https://github.com/yskopets) — 51 issues
-- [@corygehr](https://github.com/corygehr) — 17 issues
-- [@theletterf](https://github.com/theletterf) — 14 issues
-- [@bryanchen-d](https://github.com/bryanchen-d) — 13 issues
-- [@IEvangelist](https://github.com/IEvangelist) — 12 issues
-- [@sg650](https://github.com/sg650) — 12 issues
-- [@app/github-actions](https://github.com/app/github-actions) — 10 issues (automation)
-- [@bbonafed](https://github.com/bbonafed) — 10 issues
-- [@tore-unumed](https://github.com/tore-unumed) — 10 issues
-- [@anthonymastreanvae](https://github.com/anthonymastreanvae) — 10 issues
-- [@alondahari](https://github.com/alondahari) — 11 issues
-- [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 9 issues
-- [@github-antoine-brechon](https://github.com/github-antoine-brechon) — 4 issues
+### Community Contributions Update (2026-07-17)
 
-## Recent Updates
+**README.md updated**: New contributors and updated counts from latest community-labeled issue resolutions.
 
-**Last Updated**: 2026-07-16
+**New contributors added this period**: @alvistar, @bshore-bf, @MrSanchez, @shawnHartsell, @ssulei7
 
-### Community Contributions Update (2026-07-16)
+**Updated contributor counts** (examples of increases):
+- [@bryanchen-d](https://github.com/bryanchen-d): 14 → 15 issues
+- [@ivancea](https://github.com/ivancea): 3 → 4 issues
+- [@mason-tim](https://github.com/mason-tim): 7 → 8 issues
+- [@straub](https://github.com/straub): 4 → 5 issues
 
-**README.md updated**: New contributors and issue counts reflect latest community-labeled issue resolutions.
+**Tier 3 Candidate Processing** (2026-07-17)
 
-**New contributors added**: @ianreay, @jsalmassy, @siyo-rms, @Tarekchehahde
-
-**Updated contributor counts**:
-- [@babaakihiro](https://github.com/babaakihiro): 1 → 2 issues
-- [@heiskr](https://github.com/heiskr): 2 → 3 issues
-
-**Tier 3 Attribution Processing (2026-07-16)**
-
-Five Tier 3 candidates were reviewed (same candidates as 2026-07-14):
+Five Tier 3 candidates were processed:
 - [@austenstone](https://github.com/austenstone): [#42874](https://github.com/github/gh-aw/issues/42874) — closed NOT_PLANNED, no PR linkage
 - [@martinbriley](https://github.com/martinbriley): [#42842](https://github.com/github/gh-aw/issues/42842) — closed NOT_PLANNED, no PR linkage
+- [@Tarekchehahde](https://github.com/Tarekchehahde): [#44987](https://github.com/github/gh-aw/issues/44987) — closed NOT_PLANNED, no PR linkage
 - [@github-actions](https://github.com/github-actions): [#41256](https://github.com/github/gh-aw/issues/41256) — closed NOT_PLANNED (automation), no PR linkage
 - [@github-actions](https://github.com/github-actions): [#41255](https://github.com/github/gh-aw/issues/41255) — closed NOT_PLANNED (automation), no PR linkage
-- [@theletterf](https://github.com/theletterf): [#39904](https://github.com/github/gh-aw/issues/39904) — closed NOT_PLANNED, no PR linkage
 
-**Result**: No new attributions added from Tier 3 (all closed issues were marked NOT_PLANNED without PR resolution). README.md updated with 4 new contributors from Tier 0-2 pre-formatted data.
+**Result**: No new attributions added from Tier 3. All 5 candidates were marked NOT_PLANNED and could not be linked to merged PRs.
 
 ---
 
+### Top Contributors (by issues resolved)
+
+- [@yskopets](https://github.com/yskopets) — 51 issues
+- [@corygehr](https://github.com/corygehr) — 20 issues
+- [@strawgate](https://github.com/strawgate) — 44 issues
+- [@samuelkahessay](https://github.com/samuelkahessay) — 29 issues
+- [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 26 issues
+
 See the detailed [🌍 Community Contributions section in README.md](../README.md#-community-contributions) for complete attribution by author and issue.
 
-For detailed contribution history, see the [README.md](../README.md).
+## Contribution Workflow
+
+The community attribution process uses a five-tier strategy:
+
+- **Tier 0**: Direct issue contributions — issues closed with `stateReason == "COMPLETED"`
+- **Tier 1**: GitHub-native closing references — issues closed by merged PRs via close-with-keyword
+- **Tier 2**: PR body keyword parsing — issues referenced in PR descriptions
+- **Tier 3**: Follow-up issue chains — indirect linkage through related issues
+- **Tier 4**: Ambiguous candidates — issues that may warrant manual review
+
+For detailed methodology, see the Community Attribution Strategy in the workflow.
