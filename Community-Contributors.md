@@ -4,55 +4,52 @@ Thank you to all community members who have contributed issues and ideas to GitH
 
 ## Contributors Overview
 
-**Total community members recognized**: 265 contributors from Tiers 0-2 + 1 automation bot = 266 total
+**Total community members recognized**: 262 contributors from Tiers 0-2 + automation bots
 
-### Recent Updates
+### Recent Update
 
-**Last Updated**: 2026-07-17
+**Last Updated**: 2026-07-21
 
-### Community Contributions Update (2026-07-17)
+The community contributions list has been updated with the latest resolved issues. See the comprehensive **[🌍 Community Contributions section in README.md](../README.md#-community-contributions)** for the complete author-by-author breakdown with issue titles and links.
 
-**README.md updated**: New contributors and updated counts from latest community-labeled issue resolutions.
+### Attribution by Tier
 
-**New contributors added this period**: @alvistar, @bshore-bf, @MrSanchez, @shawnHartsell, @ssulei7
+- **Tier 0 (Direct Issues)**: Issues closed as COMPLETED — direct contributions by community members
+- **Tier 1 (GitHub Close References)**: Issues closed via native close-with-keyword in merged PRs
+- **Tier 2 (PR Body Keywords)**: Issues referenced in PR descriptions using standard keywords
+- **Tier 3 (Follow-up Chains)**: Issues with indirect linkage through related issues
+- **Tier 4 (Ambiguous)**: Issues that may warrant manual review
 
-**Updated contributor counts** (examples of increases):
-- [@bryanchen-d](https://github.com/bryanchen-d): 14 → 15 issues
-- [@ivancea](https://github.com/ivancea): 3 → 4 issues
-- [@mason-tim](https://github.com/mason-tim): 7 → 8 issues
-- [@straub](https://github.com/straub): 4 → 5 issues
-
-**Tier 3 Candidate Processing** (2026-07-17)
-
-Five Tier 3 candidates were processed:
-- [@austenstone](https://github.com/austenstone): [#42874](https://github.com/github/gh-aw/issues/42874) — closed NOT_PLANNED, no PR linkage
-- [@martinbriley](https://github.com/martinbriley): [#42842](https://github.com/github/gh-aw/issues/42842) — closed NOT_PLANNED, no PR linkage
-- [@Tarekchehahde](https://github.com/Tarekchehahde): [#44987](https://github.com/github/gh-aw/issues/44987) — closed NOT_PLANNED, no PR linkage
-- [@github-actions](https://github.com/github-actions): [#41256](https://github.com/github/gh-aw/issues/41256) — closed NOT_PLANNED (automation), no PR linkage
-- [@github-actions](https://github.com/github-actions): [#41255](https://github.com/github/gh-aw/issues/41255) — closed NOT_PLANNED (automation), no PR linkage
-
-**Result**: No new attributions added from Tier 3. All 5 candidates were marked NOT_PLANNED and could not be linked to merged PRs.
-
----
-
-### Top Contributors (by issues resolved)
+### Top Contributors (by resolved issues)
 
 - [@yskopets](https://github.com/yskopets) — 51 issues
-- [@corygehr](https://github.com/corygehr) — 20 issues
 - [@strawgate](https://github.com/strawgate) — 44 issues
+- [@corygehr](https://github.com/corygehr) — 20 issues
 - [@samuelkahessay](https://github.com/samuelkahessay) — 29 issues
 - [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 26 issues
+- [@bbonafed](https://github.com/bbonafed) — 23 issues
+- [@bryanchen-d](https://github.com/bryanchen-d) — 15 issues
+- [@alondahari](https://github.com/alondahari) — 15 issues
+- [@benvillalobos](https://github.com/benvillalobos) — 12 issues
+- [@anthonymastreanvae](https://github.com/anthonymastreanvae) — 10 issues
 
-See the detailed [🌍 Community Contributions section in README.md](../README.md#-community-contributions) for complete attribution by author and issue.
+## How to Find Contributions by Author
+
+You can query issues by any author:
+
+```bash
+gh issue list --label community --author <username> --repo github/gh-aw
+```
+
+Example: `gh issue list --label community --author yskopets --repo github/gh-aw`
 
 ## Contribution Workflow
 
-The community attribution process uses a five-tier strategy:
+The community attribution process is fully automated:
 
-- **Tier 0**: Direct issue contributions — issues closed with `stateReason == "COMPLETED"`
-- **Tier 1**: GitHub-native closing references — issues closed by merged PRs via close-with-keyword
-- **Tier 2**: PR body keyword parsing — issues referenced in PR descriptions
-- **Tier 3**: Follow-up issue chains — indirect linkage through related issues
-- **Tier 4**: Ambiguous candidates — issues that may warrant manual review
+1. **Nightly runs** identify and attribute all community-labeled issues that were resolved
+2. **Five-tier strategy** ensures robust attribution across direct and indirect linkages
+3. **README.md** is updated with the latest contributor counts and details
+4. **This wiki page** maintains historical records across releases
 
-For detailed methodology, see the Community Attribution Strategy in the workflow.
+For detailed methodology on the attribution strategy, see the Daily Community Attribution Updater workflow.
