@@ -4,13 +4,13 @@ Thank you to all community members who have contributed issues and ideas to GitH
 
 ## Contributors Overview
 
-**Total community members recognized**: 262 contributors from Tiers 0-2 + automation bots
+**Total community members recognized**: 264 contributors from Tiers 0-2 + automation bots
 
 ### Recent Update
 
-**Last Updated**: 2026-07-21
+**Last Updated**: 2026-07-22
 
-The community contributions list has been updated with the latest resolved issues. See the comprehensive **[🌍 Community Contributions section in README.md](../README.md#-community-contributions)** for the complete author-by-author breakdown with issue titles and links.
+The community contributions list has been updated with the latest resolved issues. Recent updates include new contributions from members like @alondahari (17 issues), @arabkin (1 issue), and others. See the comprehensive **[🌍 Community Contributions section in README.md](../README.md#-community-contributions)** for the complete author-by-author breakdown with issue titles and links.
 
 ### Attribution by Tier
 
@@ -24,12 +24,12 @@ The community contributions list has been updated with the latest resolved issue
 
 - [@yskopets](https://github.com/yskopets) — 51 issues
 - [@strawgate](https://github.com/strawgate) — 44 issues
-- [@corygehr](https://github.com/corygehr) — 20 issues
 - [@samuelkahessay](https://github.com/samuelkahessay) — 29 issues
 - [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 26 issues
 - [@bbonafed](https://github.com/bbonafed) — 23 issues
+- [@corygehr](https://github.com/corygehr) — 20 issues
 - [@bryanchen-d](https://github.com/bryanchen-d) — 15 issues
-- [@alondahari](https://github.com/alondahari) — 15 issues
+- [@alondahari](https://github.com/alondahari) — 17 issues
 - [@benvillalobos](https://github.com/benvillalobos) — 12 issues
 - [@anthonymastreanvae](https://github.com/anthonymastreanvae) — 10 issues
 
