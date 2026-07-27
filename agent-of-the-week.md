@@ -15,3 +15,4 @@
 - 2026-06-29 | agent-persona-explorer
 - 2026-06-29 | design-decision-gate
 - 2026-07-15 | dependabot-burner
+- 2026-07-27 | daily-github-docs-seo-optimizer
