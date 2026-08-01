@@ -17,8 +17,8 @@ This page honors all community members whose issues and contributions have been 
 
 ### Recent Tier 3/4 Attributions (Pending Review)
 
-- **@austenstone** [#42874](https://github.com/github/gh-aw/issues/42874) [bug] Intake Triage agent job: MODULE_NOT_FOUND for merge_awf_model_multipliers.cjs (5 failures in 8d, v0.77.5) — 2026-07-04 — ⚠️ pending review
-- **@bryanchen-d** [#47156](https://github.com/github/gh-aw/issues/47156) safe-outputs: configured GH_AW_GITHUB_TOKEN shadows checkout token — 2026-07-22 — ⚠️ pending review
-- **@G1Vh** [#37808](https://github.com/github/gh-aw/issues/37808) `opencode` engine rejects `deepseek` (and google/groq/mistral/xai) providers present in `openCodeProviderDomains` — 2026-07-09 — ⚠️ pending review
-- **@martinbriley** [#42842](https://github.com/github/gh-aw/issues/42842) Request that the sentiment functionality emit events for sentiment analysis — 2026-07-05 — ⚠️ pending review
-- **@Tarekchehahde** [#44987](https://github.com/github/gh-aw/issues/44987) Document self-hosted Kubernetes DinD prerequisites for gh-aw (#40107) — 2026-07-16 — _(via follow-up #40107)_
+- **@austenstone** [#42874](https://github.com/github/gh-aw/issues/42874) [bug] Intake Triage agent job: MODULE_NOT_FOUND for merge_awf_model_multipliers.cjs (5 failures in 8d, v0.77.5) — 2026-07-04 — no confirmed PR linkage found
+- **@bryanchen-d** [#47156](https://github.com/github/gh-aw/issues/47156) safe-outputs: configured GH_AW_GITHUB_TOKEN shadows checkout token — 2026-07-22 — no confirmed PR linkage found
+- **@G1Vh** [#37808](https://github.com/github/gh-aw/issues/37808) `opencode` engine rejects `deepseek` (and google/groq/mistral/xai) providers present in `openCodeProviderDomains` — 2026-07-09 — no confirmed PR linkage found
+- **@martinbriley** [#42842](https://github.com/github/gh-aw/issues/42842) Request that the sentiment functionality emit events for sentiment analysis — 2026-07-05 — no confirmed PR linkage found
+- **@Tarekchehahde** [#44987](https://github.com/github/gh-aw/issues/44987) Document self-hosted Kubernetes DinD prerequisites for gh-aw (#40107) — 2026-07-16 — no confirmed PR linkage found
