@@ -8,7 +8,7 @@ This page honors all community members whose issues and contributions have been 
 
 ### Latest Attribution Run
 
-- **Date:** 2026-08-05
+- **Date:** 2026-08-07
 - **Confirmed contributions (Tier 0-2):** 950 issues
 - **Tier 3 lookup candidates:** 5 issues processed (0 confirmed via follow-up)
 - **Issues needing review (Tier 4):** 5 issues
