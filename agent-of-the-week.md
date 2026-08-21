@@ -16,3 +16,4 @@
 - 2026-06-29 | design-decision-gate
 - 2026-07-15 | dependabot-burner
 - 2026-07-27 | daily-github-docs-seo-optimizer
+- 2026-08-21 | code-simplifier
