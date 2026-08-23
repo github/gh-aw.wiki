@@ -2,7 +2,7 @@
 
 This page recognizes community members whose issue reports have been resolved in gh-aw.
 
-**Last Updated:** 2026-08-22
+**Last Updated:** 2026-08-23
 
 For a quick summary of contributors, see the [Community Contributions section in README.md](../README.md#-community-contributions).
 
@@ -10,8 +10,8 @@ For a quick summary of contributors, see the [Community Contributions section in
 
 Community members are listed in alphabetical order below. For each contributor, we recognize their resolved issues. (Entries are trimmed to fit in the wiki constraint; see README.md for the full list.)
 
-- **Total Community Contributors:** 310
-- **Total Resolved Issues:** 1034
+- **Total Community Contributors:** 311
+- **Total Resolved Issues:** 1037
 
 ### Top Contributors
 
