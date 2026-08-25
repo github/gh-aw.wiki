@@ -2,16 +2,16 @@
 
 This page recognizes community members whose issue reports have been resolved in gh-aw.
 
-**Last Updated:** 2026-08-23
+**Last Updated:** 2026-08-25
 
 For a quick summary of contributors, see the [Community Contributions section in README.md](../README.md#-community-contributions).
 
 ## All Contributors by Issue Count
 
-Community members are listed in alphabetical order below. For each contributor, we recognize their resolved issues. (Entries are trimmed to fit in the wiki constraint; see README.md for the full list.)
+Community members are listed in alphabetical order below. For each contributor, we recognize their resolved issues.
 
-- **Total Community Contributors:** 311
-- **Total Resolved Issues:** 1037
+- **Total Community Contributors:** 313
+- **Total Resolved Issues:** 1,051
 
 ### Top Contributors
 
@@ -19,7 +19,7 @@ The following 30 contributors have had the most issues resolved:
 
 1. [@yskopets](https://github.com/yskopets) — 53 issues
 2. [@strawgate](https://github.com/strawgate) — 48 issues
-3. [@dsyme](https://github.com/dsyme) — 35 issues
+3. [@dsyme](https://github.com/dsyme) — 37 issues
 4. [@samuelkahessay](https://github.com/samuelkahessay) — 30 issues
 5. [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 27 issues
 6. [@theletterf](https://github.com/theletterf) — 25 issues
