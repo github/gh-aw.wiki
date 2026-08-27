@@ -2,7 +2,7 @@
 
 This page recognizes community members whose issue reports have been resolved in gh-aw.
 
-**Last Updated:** 2026-08-26
+**Last Updated:** 2026-08-27
 
 For a quick summary of contributors, see the [Community Contributions section in README.md](../README.md#-community-contributions).
 
@@ -11,7 +11,7 @@ For a quick summary of contributors, see the [Community Contributions section in
 Community members are listed in alphabetical order below. For each contributor, we recognize their resolved issues.
 
 - **Total Community Contributors:** 316
-- **Total Resolved Issues:** 1,050
+- **Total Resolved Issues:** 1,050+
 
 ### Top Contributors
 
@@ -19,7 +19,7 @@ The following 30 contributors have had the most issues resolved:
 
 1. [@yskopets](https://github.com/yskopets) — 53 issues
 2. [@strawgate](https://github.com/strawgate) — 48 issues
-3. [@dsyme](https://github.com/dsyme) — 37 issues
+3. [@dsyme](https://github.com/dsyme) — 38 issues
 4. [@samuelkahessay](https://github.com/samuelkahessay) — 30 issues
 5. [@jaroslawgajewski](https://github.com/jaroslawgajewski) — 27 issues
 6. [@theletterf](https://github.com/theletterf) — 25 issues
@@ -47,6 +47,12 @@ The following 30 contributors have had the most issues resolved:
 28. [@Calidus](https://github.com/Calidus) — 8 issues
 29. [@lpcox](https://github.com/lpcox) — 8 issues
 30. [@mason-tim](https://github.com/mason-tim) — 8 issues
+
+### Attribution Notes
+
+**Recent Candidates (Aug 2026):**
+- [@jeffhandley](https://github.com/jeffhandley) — [#41994](https://github.com/github/gh-aw/issues/41994) (closed NOT_PLANNED — awaiting maintainer review)
+- [@silambarasan](https://github.com/silambarasan) — [#55516](https://github.com/github/gh-aw/issues/55516) (closed NOT_PLANNED — awaiting maintainer review)
 
 For a complete list of all contributors and their issues, see the [Community Contributions section in README.md](../README.md#-community-contributions).
 
