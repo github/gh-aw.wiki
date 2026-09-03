@@ -743,3 +743,12 @@ This page honors community members who reported issues that were resolved in Git
 - [#38564](https://github.com/github/gh-aw/issues/38564) Feature: agent-job-level if:/
 eeds: hook to gate the agent on a custom setup job
 
+
+---
+
+## Note: Unresolved Community Issues (NOT_PLANNED)
+
+The following community issues were closed during the recent review period but were marked as NOT_PLANNED (intentionally declined for this release). These are noted for transparency but are not yet resolved contributions:
+
+- **@***REDACTED***** for [#57520: Recreate the Dreaming task router as a repository skill](https://github.com/github/gh-aw/issues/57520) — closed 2026-09-01
+- **@silambarasan** for [#55516: GH_AW_GITHUB_TOKEN secret not propagated to safeoutputs MCP container in agent job](https://github.com/github/gh-aw/issues/55516) — closed 2026-08-25
