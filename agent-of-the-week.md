@@ -18,3 +18,4 @@
 - 2026-07-27 | daily-github-docs-seo-optimizer
 - 2026-08-21 | code-simplifier
 - 2026-09-01 | pr-sous-chef
+- 2026-09-07 | dead-code-remover
