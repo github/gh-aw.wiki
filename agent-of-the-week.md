@@ -26,3 +26,4 @@
 - 2026-09-23 | daily-caveman-optimizer
 - 2026-09-25 | daily-vulnhunter-scan
 - 2026-09-28 | ci-coach
+- 2026-10-05 | daily-arxiv-researcher
