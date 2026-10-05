@@ -191,7 +191,6 @@ This page honors community members who reported issues that were resolved in Git
 - [#41172](https://github.com/github/gh-aw/issues/41172) fix(footer): footer shows "for issue #N" when triggered by PR — should say "for PR #N" — 2026-06-24
 - [#38575](https://github.com/github/gh-aw/issues/38575) `400 bad request: Authorization header is badly formatted` - GHE — 2026-06-23
 - [#38341](https://github.com/github/gh-aw/issues/38341) `queue: max` in Concurrency Blocks — 2026-06-24
-- [#34917](https://github.com/github/gh-aw/issues/34917) [bug] mask_otlp_headers.sh should ignore short ::add-mask:: values on GHES to prevent over-masking logs — 2026-05-26
 - [#33644](https://github.com/github/gh-aw/issues/33644) Mark agent spans as Langfuse "generation" observations and (opt-in) emit prompt/completion content — 2026-05-23
 - [#33640](https://github.com/github/gh-aw/issues/33640) Emit langfuse.session.id and langfuse.user.id (with session.id/user.id aliases) so Langfuse populates Sessions and Users views — 2026-05-23
 - [#31678](https://github.com/github/gh-aw/issues/31678) Workflow-Specific OTEL Service Names — 2026-05-16
