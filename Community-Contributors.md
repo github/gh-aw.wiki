@@ -6,65 +6,32 @@ This page highlights the most active community contributors. For a complete list
 
 ## Most Active Contributors
 
-### @yskopets
+### @bbonafed
 
-_53 issues reported_
-- [#49424](https://github.com/github/gh-aw/issues/49424) Non-Copilot stdio/container MCP server env secrets are raw-substituted into gateway JSON config, breaking on quote/backslash characters
-- [#43846](https://github.com/github/gh-aw/issues/43846) discussion-task-miner: repo-memory never persists — Step 1/6 write to a subdirectory excluded by the default file-glob
-- [#39605](https://github.com/github/gh-aw/issues/39605) Feature: configurable custom OTel resource attributes for observability traces
-- [#39595](https://github.com/github/gh-aw/issues/39595) OTEL_RESOURCE_ATTRIBUTES: un-encoded workflow names (spaces) make strict OTel consumers discard the entire resource
-- [#39462](https://github.com/github/gh-aw/issues/39462) engine.env: non-string values (numbers/booleans) are silently dropped at compile time
-
-
-### @strawgate
-
-_48 issues reported_
-- [#51723](https://github.com/github/gh-aw/issues/51723) Skip ripgrep apt install when rg is already available on custom runners
-- [#51513](https://github.com/github/gh-aw/issues/51513) upload-asset: concurrent runs race on the shared assets branch (single non-retried push)
-- [#51373](https://github.com/github/gh-aw/issues/51373) Copilot engine: spawn /usr/local/bin/copilot ENOENT on tool-cache hit (installer skips wrapper when GITHUB_PATH is set)
-- [#47365](https://github.com/github/gh-aw/issues/47365) models.providers custom pricing never reaches the api-proxy; custom/BYOK models still 400 with unknown_model_ai_credits
-- [#43307](https://github.com/github/gh-aw/issues/43307) gh-aw-firewall images emitted tag-only in v0.82.2 lock files (regression of #38561)
-
-
-### @jaroslawgajewski
-
-_43 issues reported_
-- [#67175](https://github.com/github/gh-aw/issues/67175) Downstream jobs read needs.activation.outputs.target_repo, but activation does not declare it in most workflows
-- [#67172](https://github.com/github/gh-aw/issues/67172) agentics-maintenance.yml sets DEBUG: "*" on the forecast step, flooding logs with HTTP internals
-- [#67157](https://github.com/github/gh-aw/issues/67157) on.bots entry for the Copilot coding agent is ignored: bot status check requires a collaborator that does not exist
-- [#67156](https://github.com/github/gh-aw/issues/67156) OTEL_EXPORTER_OTLP_HEADERS and GH_AW_OTLP_ENDPOINTS reach the agent sandbox through awf --env-all
-- [#67155](https://github.com/github/gh-aw/issues/67155) Checkout PR branch refuses GitHub Apps listed in on.bots for comment-triggered workflows
-
-
-### @dsyme
-
-_39 issues reported_
-- [#56145](https://github.com/github/gh-aw/issues/56145) MCP gateway health timeout races backend startup timeout at 120 seconds
-- [#56050](https://github.com/github/gh-aw/issues/56050) add-labels doesn't create labels if missing and there's no option to do this.
-- [#55468](https://github.com/github/gh-aw/issues/55468) Proposal: support top-level `doclink` workflow frontmatter
-- [#55462](https://github.com/github/gh-aw/issues/55462) Proposal: add `gh aw edit` for schema-aware workflow configuration changes
-- [#52018](https://github.com/github/gh-aw/issues/52018) repo-memory and cache-memory: add a custom validation extension point before accepting updates
-
-
-### @samuelkahessay
-
-_30 issues reported_
-- [#33016](https://github.com/github/gh-aw/issues/33016) Generated locks emit secret-shaped dummy COPILOT_API_KEY value
-- [#33015](https://github.com/github/gh-aw/issues/33015) tools.github.allowed-repos cannot express current repository for generated workflows
-- [#24756](https://github.com/github/gh-aw/issues/24756) gh-aw treats a comment-based review verdict as successful even when the agent only reported tool failures
-- [#24755](https://github.com/github/gh-aw/issues/24755) bot-gated PR review runs can disappear with no review check or surfaced skip reason
-- [#24754](https://github.com/github/gh-aw/issues/24754) gh-aw MCP server exposes 8 CLI tools but not `checks`, forcing review workflows to shell out to `gh aw checks`
-
-
-### @theletterf
-
-_28 issues reported_
-- [#66203](https://github.com/github/gh-aw/issues/66203) Threat detection inherits the main engine's provider env when it runs on a different engine
-- [#63221](https://github.com/github/gh-aw/issues/63221) Successful 200 NONE_NONE records produce false firewall blocked-domain warnings
-- [#62167](https://github.com/github/gh-aw/issues/62167) claude engine: base-folder restore deletes APM-installed .claude/skills before the agent starts
-- [#54296](https://github.com/github/gh-aw/issues/54296) Codex harness retries deterministic 400 invalid_request_error as "partial execution"
-- [#54048](https://github.com/github/gh-aw/issues/54048) Secret validation accepts the literal string "null", deferring failure to an opaque upstream 401
-
+_23 issues reported_
+- [#29174](https://github.com/github/gh-aw/issues/29174) Feature: allow expression inputs for safe-output list constraints
+- [#29173](https://github.com/github/gh-aw/issues/29173) Feature: parameterize safe-output PR policy fields in workflow_call workflows
+- [#29172](https://github.com/github/gh-aw/issues/29172) Feature: parameterize safe-output boolean controls for reusable workflows
+- [#29171](https://github.com/github/gh-aw/issues/29171) Feature: allow safe-outputs.threat-detection to be controlled by workflow_call inputs
+- [#27670](https://github.com/github/gh-aw/issues/27670) on.github-app credentials cannot be sourced from a custom job's outputs (jobs.{pre_activation,activation}.pre-steps splicing/needs bugs + missing on.needs API)
+- [#27472](https://github.com/github/gh-aw/issues/27472) Allow extending safe_outputs.needs from frontmatter for custom credential-supply jobs
+- [#26719](https://github.com/github/gh-aw/issues/26719) pre-steps outputs unavailable to safe_outputs/conclusion/activation jobs that mint GitHub App tokens
+- [#26045](https://github.com/github/gh-aw/issues/26045) bug: sandbox agent fails with `Argument list too long` (E2BIG) when prompt + env exceed ARG_MAX
+- [#26043](https://github.com/github/gh-aw/issues/26043) on.github-token not propagated to checkout and hash check steps in activation job (breaks cross-org workflow_call)
+- [#25646](https://github.com/github/gh-aw/issues/25646) Compiler does not forward OIDC env vars to MCP Gateway `docker run` command
+- [#25224](https://github.com/github/gh-aw/issues/25224) MCP Gateway container missing `ACTIONS_ID_TOKEN_REQUEST_URL` / `ACTIONS_ID_TOKEN_REQUEST_TOKEN` env vars
+- [#24949](https://github.com/github/gh-aw/issues/24949) Cross-org workflow_call: resolve_host_repo, checkout, and hash check all fail
+- [#24918](https://github.com/github/gh-aw/issues/24918) Cross-repo workflow_call: hash check fails because github.workflow_ref and GITHUB_EVENT_NAME resolve to caller, not callee
+- [#24896](https://github.com/github/gh-aw/issues/24896) Runtime import resolver does not handle repo-root-absolute paths (leading /)
+- [#24323](https://github.com/github/gh-aw/issues/24323) `auth` field on HTTP MCP servers rejected by frontmatter schema validation
+- [#23900](https://github.com/github/gh-aw/issues/23900) Fix: Flexible import path resolution and cross-repo agent imports
+- [#23724](https://github.com/github/gh-aw/issues/23724) Ask: Runtime Parameterization of Compile-Time Frontmatter Fields
+- [#23566](https://github.com/github/gh-aw/issues/23566) Feature Request: GitHub OIDC token support for custom HTTP MCP server authentication
+- [#22564](https://github.com/github/gh-aw/issues/22564) PR #22012 fix for `create-pull-request` signed commits on new branches is incorrect — `createCommitOnBranch` does not auto-create branches
+- [#21990](https://github.com/github/gh-aw/issues/21990) `create-pull-request` signed commits fail when branch does not yet exist on remote
+- [#20801](https://github.com/github/gh-aw/issues/20801) Feature Request: `skip-if-no-match` / `skip-if-match` support for cross-repo and org-wide queries
+- [#20378](https://github.com/github/gh-aw/issues/20378) `environment:` frontmatter field not propagated to `safe_outputs` job — breaks environment-level secrets
+- [#18542](https://github.com/github/gh-aw/issues/18542) Support for external secret managers
 
 ### @bryanchen-d
 
@@ -74,17 +41,26 @@ _25 issues reported_
 - [#50740](https://github.com/github/gh-aw/issues/50740) push_to_pull_request_branch cannot apply HEAD-only filtered bundles
 - [#50670](https://github.com/github/gh-aw/issues/50670) Filtered bundle generation runs checkout hooks and misreports valid branches as missing
 - [#50362](https://github.com/github/gh-aw/issues/50362) v0.84.4: checkout@v7 includeIf credential still causes duplicate Authorization headers
-
-
-### @bbonafed
-
-_23 issues reported_
-- [#29174](https://github.com/github/gh-aw/issues/29174) Feature: allow expression inputs for safe-output list constraints
-- [#29173](https://github.com/github/gh-aw/issues/29173) Feature: parameterize safe-output PR policy fields in workflow_call workflows
-- [#29172](https://github.com/github/gh-aw/issues/29172) Feature: parameterize safe-output boolean controls for reusable workflows
-- [#29171](https://github.com/github/gh-aw/issues/29171) Feature: allow safe-outputs.threat-detection to be controlled by workflow_call inputs
-- [#27670](https://github.com/github/gh-aw/issues/27670) on.github-app credentials cannot be sourced from a custom job's outputs (jobs.{pre_activation,activation}.pre-steps splicing/needs bugs + missing on.needs API)
-
+- [#48952](https://github.com/github/gh-aw/issues/48952) v0.83.5: fork create_pull_request still sends duplicate Authorization headers
+- [#48414](https://github.com/github/gh-aw/issues/48414) Fork-backed create_pull_request fails with duplicate Authorization HTTP 400
+- [#47157](https://github.com/github/gh-aw/issues/47157) current checkout: post-agent git credentials assume workspace root
+- [#47147](https://github.com/github/gh-aw/issues/47147) trial: remote install omits runtime-import dependencies
+- [#47146](https://github.com/github/gh-aw/issues/47146) trial: logical-repo rewrite duplicates existing checkout with mapping
+- [#45836](https://github.com/github/gh-aw/issues/45836) Support fork-backed pull requests in safe outputs
+- [#35284](https://github.com/github/gh-aw/issues/35284) Feature request: post-agent-steps section that runs after the safe_outputs job
+- [#35283](https://github.com/github/gh-aw/issues/35283) add-reviewer safe-output: ignores target-repo + does not use GraphQL botIds for Copilot bot
+- [#35075](https://github.com/github/gh-aw/issues/35075) Intermittent `400 The requested model is not supported` for `claude-opus-4.6` — model catalogue varies between runs (30 vs 39 models)
+- [#34109](https://github.com/github/gh-aw/issues/34109) Add a sync-with-base / rebase primitive for merge-conflict-resolution workflows
+- [#34108](https://github.com/github/gh-aw/issues/34108) push_to_pull_request_branch: patch base should be the PR's current head SHA, not the target repo's base branch
+- [#30866](https://github.com/github/gh-aw/issues/30866) AWF JSON-config printf emits unescaped `$schema`, bash expands to empty key, AWF rejects with `config. is not supported`
+- [#30704](https://github.com/github/gh-aw/issues/30704) feat: lightweight `gh aw lint` — actionlint-only over existing .lock.yml files (no recompile, no zizmor/poutine)
+- [#30695](https://github.com/github/gh-aw/issues/30695) Compiler JSON-encodes `&&` to `\u0026\u0026` inside `${{ }}` expressions in AWF config printf, breaking workflow parse
+- [#30472](https://github.com/github/gh-aw/issues/30472) compiler: buildSharedPRCheckoutSteps ignores push-to-pull-request-branch.target-repo (and update-pull-request.target-repo) when create-pull-request is not configured
+- [#28774](https://github.com/github/gh-aw/issues/28774) copilot-driver: --continue retry fails with 'No authentication information found' after mid-stream server error, no recovery path
+- [#26696](https://github.com/github/gh-aw/issues/26696) MCP Gateway: port 80 health check fails with no retry on transient container startup delay
+- [#26487](https://github.com/github/gh-aw/issues/26487) markdown.md 4-backtick rule is over-applied to standalone code blocks (e.g. mermaid)
+- [#25719](https://github.com/github/gh-aw/issues/25719) bug: compiler single-quotes `--allow-domains` breaking `${{ }}` GA expressions, causing HTTP 422 on workflow dispatch
+- [#23265](https://github.com/github/gh-aw/issues/23265) Agent fails with "Failed to get response from the AI model; retried 5 times" after noop safe-output
 
 ### @corygehr
 
@@ -94,415 +70,287 @@ _22 issues reported_
 - [#38681](https://github.com/github/gh-aw/issues/38681) `gh aw fix`: `move-step-run-expressions-to-env-bindings` codemod inserts invalid env bindings when GitHub expressions appear in bash comments
 - [#38214](https://github.com/github/gh-aw/issues/38214) v0.79.2: PR #38154 (checkout manifest refactor) is not in the released tag
 - [#38150](https://github.com/github/gh-aw/issues/38150) Compile fails on v0.78.3+: auto-injected "Build checkout manifest" step embeds workflow_dispatch input expressions directly into shell, tripping template-injection linter
-
-
-### @alondahari
-
-_18 issues reported_
-- [#64443](https://github.com/github/gh-aw/issues/64443) close-issue: intent-path failures silently fall back to an unreviewed legacy close
-- [#46925](https://github.com/github/gh-aw/issues/46925) Expose schema-derived safeoutputs CLI syntax and validate strict labels synchronously
-- [#46853](https://github.com/github/gh-aw/issues/46853) Intent-aware mutation descriptions should encourage optional metadata and clearly require strict metadata
-- [#46833](https://github.com/github/gh-aw/issues/46833) Issue-intent handlers use wrong payload shape (close_issue + assign_to_agent): metadata must be nested, not top-level
-- [#46825](https://github.com/github/gh-aw/issues/46825) Allow close_issue agents to choose from permitted state reasons at runtime
-
-
-### @tore-unumed
-
-_17 issues reported_
-- [#60021](https://github.com/github/gh-aw/issues/60021) safe-outputs: find_repo_checkout git-scan fallback cannot see step-cloned repositories inside the container (dubious ownership); error message points at actions/checkout which fails the same way
-- [#36885](https://github.com/github/gh-aw/issues/36885) Cache read tokens are reported as 0 in run usage despite cache hits in per-response metadata
-- [#35446](https://github.com/github/gh-aw/issues/35446) Sub-agent model selection is ignored and the parent session model is used instead
-- [#35159](https://github.com/github/gh-aw/issues/35159) safe_outputs: cross-repo base_branch still causes checkout failure (not fixed in v0.76.1)
-- [#33545](https://github.com/github/gh-aw/issues/33545) safe-outputs: base_branch derived from target repo HEAD causes extract-base-branch to checkout wrong branch
-
-
-### @sg650
-
-_16 issues reported_
-- [#52161](https://github.com/github/gh-aw/issues/52161) BUG: on a non-default-branch workflow_dispatch, generate_git_patch bases the patch on the default branch instead of GITHUB_SHA
-- [#52140](https://github.com/github/gh-aw/issues/52140) BUG: v0.86.2 does not fix #51433 — `--allow-host-service-ports` is inert because `legacy-security` never leaves network-isolation mode (your smoke-service-ports test cannot pass)
-- [#51433](https://github.com/github/gh-aw/issues/51433) BUG: `services:` ports are unreachable from the sandboxed agent — `--allow-host-ports` is hardcoded and `allowHostServicePorts` is never emitted
-- [#45787](https://github.com/github/gh-aw/issues/45787) update_issue body is capped at 10 KB while create_issue / add_comment allow 65 KB
-- [#44073](https://github.com/github/gh-aw/issues/44073) Extra empty commit for CI triggering is pushed as github-actions[bot], so GH_AW_CI_TRIGGER_TOKEN / github-token-for-extra-empty-commit does not trigger CI
-
-
-### @benissimo
-
-_14 issues reported_
-- [#68453](https://github.com/github/gh-aw/issues/68453) Codex context-rebuild circuit breaker: document its env vars and give guidance for long runs that are still making progress
-- [#64953](https://github.com/github/gh-aw/issues/64953) Claude engine: pass --strict-mcp-config to avoid a TCP_DENIED for api.anthropic.com on every run
-- [#62948](https://github.com/github/gh-aw/issues/62948) Unified 'agent' artifact bundles the agent's scratch dir unconditionally, ballooning re-download cost for every downstream job
-- [#62942](https://github.com/github/gh-aw/issues/62942) gh aw audit: single-run mode unconditionally downloads a second 'baseline' run's full artifacts
-- [#61584](https://github.com/github/gh-aw/issues/61584) Claude engine: ${{ experiments.model }} not rewritten — workflow fails to parse with 'Unrecognized named-value: experiments'
-
-
-### @IEvangelist
-
-_14 issues reported_
-- [#50905](https://github.com/github/gh-aw/issues/50905) safe-outputs checkout auto-detection downgrades contents: write to read
-- [#43021](https://github.com/github/gh-aw/issues/43021) SideRepoOps maintenance workflow ignores github-app checkout auth and falls back to unset GH_AW_GITHUB_TOKEN
-- [#34998](https://github.com/github/gh-aw/issues/34998) safe_outputs add_comment hard-fails on locked source PR (pr-docs-check recurring failures)
-- [#33285](https://github.com/github/gh-aw/issues/33285) create_pull_request: git am fallback also fails and cancels unrelated safe outputs — needs stronger retry
-- [#33069](https://github.com/github/gh-aw/issues/33069) Copilot CLI retry loop in copilot_driver.cjs is futile after entrypoint unsets COPILOT_GITHUB_TOKEN between attempts
-
-
-### @mnkiefer
-
-_13 issues reported_
-- [#56652](https://github.com/github/gh-aw/issues/56652) Safe-outputs JSON serialization escapes && as \u0026\u0026 and breaks compiled workflows
-- [#56006](https://github.com/github/gh-aw/issues/56006) `gh aw add` omits grader evaluator files from packages
-- [#54075](https://github.com/github/gh-aw/issues/54075) `gh aw update` does not install new includes added to an `aw.yml`
-- [#53937](https://github.com/github/gh-aw/issues/53937) Generated `Install ripgrep` step can block the agent job indefinitely
-- [#53932](https://github.com/github/gh-aw/issues/53932) `gh aw update` leaves shared package dependencies stale
-
-
-### @benvillalobos
-
-_12 issues reported_
-- [#25717](https://github.com/github/gh-aw/issues/25717) `inputs.*` expressions in prompt body not resolved when called via `workflow_call`
-- [#20885](https://github.com/github/gh-aw/issues/20885) Safe-outputs MCP transport silently closes on idle during long agent runs — no outputs produced, workflow reports success
-- [#19467](https://github.com/github/gh-aw/issues/19467) Default concurrency group for workflow_dispatch causes concurrent runs to cancel each other
-- [#18557](https://github.com/github/gh-aw/issues/18557) `network: { allowed: [] }` still allows infrastructure domains — same behavior as `network: {}`
-- [#18407](https://github.com/github/gh-aw/issues/18407) Feature request: per-tool call limits (`max-calls`) in `tools.github.allowed`
-
-
-### @jeffhandley
-
-_12 issues reported_
-- [#46499](https://github.com/github/gh-aw/issues/46499) Treat an empty expression-based engine.model as omitted
-- [#43924](https://github.com/github/gh-aw/issues/43924) Allow memory (comment-memory / cache-memory / repo-memory) to be consumed by a deterministic job that runs before the agent, for work-planning
-- [#43918](https://github.com/github/gh-aw/issues/43918) Allow frontmatter to augment the needs list of any compiler-generated job
-- [#43917](https://github.com/github/gh-aw/issues/43917) Threat detection 'needs' does not incorporate jobs in engine.env expressions
-- [#41993](https://github.com/github/gh-aw/issues/41993) Support repo-specific instruction overlays for installed gh-aw agents
-
-
-### @anthonymastreanvae
-
-_11 issues reported_
-- [#41043](https://github.com/github/gh-aw/issues/41043) engine: copilot never discovers APM-delivered skills (.agents/skills/) — supported, or inline-only?
-- [#39889](https://github.com/github/gh-aw/issues/39889) GitHub Enterprise Server (GHES) compatibility
-- [#39886](https://github.com/github/gh-aw/issues/39886) `gh aw trial` is unusable on GitHub Enterprise Server — git clone operations hardcode github.com (ignore `GH_HOST`)
-- [#39882](https://github.com/github/gh-aw/issues/39882) `gh aw compile` never prunes orphaned entries from `actions-lock.json`
-- [#39881](https://github.com/github/gh-aw/issues/39881) `gh aw trial --clone-repo` clones the source from github.com, ignoring `GH_HOST` (breaks on GitHub Enterprise Server)
-
-
-### @blozano-tt
-
-_11 issues reported_
-- [#63980](https://github.com/github/gh-aw/issues/63980) assign-to-agent: add required-labels support (other safe-outputs already have it)
-- [#63669](https://github.com/github/gh-aw/issues/63669) shared/pr-diff-data-fetch.md: 3 bugs in the slash-command / cache / error-handling paths
-- [#56121](https://github.com/github/gh-aw/issues/56121) dispatch-workflow: omitted `ref` on command (issue_comment) triggers silently dispatches the default branch, bypassing allowed-refs
-- [#54169](https://github.com/github/gh-aw/issues/54169) Question: gh-aw vs copilot review
-- [#50027](https://github.com/github/gh-aw/issues/50027) dispatch-workflow: per-call `ref` override lands in `inputs`, causing 422 "Unexpected inputs provided" and/or dispatching the wrong ref
-
-
-### @github-actions
-
-_11 issues reported_
-- [#51114](https://github.com/github/gh-aw/issues/51114) [deep-report] Investigate why the image/container/digest Copilot PR cluster has the lowest merge rate (58.8% vs 74.3% fleet average)
-- [#38226](https://github.com/github/gh-aw/issues/38226) [awf-feature-surfacing] AWF surfacing gaps: conditional `if:` imports, `dangerously-disable-sandbox-agent` flag, and `create_issue` body minLength
-- [#31288](https://github.com/github/gh-aw/issues/31288) [community-attribution] Workflow execution blocker: sandbox prevents data processing scripts
-- [#30740](https://github.com/github/gh-aw/issues/30740) [community-attribution] Community attribution workflow blocked: permission denied on data files
-- [#29561](https://github.com/github/gh-aw/issues/29561) [deep-report] Triage unlabeled community issue #29545 — Docs accessibility problem on Android Chrome
-
-
-### @johnwilliams-12
-
-_11 issues reported_
-- [#21205](https://github.com/github/gh-aw/issues/21205) `call-workflow` is not wired into the consolidated `safe_outputs` handler-manager path
-- [#21074](https://github.com/github/gh-aw/issues/21074) HTTP safe-outputs server does not register generated `call-workflow` tools
-- [#21071](https://github.com/github/gh-aw/issues/21071) `call-workflow` generated caller jobs omit required `permissions:` for reusable workflows
-- [#21062](https://github.com/github/gh-aw/issues/21062) `call-workflow` fan-out jobs do not forward declared `workflow_call.inputs` beyond payload
-- [#20821](https://github.com/github/gh-aw/issues/20821) GitHub App token fallback uses full slug instead of repo name in workflow_call relays
-
-
-### @MattSkala
-
-_11 issues reported_
-- [#67933](https://github.com/github/gh-aw/issues/67933) `add-comment`: option to edit the previous comment in place instead of posting a new one
-- [#66917](https://github.com/github/gh-aw/issues/66917) Daily AIC guardrail fails closed on transient 5xx and never restores scan cache for issues-triggered workflows
-- [#63987](https://github.com/github/gh-aw/issues/63987) gh-proxy: search-based gh commands still fail with "malformed version" after #58383
-- [#63223](https://github.com/github/gh-aw/issues/63223) Copilot installer may activate a cached CLI older than CopilotWebSearchMinVersion while the lock file grants web_search
-- [#61580](https://github.com/github/gh-aw/issues/61580) Slash command followed by CRLF is not activated (activation if: lacks '/cmd\r\n' shape)
-
-
-### @norrietaylor
-
-_11 issues reported_
-- [#61490](https://github.com/github/gh-aw/issues/61490) Copilot harness classifies AWF `max_cache_misses_exceeded` HTTP 403 as `authentication_failed` and retries the spent proxy; detection job surfaces nothing
-- [#61489](https://github.com/github/gh-aw/issues/61489) Threat detection ignores `max-turn-cache-misses`; detection always runs at the compile-time default (5)
-- [#54626](https://github.com/github/gh-aw/issues/54626) sandbox filesystem.allowWrite grants tool permissions instead of restricting writes (contradicts schema description)
-- [#37067](https://github.com/github/gh-aw/issues/37067) observability.otlp with headers produces invalid YAML in safe-outputs job (v0.74.3, v0.77.5)
-- [#36700](https://github.com/github/gh-aw/issues/36700) safe-outputs: deterministically normalize issue-closing keywords (un-backtick `Closes #N`) before create-pull-request / create-issue / add-comment
-
-
-### @deyaaeldeen
-
-_10 issues reported_
-- [#28966](https://github.com/github/gh-aw/issues/28966) COPILOT_MODEL and GH_AW_INFO_MODEL use different defaults in compiled lock files
-- [#26486](https://github.com/github/gh-aw/issues/26486) Compiled lock file requests broader permissions than workflow needs (discussions:write, pull-requests:write)
-- [#25573](https://github.com/github/gh-aw/issues/25573) Codemod 'Convert write permissions to read' incorrectly changes id-token: write to read
-- [#25359](https://github.com/github/gh-aw/issues/25359) Compiler v0.67.3 pins runtime setup action to v0.67.1, leaving stale entries in actions-lock.json
-- [#23198](https://github.com/github/gh-aw/issues/23198) Feature: allow restricting Copilot CLI built-in tools via frontmatter
-
-
-### @ivancea
-
-_10 issues reported_
-- [#50835](https://github.com/github/gh-aw/issues/50835) update_project pages all ProjectV2 items and forces overly broad fine-grained PAT repo access
-- [#50538](https://github.com/github/gh-aw/issues/50538) jobs.*.permissions.id-token dropped from compiled lock for safe_outputs and conclusion
-- [#50282](https://github.com/github/gh-aw/issues/50282) Safe-outputs allowed-teams ignored and mentions sanitized because of wrong github token
-- [#47766](https://github.com/github/gh-aw/issues/47766) Allow `${{ steps.*.outputs.* }}` in `safe-outputs.github-token` for same-job token minting
-- [#46791](https://github.com/github/gh-aw/issues/46791) [aw] No sha added to "ruby/setup-ruby@" in compiled workflow
-
-
-### @microsasa
-
-_10 issues reported_
-- [#53062](https://github.com/github/gh-aw/issues/53062) create-check-run.target is parsed by the compiler and documented, but rejected by the frontmatter schema
-- [#41551](https://github.com/github/gh-aw/issues/41551) copilot-cli: process hangs indefinitely after final safe-output is submitted; MCP gateway SSE streams remain open until action-step timeout
-- [#38859](https://github.com/github/gh-aw/issues/38859) `zizmor: ignore[<audit>]` comments emitted by generators are placed on the wrong line — suppression silently fails (regression from #37586)
-- [#27715](https://github.com/github/gh-aw/issues/27715) Feature request: pin container images by digest in compiled lock files
-- [#21130](https://github.com/github/gh-aw/issues/21130) Upgrade pinned github-mcp-server from v0.32.0 to v0.33.0+ to fix thread resolution
-
-
-### @PureWeen
-
-_10 issues reported_
-- [#50923](https://github.com/github/gh-aw/issues/50923) Action-failure expiry does not trigger maintenance workflow generation
-- [#50922](https://github.com/github/gh-aw/issues/50922) `slash_command` job gate rejects leading whitespace accepted by runtime matcher
-- [#50616](https://github.com/github/gh-aw/issues/50616) Safe-output artifacts can expose base64 CI trigger tokens
-- [#47142](https://github.com/github/gh-aw/issues/47142) Regression: OAuth validation breaks multiline `engine.env.COPILOT_GITHUB_TOKEN`
-- [#47141](https://github.com/github/gh-aw/issues/47141) `gh aw fix` dry-run mutates dispatcher files without `--write`
-
-
-### @ekbritecore
-
-_9 issues reported_
-- [#65173](https://github.com/github/gh-aw/issues/65173) protected-files exclude unprotects a file name at every depth: no way to allow only the root pyproject.toml
-- [#65105](https://github.com/github/gh-aw/issues/65105) conclusion job: collect_usage_artifact_files.sh calls bare `node` (exit 127) on runners without node on PATH
-- [#64344](https://github.com/github/gh-aw/issues/64344) gh-aw.aic/turns/gen_ai.usage.* missing on summary spans under runner.topology: arc-dind (parse_token_usage.cjs hardcodes /tmp/gh-aw, same class as #63717)
-- [#63717](https://github.com/github/gh-aw/issues/63717) engine: pi on runner.topology arc-dind exits 1 after a successful run: tee target rewritten onto AWF's read-only ${RUNNER_TEMP}/gh-aw mount
-- [#63240](https://github.com/github/gh-aw/issues/63240) pi_models_json.cjs registers aw-gateway models with no contextWindow, so pi falls back to a 128k default well below the real model's capacity
-
-
-### @grahame-white
-
-_9 issues reported_
-- [#23643](https://github.com/github/gh-aw/issues/23643) defect: YAML indentation bug in compiler causes job permissions block to be mis-indented
-- [#23093](https://github.com/github/gh-aw/issues/23093) BUG: 'GH_HOST' set with GITHUB_OUTPUT (not env or env-threaded), breaking Process Safe Outputs on GHES
-- [#23092](https://github.com/github/gh-aw/issues/23092) BUG: Downstream 'GH_AW_SAFE_OUTPUTS_CONFIG_PATH' and 'GH_AW_SAFE_OUTPUTS_TOOLS_PATH' variables not available as env vars due to GITHUB_OUTPUT-only write
-- [#23088](https://github.com/github/gh-aw/issues/23088) BUG: 'setup-cli' action referenced by mutable tag instead of commit SHA in maintenance workflow
-- [#23083](https://github.com/github/gh-aw/issues/23083) Agentic Plan: Improve gh aw upgrade warning for github/gh-aw-actions/setup when no GitHub Releases exist
-
-
-### @heiskr
-
-_9 issues reported_
-- [#62712](https://github.com/github/gh-aw/issues/62712) `checkout:` entry for the workflow's own repo is indistinguishable from `$GITHUB_WORKSPACE` in the agent prompt
-- [#54052](https://github.com/github/gh-aw/issues/54052) copilot/auto has no catalog pricing, so the zero-config default 400s intermittently
-- [#51843](https://github.com/github/gh-aw/issues/51843) Cached Copilot CLI activation skips the /usr/local/bin wrapper, so agent spawn fails with ENOENT
-- [#48934](https://github.com/github/gh-aw/issues/48934) create_pull_request: pushed commit can contain files that allowed-files/excluded-files should have kept out
-- [#47638](https://github.com/github/gh-aw/issues/47638) runtime: push_to_pull_request_branch resolves branch/base against workspace root in multi-repo checkout when subrepo origin/HEAD is unset
-
-
-### @mason-tim
-
-_9 issues reported_
-- [#68368](https://github.com/github/gh-aw/issues/68368) tools.timeout makes MCP Gateway fail to start: runtime writes gateway.toolTimeout as a string
-- [#45755](https://github.com/github/gh-aw/issues/45755) OTLP OIDC audience auth: id-token: write missing on activation/conclusion/safe_outputs jobs → "Unable to get ACTIONS_ID_TOKEN_REQUEST_URL"
-- [#33084](https://github.com/github/gh-aw/issues/33084) push_repo_memory broken on signed-commit rulesets: ls-remote missing gitAuthEnv (regression from #31478)
-- [#33074](https://github.com/github/gh-aw/issues/33074) Compound `||` expressions in prompt markdown body never substitute at runtime (compiler/runtime env-var naming mismatch)
-- [#31489](https://github.com/github/gh-aw/issues/31489) Regression of #29301: orphan-branch first commit pushes unsigned, fails on "Require signed commits" rulesets
-
-
-### @v1v
-
-_9 issues reported_
-- [#63646](https://github.com/github/gh-aw/issues/63646) When using Opentelemetry we see the firewall blocked warning
-- [#60228](https://github.com/github/gh-aw/issues/60228) Feature Request: Support GH_AW_DEFAULT_OTLP_ENDPOINT as a Secret
-- [#59213](https://github.com/github/gh-aw/issues/59213) Request: OTLP empty-secret guard misses Authorization headers with a literal scheme prefix
-- [#57960](https://github.com/github/gh-aw/issues/57960) feature: disable opentelemetry if secrets in the Authorization key are empty
-- [#56584](https://github.com/github/gh-aw/issues/56584) feature: honour inputs for reusable workflows
-
-
-### @arthurfvives
-
-_8 issues reported_
-- [#35682](https://github.com/github/gh-aw/issues/35682) `gh aw add` fails to parse valid workflow path when repository name contains multiple hyphens
-- [#35483](https://github.com/github/gh-aw/issues/35483) BYOK Azure OpenAI routing fails with 404 or 401 across base URL variants
-- [#35157](https://github.com/github/gh-aw/issues/35157) `gh aw add` rejects a direct workflow file path with a branch ref
-- [#30356](https://github.com/github/gh-aw/issues/30356) BYOK with external Azure AI Foundry deployment — model not found in proxy catalog (HTTP 404)
-- [#30088](https://github.com/github/gh-aw/issues/30088) Bug: `mode: cli` for Playwright not recognized during `gh aw compile`
-
-
-### @Calidus
-
-_8 issues reported_
-- [#52547](https://github.com/github/gh-aw/issues/52547) Top-level workflow concurrency group omits queue: max, so push-triggered workflows silently drop queued runs
-- [#50632](https://github.com/github/gh-aw/issues/50632) Docs: safe-outputs.jobs custom jobs run once per workflow run, not once per tool call
-- [#47804](https://github.com/github/gh-aw/issues/47804) legacy-security: enable emits `sudo -E awf` but installs awf with --rootless, so the agent fails at startup with `sudo: awf: command not found`
-- [#47643](https://github.com/github/gh-aw/issues/47643) Safe-outputs sanitizer breaks Slack mrkdwn links (`<url|label>`) in custom safe-job string inputs
-- [#42490](https://github.com/github/gh-aw/issues/42490) Feature: support runtime/dynamic reviewers & assignees on create-pull-request (e.g. triggering PR author)
-
-
-### @danielmeppiel
-
-_8 issues reported_
-- [#56949](https://github.com/github/gh-aw/issues/56949) Make Copilot SDK tool catalogs match compiled workflow tools
-- [#56948](https://github.com/github/gh-aw/issues/56948) Use authoritative AWF AI-credit totals in usage reporting
-- [#35688](https://github.com/github/gh-aw/issues/35688) Expression-harvesting pass hoists ${{ ... }} tokens from inside bash # comments into step env, breaking workflow load (regression since v0.76)
-- [#29076](https://github.com/github/gh-aw/issues/29076) Import-input arrays are stringified as Go-slice `[a b]` instead of JSON, breaking `jq --argjson` consumers
-- [#28678](https://github.com/github/gh-aw/issues/28678) Feature request: first-class label-name filter on `pull_request_target.types: [labeled]` (avoid red "skip via exit 1" idiom)
-
-
-### @loganrosen
-
-_8 issues reported_
-- [#62994](https://github.com/github/gh-aw/issues/62994) Allow workflows to narrow safe-output tool schemas (e.g. require per-item fields for `add_labels`)
-- [#57792](https://github.com/github/gh-aw/issues/57792) Support independently pinned threat-detect artifacts
-- [#56365](https://github.com/github/gh-aw/issues/56365) Runtime-imported prompt preserves needs output expression literally
-- [#55893](https://github.com/github/gh-aw/issues/55893) `remove-labels` always requests `pull-requests: write`; add an issue-only opt-out
-- [#50584](https://github.com/github/gh-aw/issues/50584) trial: forwards `issue_number` to workflows that don't declare it, causing HTTP 422 and a silently skipped dispatch
-
-
-### @lpcox
-
-_8 issues reported_
-- [#51252](https://github.com/github/gh-aw/issues/51252) Make Docker sandbox the default runtime on GitHub-hosted runners
-- [#51124](https://github.com/github/gh-aw/issues/51124) add-labels safe output fails on pull requests with invalid UpdatePullRequestInput mutation
-- [#35972](https://github.com/github/gh-aw/issues/35972) Bump firewall to v0.25.58 and gateway to v0.3.22
-- [#35937](https://github.com/github/gh-aw/issues/35937) [awf] Compiler lacks Anthropic WIF support — EngineAuthConfig and ClaudeEngine need extension
-- [#30634](https://github.com/github/gh-aw/issues/30634) Support importing engine.mcp.tool-timeout from shared workflows
-
-
-### @niebloomj
-
-_8 issues reported_
-- [#68110](https://github.com/github/gh-aw/issues/68110) push_to_pull_request_branch ignores an explicit target and errors naming the default "triggering"
-- [#68108](https://github.com/github/gh-aw/issues/68108) Failure classifier attaches model_not_supported_error to every failure regardless of cause
-- [#65061](https://github.com/github/gh-aw/issues/65061) push_to_pull_request_branch: explicit target not consumed; error names the "triggering" default instead
-- [#65060](https://github.com/github/gh-aw/issues/65060) run wedges silently on an MCP tool call: no timeout, no classified error, step just ends
-- [#65059](https://github.com/github/gh-aw/issues/65059) safe-output transport JSON decode fails with EOF parse error on larger bodies; retry limit exhausted
-
-
-### @chrizbo
-
-_7 issues reported_
-- [#34980](https://github.com/github/gh-aw/issues/34980) Use Codex structured outputs for threat detection parsing
-- [#32446](https://github.com/github/gh-aw/issues/32446) Codex OpenAI proxy fails because OPENAI_API_KEY is excluded from AWF sandbox
-- [#31399](https://github.com/github/gh-aw/issues/31399) labels: filter causes push-triggered runs to fail instead of skip
-- [#28158](https://github.com/github/gh-aw/issues/28158) create-pull-request with target-repo: safe_outputs checkout uses triggering repo's ref instead of target repo's default branch
-- [#22510](https://github.com/github/gh-aw/issues/22510) upload-asset safe output doesn't work for private repos
-
-
-### @mrjf
-
-_7 issues reported_
-- [#32271](https://github.com/github/gh-aw/issues/32271) push_to_pull_request_branch: merge commits blocked by both signed and unsigned push paths
-- [#32069](https://github.com/github/gh-aw/issues/32069) safe_outputs: git fetch fails when bundle targets the currently checked-out branch
-- [#31600](https://github.com/github/gh-aw/issues/31600) Bundle transport still fails in shallow checkout: git fetch rejects bundle prerequisites
-- [#29152](https://github.com/github/gh-aw/issues/29152) create_pull_request should reuse existing branch when preserve-branch-name is enabled
-- [#28955](https://github.com/github/gh-aw/issues/28955) create_pull_request patch uses stale origin/branchName instead of merge-base with default branch
-
-
-### @seesharprun
-
-_7 issues reported_
-- [#61144](https://github.com/github/gh-aw/issues/61144) How do I select an agent provided by an installed Agent Plugin?
-- [#55797](https://github.com/github/gh-aw/issues/55797) Support target-only checkout for MultiRepoOps
-- [#55775](https://github.com/github/gh-aw/issues/55775) Support authenticated Agent Plugin installation from private repositories
-- [#49210](https://github.com/github/gh-aw/issues/49210) Potentially allow per-output github-app override in safe-outputs
-- [#48903](https://github.com/github/gh-aw/issues/48903) `{ai_credits_suffix}` is the only footer variable for AI cost metadata — expose individual components (`{ai_model}`, `{ai_credits}`) for custom formatting
-
-
-### @SivaKesava1
-
-_7 issues reported_
-- [#66740](https://github.com/github/gh-aw/issues/66740) audit: sub-agent attribution is guessed from agent-stdio.log, so real sub-agents and their spend are invisible
-- [#66716](https://github.com/github/gh-aw/issues/66716) Safe outputs: blank optional fields (e.g. create_pull_request stack_position: "") get MCP "success" but are rejected by the collector, dropping the output
-- [#66715](https://github.com/github/gh-aw/issues/66715) pi engine silently ignores inline sub-agents and their models; agent fakes delegation on the main model
-- [#66638](https://github.com/github/gh-aw/issues/66638) Model routing: show AWF routing decisions in `gh aw logs` and `gh aw audit`
-- [#66637](https://github.com/github/gh-aw/issues/66637) gh aw audit, view, outcomes and logs build OWNER\REPO on Windows, so artifact downloads fail
-
-
-### @arezero
-
-_6 issues reported_
-- [#20515](https://github.com/github/gh-aw/issues/20515) (Feature Request): `allowed-files` is an allowlist, not an "additionally allow" list — undocumented and counterintuitive
-- [#20514](https://github.com/github/gh-aw/issues/20514) `AGENTS.md` in `protected_files` list blocks legitimate modifications
-- [#20513](https://github.com/github/gh-aw/issues/20513) `protected_path_prefixes` overrides `allowed-files` — no way to allow `.github/` files via frontmatter
-- [#20512](https://github.com/github/gh-aw/issues/20512) `reply_to_pull_request_review_comment` tool generated in `tools.json` but missing from `config.json`
-- [#20511](https://github.com/github/gh-aw/issues/20511) `clean_git_credentials.sh` breaks `push_to_pull_request_branch`
-
-
-### @dsfaccini
-
-_6 issues reported_
-- [#64050](https://github.com/github/gh-aw/issues/64050) Repoint the `pydantic-ai` engine import at `pydantic/pydantic-ai`
-- [#59755](https://github.com/github/gh-aw/issues/59755) Repoint the `pydantic-ai` catalog entry to `pydantic/pydantic-ai-harness` and retire the shared copy
-- [#58340](https://github.com/github/gh-aw/issues/58340) `engine.command` skips the AWF firewall install, so the hand-pinned binary drifts from the config gh-aw writes
-- [#56225](https://github.com/github/gh-aw/issues/56225) Gateway credential lands in the agent's own workspace as a readable file, not just in process state
-- [#50971](https://github.com/github/gh-aw/issues/50971) Pydantic AI as an agentic engine
-
-
-### @Evangelink
-
-_6 issues reported_
-- [#63202](https://github.com/github/gh-aw/issues/63202) [gh-aw-wizard] UI element placement errors
-- [#48358](https://github.com/github/gh-aw/issues/48358) DefaultCopilotVersion drifts past compat.json max-agent, forcing a network install on every job and disabling the toolcache path
-- [#43189](https://github.com/github/gh-aw/issues/43189) ^Gll: <level> + write-only scope expands to invalid id-token: read in generated lock file
-- [#38566](https://github.com/github/gh-aw/issues/38566) Feature: built-in AI-authorship disclosure footer for safe-outputs (or shared snippet support)
-- [#38565](https://github.com/github/gh-aw/issues/38565) Feature: classify failure causes (infra vs agent) before eport-failure-as-issue triggers
-
-
-### @j-srodka
-
-_6 issues reported_
-- [#25199](https://github.com/github/gh-aw/issues/25199) Configurable or documented runs-on for generated agentics maintenance workflow (self-hosted fleets)
-- [#23485](https://github.com/github/gh-aw/issues/23485) Generated jobs lack a compile-stable runner override/inheritance mechanism
-- [#23484](https://github.com/github/gh-aw/issues/23484) Compiled <safe-output-tools> can omit custom safe-output tools/jobs
-- [#23483](https://github.com/github/gh-aw/issues/23483) Custom safe-output jobs cannot declare needs / ordering relative to generated jobs (e.g. safe_outputs)
-- [#23482](https://github.com/github/gh-aw/issues/23482) Compiler-generated repo-memory push concurrency is broader than the actual write surface
-
-
-### @srgibbs99
-
-_6 issues reported_
-- [#22939](https://github.com/github/gh-aw/issues/22939) BUG: AWF agent cannot reach Postgres started via `services:`
-- [#19640](https://github.com/github/gh-aw/issues/19640) Bug: `gh aw upgrade` wraps `uses` value in quotes, including the inline comment
-- [#19622](https://github.com/github/gh-aw/issues/19622) Bug: `gh aw upgrade` and `gh aw compile` produce different lock files — toggle endlessly
-- [#18751](https://github.com/github/gh-aw/issues/18751) Bug Report: `safeoutputs` MCP server crashes with `context is not defined` on `create_pull_request`
-- [#18745](https://github.com/github/gh-aw/issues/18745) Bug: | block scalar description in safe-inputs breaks generated Python script
-
-
-### @straub
-
-_6 issues reported_
-- [#44951](https://github.com/github/gh-aw/issues/44951) safe_outputs: support local body file references with strict runtime safeguards
-- [#44842](https://github.com/github/gh-aw/issues/44842) SM-IS-01 maxLength exemption missing from body/content fields across most tools — follow-up to #43867
-- [#43867](https://github.com/github/gh-aw/issues/43867) create_discussion and create_issue body fields silently capped at 10 KB — missing maxLength to opt out of SM-IS-01 global cap (cf. add_comment)
-- [#24569](https://github.com/github/gh-aw/issues/24569) Bug: `github_mcp_app_token` activation output silently skipped — regression introduced in #24251
-- [#19631](https://github.com/github/gh-aw/issues/19631) `gh aw upgrade` Reformats `copilot-setup-steps`
-
-
-### @tsm-harmoney
-
-_6 issues reported_
-- [#64021](https://github.com/github/gh-aw/issues/64021) `update-pull-request` target from a `safe-outputs.needs` job output is blanked in the agent config and rejected on `workflow_dispatch`
-- [#41039](https://github.com/github/gh-aw/issues/41039) Sub-agent `model:` override silently ignored under the Copilot engine
-- [#39544](https://github.com/github/gh-aw/issues/39544) Sub-agent `model:` frontmatter is ignored — sub-agent always runs on parent model
-- [#39382](https://github.com/github/gh-aw/issues/39382) Inline sub-agents not extracted when workflow suppresses github-context block
-- [#31695](https://github.com/github/gh-aw/issues/31695) Edit tool fails with GPT-5.4: 400 Invalid type for 'messages[x].tool_calls[x].type': expected one of 'function', 'all...ols', or 'custom', but got null instead.
-
-
-### @DeagleGross
-
-_5 issues reported_
-- [#66564](https://github.com/github/gh-aw/issues/66564) Support an explicit strict-mode policy for `pull_request_target` workflows with fixed external checkouts
-- [#62680](https://github.com/github/gh-aw/issues/62680) create_pull_request fails for same-organization fork because head_repo is omitted
-- [#53654](https://github.com/github/gh-aw/issues/53654) add_labels: GraphQL intent path silently removes an already-applied label when confidence is below the repo automation threshold
-- [#46826](https://github.com/github/gh-aw/issues/46826) Copilot MCP tools fail on v0.82.x: Squid denies internal gateway (awmg-mcpg) with 403 TCP_DENIED
-- [#35161](https://github.com/github/gh-aw/issues/35161) safe-outputs.call-workflow workers cancel each other under parallel fan-out due to gh-aw-copilot-${{ github.workflow }} job concurrency group'
-
+- [#36969](https://github.com/github/gh-aw/issues/36969) Temp-ID resolution is structurally fragile
+- [#36709](https://github.com/github/gh-aw/issues/36709) Multi-org GitHub App support: derive `github-app.owner` per target, or allow a computed value
+- [#36696](https://github.com/github/gh-aw/issues/36696) Allow OIDC-based credential setup steps before framework-generated `safe_outputs` and `conclusion` jobs mint App tokens
+- [#35272](https://github.com/github/gh-aw/issues/35272) Request: pin a default model for the threat-detection sub-job
+- [#33622](https://github.com/github/gh-aw/issues/33622) Bug: `workflow_install_note.md` ENOENT in safe_outputs when PR touches workflow files
+- [#33436](https://github.com/github/gh-aw/issues/33436) `create_pull_request` safe-output never registers `temporary_id` — `#aw_prN` references silently break
+- [#33367](https://github.com/github/gh-aw/issues/33367) Add `body-allowed: false` (or equivalent) to `close-discussion` and `close-issue` safe-outputs
+- [#33366](https://github.com/github/gh-aw/issues/33366) Bash history expansion can silently drop agent-authored safe-output payloads
+- [#31577](https://github.com/github/gh-aw/issues/31577) Feature request: first-class file attachments in `safe-outputs` comments
+- [#27638](https://github.com/github/gh-aw/issues/27638) `compute_text` step strips all non-GitHub URLs from issue/PR/discussion bodies before the agent sees them
+- [#26539](https://github.com/github/gh-aw/issues/26539) `app-id` deprecation warning — migrate to `client-id` in GitHub App token generation
+- [#26270](https://github.com/github/gh-aw/issues/26270) Bug: `dispatch-workflow` safe-output causes `CAPIError: 400 Bad Request` in strict mode
+- [#26268](https://github.com/github/gh-aw/issues/26268) `add-comment`: `reply_to_id` not documented in tool schema, causing agents to skip it
+- [#25680](https://github.com/github/gh-aw/issues/25680) Copilot-engine workflows broken: two distinct failures across v0.67.2 and v0.67.4
+- [#24355](https://github.com/github/gh-aw/issues/24355) add-comment: support reply_to_id field in agent output for discussion threading
+- [#23944](https://github.com/github/gh-aw/issues/23944) [Issue] add-comment for Discussion doesn't allow for replies to a threaded comment reply
+- [#23753](https://github.com/github/gh-aw/issues/23753) Request: Allow commenting, editing posts within a Discussion
+
+### @dsyme
+
+_39 issues reported_
+- [#56145](https://github.com/github/gh-aw/issues/56145) MCP gateway health timeout races backend startup timeout at 120 seconds
+- [#56050](https://github.com/github/gh-aw/issues/56050) add-labels doesn't create labels if missing and there's no option to do this.
+- [#55468](https://github.com/github/gh-aw/issues/55468) Proposal: support top-level `doclink` workflow frontmatter
+- [#55462](https://github.com/github/gh-aw/issues/55462) Proposal: add `gh aw edit` for schema-aware workflow configuration changes
+- [#52018](https://github.com/github/gh-aw/issues/52018) repo-memory and cache-memory: add a custom validation extension point before accepting updates
+- [#51289](https://github.com/github/gh-aw/issues/51289) Increase the post-result harness watchdog default from 20 seconds to 2 minutes
+- [#48918](https://github.com/github/gh-aw/issues/48918) slash_command workflow activation trigger on issue opened leads to confusing warning
+- [#36244](https://github.com/github/gh-aw/issues/36244) When working with private repos, better prompting is needed to explain that the coding agent runs without git credentials
+- [#23936](https://github.com/github/gh-aw/issues/23936) Invalide temporary ID should probably not fail PR creation
+- [#22340](https://github.com/github/gh-aw/issues/22340) Feedback: default footers a bit large
+- [#20953](https://github.com/github/gh-aw/issues/20953) Warning about `⚠ push-to-pull-request-branch: target: "*" requires that all PR branches are fetched at checkout.` should not be shown in public repos
+- [#20952](https://github.com/github/gh-aw/issues/20952) Build/test failures on main
+- [#20950](https://github.com/github/gh-aw/issues/20950) Redaction still too strong
+- [#20787](https://github.com/github/gh-aw/issues/20787) E2E failures
+- [#20578](https://github.com/github/gh-aw/issues/20578) Add warnings about push-to-pull-request-branch
+- [#20420](https://github.com/github/gh-aw/issues/20420) Falied create_pull_request or push_to_pull_request_branch due to merge conflict should create better fallback issue
+- [#20243](https://github.com/github/gh-aw/issues/20243) Improve the activation summary
+- [#20241](https://github.com/github/gh-aw/issues/20241) Staged mode support needs better docs
+- [#20108](https://github.com/github/gh-aw/issues/20108) Error: Unhandled error: Error: Cannot find module '/opt/gh-aw/actions/campaign_discovery.cjs'
+- [#20103](https://github.com/github/gh-aw/issues/20103) Change to protected file not correctly using a fallback issue
+- [#19976](https://github.com/github/gh-aw/issues/19976) repo-memory fails when memory exceeds allowed size
+- [#19708](https://github.com/github/gh-aw/issues/19708) gh aw add-wizard for scheduled workflow should offer choice of frequencies
+- [#19468](https://github.com/github/gh-aw/issues/19468) Allowed expressions should allow simple defaults
+- [#19465](https://github.com/github/gh-aw/issues/19465) "GitHub Actions is not permitted to create or approve pull requests."
+- [#19219](https://github.com/github/gh-aw/issues/19219) Cross-repo push-to-pull-request-branch doesn't have access to correct repo contents
+- [#19120](https://github.com/github/gh-aw/issues/19120) github.event_name should be an allowed expression
+- [#19104](https://github.com/github/gh-aw/issues/19104) Continue to work to remove the dead code
+- [#19067](https://github.com/github/gh-aw/issues/19067) Duplicate HANDLER_MAP in JS code - safe_output_unified_handler_manager.cjs is dead code
+- [#18854](https://github.com/github/gh-aw/issues/18854) Main failing
+- [#18831](https://github.com/github/gh-aw/issues/18831) Automatically do fault investigation analysis if a fault happens
+- [#18574](https://github.com/github/gh-aw/issues/18574) In private repos, events triggered in comments PRs are not able to access the PR branch
+- [#18535](https://github.com/github/gh-aw/issues/18535) Instructions for issue created when pull request creation failed should be better
+- [#18485](https://github.com/github/gh-aw/issues/18485) gh aw add-wizard: If the workflow has an engine declaration, and the user chooses a different engine, the a bad workflow is created
+- [#18483](https://github.com/github/gh-aw/issues/18483) gh add-wizard: Failed to commit files in a repo
+- [#18482](https://github.com/github/gh-aw/issues/18482) `gh add-wizard` - if the user doesn't have write access, don't ask them to configure secrets
+- [#18481](https://github.com/github/gh-aw/issues/18481) Using gh-aw in forks of repositories
+- [#18211](https://github.com/github/gh-aw/issues/18211) Add some notion of embedded resource/file that gets installed with a workflow
+- [#18018](https://github.com/github/gh-aw/issues/18018) Lots of failures on push-to-pull-request-branch
+- [#16145](https://github.com/github/gh-aw/issues/16145) Add Mistral Vibe as coding agent
+
+### @jaroslawgajewski
+
+_43 issues reported_
+- [#67175](https://github.com/github/gh-aw/issues/67175) Downstream jobs read needs.activation.outputs.target_repo, but activation does not declare it in most workflows
+- [#67172](https://github.com/github/gh-aw/issues/67172) agentics-maintenance.yml sets DEBUG: "*" on the forecast step, flooding logs with HTTP internals
+- [#67157](https://github.com/github/gh-aw/issues/67157) on.bots entry for the Copilot coding agent is ignored: bot status check requires a collaborator that does not exist
+- [#67156](https://github.com/github/gh-aw/issues/67156) OTEL_EXPORTER_OTLP_HEADERS and GH_AW_OTLP_ENDPOINTS reach the agent sandbox through awf --env-all
+- [#67155](https://github.com/github/gh-aw/issues/67155) Checkout PR branch refuses GitHub Apps listed in on.bots for comment-triggered workflows
+- [#66175](https://github.com/github/gh-aw/issues/66175) Daily AIC scan cache never restores for required (ruleset) workflows, and a rate-limited restore fails activation
+- [#65814](https://github.com/github/gh-aw/issues/65814) `v0.90.3: strict mode rejects documented github-app.repositories: ["*"] (no explicit repositories input)`
+- [#64788](https://github.com/github/gh-aw/issues/64788) checkout_pr_branch: GitHub App bot actors are always refused since #63011 (collaborator permission API returns "none" for apps)
+- [#64528](https://github.com/github/gh-aw/issues/64528) Feature request: fallback model for engine.model when the primary model is unavailable
+- [#64524](https://github.com/github/gh-aw/issues/64524) Copilot harness classifies retry-exhausted 5xx (e.g. 503) as capi_quota_exceeded and skips its own retry/backoff
+- [#62909](https://github.com/github/gh-aw/issues/62909) `assertTrustedCheckoutRuntime()` checks base-repository fork flag instead of PR fork status — blocks every PR checkout in any repo that is itself a GitHub fork
+- [#62551](https://github.com/github/gh-aw/issues/62551) Daily AI-credit guardrail hard-fails `activation` when the 24 h window cannot be measured
+- [#60820](https://github.com/github/gh-aw/issues/60820) Copilot CLI 1.0.83 (gh-aw v0.89.x): specific models now fail with persistent, zero-token http_400_response_error
+- [#60054](https://github.com/github/gh-aw/issues/60054) grok-4.5/grok-4.6 wire_api miscategorized as "completions" — 400 not accessible via /chat/completions
+- [#59038](https://github.com/github/gh-aw/issues/59038) threat-detect: "compact fallback prompt" returns 400 Bad Request when the full prompt exceeds 100KB
+- [#58577](https://github.com/github/gh-aw/issues/58577) MCP Gateway is unreachable from the agent sandbox: native lock output sets MCP_GATEWAY_DOMAIN=host.docker.internal but still runs the gateway container with --network bridge -p 127.0.0.1:<port>:<port>
+- [#45452](https://github.com/github/gh-aw/issues/45452) Compiler emits network.isolation + topologyAttach that conflicts with auto-enabled --enable-host-access when "localhost" is allowlisted
+- [#42749](https://github.com/github/gh-aw/issues/42749) Compiler warns secret in engine.env "will be leaked" even when it's correctly auto-excluded from the sandbox
+- [#41172](https://github.com/github/gh-aw/issues/41172) fix(footer): footer shows "for issue #N" when triggered by PR — should say "for PR #N"
+- [#38575](https://github.com/github/gh-aw/issues/38575) `400 bad request: Authorization header is badly formatted` - GHE
+- [#38341](https://github.com/github/gh-aw/issues/38341) `queue: max` in Concurrency Blocks
+- [#33644](https://github.com/github/gh-aw/issues/33644) Mark agent spans as Langfuse "generation" observations and (opt-in) emit prompt/completion content
+- [#33640](https://github.com/github/gh-aw/issues/33640) Emit langfuse.session.id and langfuse.user.id (with session.id/user.id aliases) so Langfuse populates Sessions and Users views
+- [#31678](https://github.com/github/gh-aw/issues/31678) Workflow-Specific OTEL Service Names
+- [#31658](https://github.com/github/gh-aw/issues/31658) Compiled lock files use `persist-credentials: false` on checkout steps — fails on repos with submodules
+- [#25593](https://github.com/github/gh-aw/issues/25593) bug: Copilot CLI 1.0.21 added a startup model validation step: when `COPILOT_MODEL` is set
+- [#24373](https://github.com/github/gh-aw/issues/24373) feat: OTLP trace export from agent runtime
+- [#24372](https://github.com/github/gh-aw/issues/24372) feat(mcp): Add per-tool-call metrics to `logs` response
+- [#24371](https://github.com/github/gh-aw/issues/24371) feat(mcp): Include classification label in `logs` tool response
+- [#24259](https://github.com/github/gh-aw/issues/24259) Suspected regression in v0.65.6: `Install GitHub Copilot CLI` no longer emits `GH_HOST: github.com`
+- [#24036](https://github.com/github/gh-aw/issues/24036) Lock file integrity check should resolve the lock file from the reusable workflow source repository
+- [#23779](https://github.com/github/gh-aw/issues/23779) "Check workflow file timestamps" step fails with ERR_CONFIG when workflow runs cross-repo via org rulesets
+- [#23558](https://github.com/github/gh-aw/issues/23558) push_repo_memory fails with sparse-checkout error on first run when creating orphan branch
+- [#22647](https://github.com/github/gh-aw/issues/22647) Usage of models that consumes 0.33% of premium requests is counted as 1 premium request
+- [#21816](https://github.com/github/gh-aw/issues/21816) slash_command activation fails for bot comments that append metadata after a newline
+- [#20813](https://github.com/github/gh-aw/issues/20813) Workflow-level `GH_HOST` leaks into Copilot CLI install step
+- [#20811](https://github.com/github/gh-aw/issues/20811) Compiler does not emit `GITHUB_HOST` in MCP server env for GHES targets
+- [#19732](https://github.com/github/gh-aw/issues/19732) GitHub App token is repo scoped
+- [#18356](https://github.com/github/gh-aw/issues/18356) workflows run errors if used as required in repository ruleset
+- [#16467](https://github.com/github/gh-aw/issues/16467) AWF chroot: COPILOT_GITHUB_TOKEN not passed to Copilot CLI despite --env-all
+- [#16314](https://github.com/github/gh-aw/issues/16314) The workflow compiler always adds discussions permission into generated jobs
+- [#16150](https://github.com/github/gh-aw/issues/16150) `push_repo_memory.cjs` script has hardocoded github.com reference
+
+### @samuelkahessay
+
+_30 issues reported_
+- [#33016](https://github.com/github/gh-aw/issues/33016) Generated locks emit secret-shaped dummy COPILOT_API_KEY value
+- [#33015](https://github.com/github/gh-aw/issues/33015) tools.github.allowed-repos cannot express current repository for generated workflows
+- [#24756](https://github.com/github/gh-aw/issues/24756) gh-aw treats a comment-based review verdict as successful even when the agent only reported tool failures
+- [#24755](https://github.com/github/gh-aw/issues/24755) bot-gated PR review runs can disappear with no review check or surfaced skip reason
+- [#24754](https://github.com/github/gh-aw/issues/24754) gh-aw MCP server exposes 8 CLI tools but not `checks`, forcing review workflows to shell out to `gh aw checks`
+- [#22380](https://github.com/github/gh-aw/issues/22380) conclusion job reports missing agent_output.json instead of the actual engine failure
+- [#22364](https://github.com/github/gh-aw/issues/22364) safe-outputs prompt says "exactly one" even when config allows multiple calls
+- [#22161](https://github.com/github/gh-aw/issues/22161) docs(engines): model field example/comment mismatch
+- [#22138](https://github.com/github/gh-aw/issues/22138) Release community attribution silently misses valid fixes when resolution flows through follow-up issues or PR body omits source-issue reference
+- [#21975](https://github.com/github/gh-aw/issues/21975) Warn when GitHub App-authored safe-outputs can self-cancel comment-triggered workflows via shared concurrency
+- [#21955](https://github.com/github/gh-aw/issues/21955) GitHub App auth exempts public repos from automatic min-integrity: approved protection even though repo scoping does not address same-repo untrusted content
+- [#21784](https://github.com/github/gh-aw/issues/21784) Targeted dispatch can drift into scheduled backlog triage when bound issues are integrity-filtered on public repos
+- [#21501](https://github.com/github/gh-aw/issues/21501) workflow_dispatch targeted issue binding ignored — agent never reads bound issue, emits noop, workflow succeeds
+- [#21304](https://github.com/github/gh-aw/issues/21304) Built safe-outputs prompt says to use safeoutputs for all GitHub operations, but GitHub MCP read tools are mounted separately
+- [#20035](https://github.com/github/gh-aw/issues/20035) safe-outputs: handler failures (success: false) computed in failureCount but never escalated to core.setFailed()
+- [#20031](https://github.com/github/gh-aw/issues/20031) `dispatch-workflow` validation is compile-order dependent and can require a second pass for same-batch targets
+- [#20030](https://github.com/github/gh-aw/issues/20030) `on.bots` matching is exact-string only and fails for `<slug>` vs `<slug>[bot]` GitHub App identities
+- [#19605](https://github.com/github/gh-aw/issues/19605) `handle_create_pr_error`: unhandled exceptions on API calls crash conclusion job
+- [#19476](https://github.com/github/gh-aw/issues/19476) push_repo_memory.cjs has no retry/backoff, fails on concurrent pushes
+- [#19475](https://github.com/github/gh-aw/issues/19475) get_current_branch.cjs leaks stderr when not in a git repository
+- [#19474](https://github.com/github/gh-aw/issues/19474) Unconditional agent-output artifact download causes ENOENT noise on pre-agent failures
+- [#19473](https://github.com/github/gh-aw/issues/19473) Copilot engine fallback model path uses --model CLI flag instead of COPILOT_MODEL env var
+- [#19158](https://github.com/github/gh-aw/issues/19158) `gh aw checks --json` collapses optional third-party failures into top-level state
+- [#19024](https://github.com/github/gh-aw/issues/19024) Malformed #aw_* references in body text pass through without validation
+- [#19023](https://github.com/github/gh-aw/issues/19023) Mixed-trigger workflows collapse workflow_dispatch runs into degenerate concurrency group
+- [#19020](https://github.com/github/gh-aw/issues/19020) Auto-merge gating has no way to ignore non-required third-party deployment statuses
+- [#19018](https://github.com/github/gh-aw/issues/19018) EACCES on /tmp/gh-aw/mcp-logs — no ownership repair between workflow runs
+- [#19017](https://github.com/github/gh-aw/issues/19017) Permanently deferred safe-output items do not fail the workflow
+- [#18992](https://github.com/github/gh-aw/issues/18992) Safe-output sanitizer strips HTML comments — no structured metadata channel for downstream workflows
+- [#18991](https://github.com/github/gh-aw/issues/18991) create_pull_request / push_to_pull_request_branch: patch applied against latest base, not the SHA it was generated from
+
+### @strawgate
+
+_48 issues reported_
+- [#51723](https://github.com/github/gh-aw/issues/51723) Skip ripgrep apt install when rg is already available on custom runners
+- [#51513](https://github.com/github/gh-aw/issues/51513) upload-asset: concurrent runs race on the shared assets branch (single non-retried push)
+- [#51373](https://github.com/github/gh-aw/issues/51373) Copilot engine: spawn /usr/local/bin/copilot ENOENT on tool-cache hit (installer skips wrapper when GITHUB_PATH is set)
+- [#47365](https://github.com/github/gh-aw/issues/47365) models.providers custom pricing never reaches the api-proxy; custom/BYOK models still 400 with unknown_model_ai_credits
+- [#43307](https://github.com/github/gh-aw/issues/43307) gh-aw-firewall images emitted tag-only in v0.82.2 lock files (regression of #38561)
+- [#33597](https://github.com/github/gh-aw/issues/33597) Add `create-check-run` safe output for multi-agent PR analysis
+- [#24422](https://github.com/github/gh-aw/issues/24422) Remote workflow call still broken
+- [#24199](https://github.com/github/gh-aw/issues/24199) Remote workflow_call appears broken
+- [#23935](https://github.com/github/gh-aw/issues/23935) Integrity check fails for cross-repo workflow_call: GITHUB_WORKFLOW_REF points to caller, not callee
+- [#23768](https://github.com/github/gh-aw/issues/23768) Compiled <safe-output-tools> prompt inlines ${{ }} expressions, re-triggering expression-size limit
+- [#21157](https://github.com/github/gh-aw/issues/21157) Safe outputs tools.json block triggers expression-size limit when target uses ${{ }}
+- [#21144](https://github.com/github/gh-aw/issues/21144) AWF agent PATH misses GITHUB_PATH additions
+- [#21135](https://github.com/github/gh-aw/issues/21135) sandbox.mcp.payloadSizeThreshold is ignored during frontmatter extraction
+- [#21028](https://github.com/github/gh-aw/issues/21028) Feature: support explicit custom key for close-older matching
+- [#20910](https://github.com/github/gh-aw/issues/20910) workflow_call safe_outputs can download unprefixed agent artifact name
+- [#20259](https://github.com/github/gh-aw/issues/20259) safe-outputs: create_pull_request_review_comment does not treat pull_request_target as PR context
+- [#20168](https://github.com/github/gh-aw/issues/20168) safe-outputs: target="triggering" rejects pull_request_target PR context
+- [#20125](https://github.com/github/gh-aw/issues/20125) safe_outputs: created_issue_* outputs missing because emitter is never called
+- [#20033](https://github.com/github/gh-aw/issues/20033) Agent sandbox git identity missing: first commit fails, then agent self-configures
+- [#19982](https://github.com/github/gh-aw/issues/19982) safe-outputs: preserve merge/rebase commit history in code-push flow
+- [#19972](https://github.com/github/gh-aw/issues/19972) Support sticky comments
+- [#19172](https://github.com/github/gh-aw/issues/19172) close-older-issues closes issues from different calling workflows
+- [#18945](https://github.com/github/gh-aw/issues/18945) submit_pull_request_review: REQUEST_CHANGES/APPROVE fails on own PR despite override check
+- [#18900](https://github.com/github/gh-aw/issues/18900) Replace format-patch/git-am pipeline with tree diff + GraphQL commit API
+- [#18744](https://github.com/github/gh-aw/issues/18744) feat: add target config to resolve-pull-request-review-thread
+- [#18565](https://github.com/github/gh-aw/issues/18565) Commits via `git` are unverified; switch to GraphQL for commits
+- [#18563](https://github.com/github/gh-aw/issues/18563) Check-out from Fork does not work with workflow_call
+- [#18547](https://github.com/github/gh-aw/issues/18547) safe_outputs checkout fails for pull_request_review events
+- [#18545](https://github.com/github/gh-aw/issues/18545) bug: duplicate env vars when import and main workflow reference the same repository variable
+- [#18501](https://github.com/github/gh-aw/issues/18501) create_pull_request fails with large commits
+- [#18362](https://github.com/github/gh-aw/issues/18362) Safe Output custom token source
+- [#18226](https://github.com/github/gh-aw/issues/18226) fix: imported safe-output fragments override explicit threat-detection: false
+- [#17839](https://github.com/github/gh-aw/issues/17839) Retry downloads automatically
+- [#17828](https://github.com/github/gh-aw/issues/17828) Feature request: add flag to disable activation/fallback comments
+- [#17522](https://github.com/github/gh-aw/issues/17522) update-pull-request should honor footer: false
+- [#17521](https://github.com/github/gh-aw/issues/17521) Add safe-output fail-fast mode for code push operations
+- [#17352](https://github.com/github/gh-aw/issues/17352) Consider verifying paths in pushes and create PRs
+- [#16896](https://github.com/github/gh-aw/issues/16896) Customize Checkout Depth
+- [#16673](https://github.com/github/gh-aw/issues/16673) add-comment doesn't actually require `pull_requests: write`
+- [#16664](https://github.com/github/gh-aw/issues/16664) Support repository-local `mcp.json`
+- [#16511](https://github.com/github/gh-aw/issues/16511) Add `inline-prompt` option to compile workflows without runtime-import macros
+- [#16370](https://github.com/github/gh-aw/issues/16370) Nested remote imports resolve against hardcoded .github/workflows/ instead of parent workflowspec base path
+- [#16036](https://github.com/github/gh-aw/issues/16036) Add fuzzy scheduling for running on weekdays
+- [#15982](https://github.com/github/gh-aw/issues/15982) Nested local path imports in remote workflows should resolve
+- [#15976](https://github.com/github/gh-aw/issues/15976) add-comment tool enforces rules during safe-outputs instead of during call
+- [#15836](https://github.com/github/gh-aw/issues/15836) Create a comment with a link to create a pull request
+- [#15583](https://github.com/github/gh-aw/issues/15583) Consider dedicated setting for PR Review Footer w/o Body
+- [#15576](https://github.com/github/gh-aw/issues/15576) Add safe outputs for replying to and resolving pull request review comments
+
+### @theletterf
+
+_29 issues reported_
+- [#68666](https://github.com/github/gh-aw/issues/68666) Log code_search/search rate-limit buckets and surface GitHub MCP search_code 429 hints
+- [#66203](https://github.com/github/gh-aw/issues/66203) Threat detection inherits the main engine's provider env when it runs on a different engine
+- [#63221](https://github.com/github/gh-aw/issues/63221) Successful 200 NONE_NONE records produce false firewall blocked-domain warnings
+- [#62167](https://github.com/github/gh-aw/issues/62167) claude engine: base-folder restore deletes APM-installed .claude/skills before the agent starts
+- [#54296](https://github.com/github/gh-aw/issues/54296) Codex harness retries deterministic 400 invalid_request_error as "partial execution"
+- [#54048](https://github.com/github/gh-aw/issues/54048) Secret validation accepts the literal string "null", deferring failure to an opaque upstream 401
+- [#54047](https://github.com/github/gh-aw/issues/54047) No supported way to set a per-phase model when splitting engines between agent and threat detection
+- [#54046](https://github.com/github/gh-aw/issues/54046) Threat-detection model usage is invisible to token-usage artifacts and AI-credits accounting
+- [#54045](https://github.com/github/gh-aw/issues/54045) Threat detection loops and retries for ~20 minutes when its file cleanup command fails in the sandbox
+- [#52269](https://github.com/github/gh-aw/issues/52269) Footer 'related runs' link leaks as raw markdown due to unencoded double-quote in search URL
+- [#51782](https://github.com/github/gh-aw/issues/51782) False-positive prompt-injection detection: detection LLM flags its own <system> block as a threat in the agent output
+- [#39793](https://github.com/github/gh-aw/issues/39793) Safe-output sanitizer rewrites custom-protocol links inside suggestion blocks
+- [#39369](https://github.com/github/gh-aw/issues/39369) Expose explicit skill invocation visibility for APM-restored skills
+- [#36423](https://github.com/github/gh-aw/issues/36423) Clarify Copilot provider 401 errors for agentic workflows
+- [#34981](https://github.com/github/gh-aw/issues/34981) feat: Reconcile per-run token usage against GitHub billing API for ground-truth cost attribution
+
+- [#33963](https://github.com/github/gh-aw/issues/33963) Spurious 'permission none does not meet requirements' warning when bots: allowlist actor triggers workflow
+- [#32846](https://github.com/github/gh-aw/issues/32846) Compiler omits pull-requests: read from activation job despite Vale pre-step using gh pr diff
+- [#30964](https://github.com/github/gh-aw/issues/30964) submit-pull-request-review fails on issue_comment trigger when no inline comments are buffered
+- [#30365](https://github.com/github/gh-aw/issues/30365) APM cache key collides across reusable workflows when called from a downstream repo
+- [#30338](https://github.com/github/gh-aw/issues/30338) Activation/agent artifact-name collision when multiple reusable gh-aw workflows are dispatched in parallel from one orchestrator
+- [#30327](https://github.com/github/gh-aw/issues/30327) Confused-deputy check denies legitimate bot-posted-menu / user-checks-box pattern on issue_comment(edited)
+- [#28898](https://github.com/github/gh-aw/issues/28898) Flaky awf-api-proxy unhealthy failure in downstream Copilot workflow
+- [#28895](https://github.com/github/gh-aw/issues/28895) PR labels can be applied too late for opened-event required-label checks
+- [#28691](https://github.com/github/gh-aw/issues/28691) Safe-output sanitizer escapes template delimiters inside GitHub suggestion blocks
+- [#28672](https://github.com/github/gh-aw/issues/28672) shared/apm.md checkout step fails in private caller repos with metadata-only token
+- [#28221](https://github.com/github/gh-aw/issues/28221) PR-context workflows still lose APM-restored skills after v0.71.0
+- [#27566](https://github.com/github/gh-aw/issues/27566) PR-context base-branch restore overwrites APM-restored .github/skills before Copilot starts
+- [#25494](https://github.com/github/gh-aw/issues/25494) Copilot CLI exits with code 1 silently when compiled with v0.67.3 (pre-release)
+- [#18465](https://github.com/github/gh-aw/issues/18465) safe_output_handler_manager ignores allowed-domains, redacts URLs from allowlisted domains
+
+### @yskopets
+
+_53 issues reported_
+- [#49424](https://github.com/github/gh-aw/issues/49424) Non-Copilot stdio/container MCP server env secrets are raw-substituted into gateway JSON config, breaking on quote/backslash characters
+- [#43846](https://github.com/github/gh-aw/issues/43846) discussion-task-miner: repo-memory never persists — Step 1/6 write to a subdirectory excluded by the default file-glob
+- [#39605](https://github.com/github/gh-aw/issues/39605) Feature: configurable custom OTel resource attributes for observability traces
+- [#39595](https://github.com/github/gh-aw/issues/39595) OTEL_RESOURCE_ATTRIBUTES: un-encoded workflow names (spaces) make strict OTel consumers discard the entire resource
+- [#39462](https://github.com/github/gh-aw/issues/39462) engine.env: non-string values (numbers/booleans) are silently dropped at compile time
+- [#38924](https://github.com/github/gh-aw/issues/38924) Regression: `Setup Scripts` step in `activation` job jumped ~1s → ~1m39s (npm install of @actions/artifact when AI-credits guardrail enabled)
+- [#38905](https://github.com/github/gh-aw/issues/38905) Feature request: propagate W3C TRACEPARENT/TRACESTATE into the agent engine (Claude Code) so engine spans join the workflow trace
+- [#38901](https://github.com/github/gh-aw/issues/38901) MCP gateway (gh-aw-mcpg) spans export only to the primary OTLP endpoint, not the full GH_AW_OTLP_ENDPOINTS fan-out set — non-primary backends get incomplete traces
+- [#38897](https://github.com/github/gh-aw/issues/38897) OTLP attribute gh-aw.cli.version (and scope/service.version) carries the engine version, not the gh-aw CLI version
+- [#38893](https://github.com/github/gh-aw/issues/38893) MCP gateway (gh-aw-mcpg) emits spans with an empty OTel Resource (no service.name) — resource detection fails on semconv schema-URL conflict, breaking trace stitching
+- [#38890](https://github.com/github/gh-aw/issues/38890) Clarify the purpose and expected contents of the agent/otel.jsonl local mirror artifact (observed 1 span, full run produced 12)
+- [#37724](https://github.com/github/gh-aw/issues/37724) bug: environment variables in `sandbox.agent.mounts` are not expanded at runtime
+- [#37722](https://github.com/github/gh-aw/issues/37722) feat(shared-workflows): support `sandbox` field in shared workflow partials with merge semantics
+- [#37705](https://github.com/github/gh-aw/issues/37705) compiler: env var values containing `: ` are not quoted in compiled YAML, producing invalid output
+- [#36678](https://github.com/github/gh-aw/issues/36678) Prompt content from imports with `steps:` appears after prompt-only imports, breaking declared import order
+- [#34772](https://github.com/github/gh-aw/issues/34772) push_to_pull_request_branch + safe_outputs mutual incompatibility: merge commits rejected, making rebase requests unserviceable
+- [#34256](https://github.com/github/gh-aw/issues/34256) Add support for `opus` and `opusplan` model aliases in the `claude` engine
+- [#34250](https://github.com/github/gh-aw/issues/34250) api-proxy healthcheck race: /v1/models returns 503 before upstream LLM connection is ready
+- [#34166](https://github.com/github/gh-aw/issues/34166) safeoutputs generate_git_patch: Strategy 3 picks the alphabetically-first remote ref as the base, producing huge patches in side-repo-ops setups
+- [#34134](https://github.com/github/gh-aw/issues/34134) safe_outputs job fails with cryptic git exit-1 when agent outputs base_branch == branch
+- [#32022](https://github.com/github/gh-aw/issues/32022) feat: support glob patterns in `allowed` for `add-labels` safe-outputs
+- [#31831](https://github.com/github/gh-aw/issues/31831) dispatch-workflow validation fails for workflows in target repo (Side Repo Ops pattern)
+- [#31086](https://github.com/github/gh-aw/issues/31086) SideRepoOps: creating a PR against a non-default branch generates E003 without a custom DEFAULT_BRANCH override
+- [#31073](https://github.com/github/gh-aw/issues/31073) bug: detection job silently passes when Claude Code CLI exits with code 1; 429 rate-limit not classified as rate-limit error
+- [#30872](https://github.com/github/gh-aw/issues/30872) add_comment.cjs: invocation.workflowRepo resolved but discarded when building footer run URL
+- [#30705](https://github.com/github/gh-aw/issues/30705) gh aw v0.71.1 compiles workflows referencing non-existent gh-aw-firewall v0.25.28, causing 404 on AWF binary install
+- [#27935](https://github.com/github/gh-aw/issues/27935) bug: push-to-pull-request-branch tracking comment links to wrong commit SHA
+- [#27898](https://github.com/github/gh-aw/issues/27898) feat: support 'administration' permission scope in workflow frontmatter
+- [#27881](https://github.com/github/gh-aw/issues/27881) gh run download fails on macOS when artifact contains both MEMORY.md and memory.md
+- [#27773](https://github.com/github/gh-aw/issues/27773) add_comment: reply to pull_request_review_comment in the review thread, not at PR level
+- [#27757](https://github.com/github/gh-aw/issues/27757) push_to_pull_request_branch does not support multi-repo (side-repo) checkout pattern
+- [#26922](https://github.com/github/gh-aw/issues/26922) Refactor *.cjs scripts to support SideRepoOps pattern natively
+- [#26569](https://github.com/github/gh-aw/issues/26569) agent: "Redact secrets in logs" step emits 3 warnings — EACCES permission denied on MCP log files
+- [#26468](https://github.com/github/gh-aw/issues/26468) default value in `${{ github.aw.import-inputs.* }}` expressions is not being resolved in shared imports
+- [#26358](https://github.com/github/gh-aw/issues/26358) Support auto-generation of agentics-maintenance.yml for target repository in SideRepoOps pattern
+- [#26346](https://github.com/github/gh-aw/issues/26346) audit-workflows: gh aw logs MCP tool fails with 'unable to find git executable in PATH'
+- [#26345](https://github.com/github/gh-aw/issues/26345) audit-workflows: agent incorrectly classifies all workflows as Copilot-engine due to false positive string matching
+- [#26280](https://github.com/github/gh-aw/issues/26280) bug: tools.github: false does not override tools.github.* from a shared import
+- [#26279](https://github.com/github/gh-aw/issues/26279) feat: support checkout field in importable shared workflows
+- [#26120](https://github.com/github/gh-aw/issues/26120) docs: add working-directory navigation example to side-repo-ops pattern
+- [#26101](https://github.com/github/gh-aw/issues/26101) Docs: add top-level github-app to Allowed Import Fields in imports reference
+- [#26085](https://github.com/github/gh-aw/issues/26085) Support env field in shared imports
+- [#26080](https://github.com/github/gh-aw/issues/26080) engine.max-turns is silently dropped when engine config is sourced from a shared import
+- [#26067](https://github.com/github/gh-aw/issues/26067) Remove Docker dependency from `gh aw compile --validate`
+- [#25959](https://github.com/github/gh-aw/issues/25959) bug: push_repo_memory job runs when workflow is triggered by a bot comment (pre_activation skipped)
+- [#25946](https://github.com/github/gh-aw/issues/25946) bug: GOROOT not propagated into agent container despite --env-all and spec §8.5
+- [#25833](https://github.com/github/gh-aw/issues/25833) safeoutputs create_pull_request fails with ENOBUFS on large diffs (spawnSync buffer overflow)
+- [#25363](https://github.com/github/gh-aw/issues/25363) Docs: No guidance on using slash commands in SideRepoOps pattern
+- [#25362](https://github.com/github/gh-aw/issues/25362) gh aw list: 'Compiled: No' false positive after git checkout due to mtime comparison
+- [#25125](https://github.com/github/gh-aw/issues/25125) feat: allow ${{ github.aw.import-inputs.* }} expressions in frontmatter imports section
+- [#24897](https://github.com/github/gh-aw/issues/24897) Cross-repo checkout fails: GitHub Actions suppresses checkout_app_token_0 job output as secret
+- [#24573](https://github.com/github/gh-aw/issues/24573) Bug: duplicate 'Generate GitHub App token' step in activation job when checkout + tools.github used with top-level github-app
+- [#23914](https://github.com/github/gh-aw/issues/23914) add_labels.cjs only fetches first page of labels (pagination bug)
 
