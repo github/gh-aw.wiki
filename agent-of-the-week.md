@@ -29,3 +29,4 @@
 - 2026-10-05 | daily-arxiv-researcher
 - 2026-10-12 | unbloat-docs
 - 2026-10-26 | daily-doc-healer
+- 2026-11-09 | pr-specification-reviewer
