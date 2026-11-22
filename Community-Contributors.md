@@ -1,8 +1,8 @@
 # Community Contributors
 
-Updated: 2026-11-17
+Updated: 2026-11-22
 
-A comprehensive list of community members whose issues were resolved. For the full alphabetical list of all 420+ contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
+A comprehensive list of community members whose issues were resolved. For the full alphabetical list of all 426 contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
 
 ---
 
@@ -12,7 +12,7 @@ The following contributors have had the most issues resolved:
 
 | Rank | Author | Count |
 |------|--------|-------|
-| 1 | @yskopets | 53 |
+| 1 | @yskopets | 54 |
 | 2 | @strawgate | 48 |
 | 3 | @jaroslawgajewski | 47 |
 | 4 | @dsyme | 40 |
@@ -30,5 +30,4 @@ The following contributors have had the most issues resolved:
 - **direct issue** — Tier 0: Issue closed as `COMPLETED` without PR linkage (community member filed, maintainer resolved)
 - **resolved by PR** — Tiers 1–3: Issue attributed to a specific merged PR
 
-**Note:** The complete list of all 420+ community contributors is maintained in alphabetical order in the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions). Each link in that section shows all issues resolved for that author.
-
+**Note:** The complete list of all 426 community contributors is maintained in alphabetical order in the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions). Each link in that section shows all issues resolved for that author.
