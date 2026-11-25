@@ -1,8 +1,8 @@
 # Community Contributors
 
-Updated: 2026-11-24
+Updated: 2026-11-25
 
-A comprehensive list of community members whose issues were resolved. For the full alphabetical list of all 430 contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
+A comprehensive list of community members whose issues were resolved. For the full alphabetical list of all contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
 
 ---
 
