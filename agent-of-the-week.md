@@ -31,3 +31,4 @@
 - 2026-10-26 | daily-doc-healer
 - 2026-11-09 | pr-specification-reviewer
 - 2026-11-16 | sub-issue-closer
+- 2026-11-30 | daily-go-test-parallelizer
