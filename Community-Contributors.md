@@ -1,17 +1,15 @@
 # Community Contributors
 
-Updated: 2026-11-29
+Updated: 2026-12-02
 
-A comprehensive list of community members whose issues were resolved. For the full alphabetical list of all contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
+A comprehensive list of **442 community members** whose issues were resolved. For the full alphabetical list of all contributors with issue counts, see the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions).
 
 ---
 
-## Top Contributors (by issue count)
+## Top 20 Contributors (by issue count)
 
-The following contributors have had the most issues resolved:
-
-| Rank | Author | Count |
-|------|--------|-------|
+| Rank | Author | Issues |
+|------|--------|--------|
 | 1 | @yskopets | 53 |
 | 2 | @strawgate | 48 |
 | 3 | @jaroslawgajewski | 47 |
@@ -22,6 +20,16 @@ The following contributors have had the most issues resolved:
 | 8 | @bryanchen-d | 25 |
 | 9 | @bbonafed | 23 |
 | 10 | @corygehr | 22 |
+| 11 | @davep95 | 20 |
+| 12 | @benissimo | 20 |
+| 13 | @alondahari | 19 |
+| 14 | @MauroDruwel | 19 |
+| 15 | @williammartin | 18 |
+| 16 | @tsm-harmoney | 17 |
+| 17 | @ujjwalD | 16 |
+| 18 | @tore-unumed | 17 |
+| 19 | @benvillalobos | 12 |
+| 20 | @jkupaMSFT | 11 |
 
 ---
 
@@ -30,4 +38,6 @@ The following contributors have had the most issues resolved:
 - **direct issue** — Tier 0: Issue closed as `COMPLETED` without PR linkage (community member filed, maintainer resolved)
 - **resolved by PR** — Tiers 1–3: Issue attributed to a specific merged PR
 
-**Note:** The complete list of all 435 community contributors is maintained in alphabetical order in the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions). Each link in that section shows all issues resolved for that author.
+**Total community issues resolved: 1,444**
+
+The complete list of all 442 community contributors is maintained in alphabetical order in the [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions). Each link in that section shows all issues resolved for that author.
