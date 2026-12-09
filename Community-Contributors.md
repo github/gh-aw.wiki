@@ -1,8 +1,8 @@
 # Community Contributors
 
-Updated: 2026-12-08
+Updated: 2026-12-09
 
-Complete list of **446 community members** whose issues were resolved.
+Complete list of **440 community members** whose issues were resolved.
 
 ---
 
@@ -428,26 +428,14 @@ Complete list of **446 community members** whose issues were resolved.
 ### @verkyyi (2)
 ### @veverkap (3)
 ### @ViktorHofer (3)
-### @virenpepper (1)
 ### @vishalagrawal-jisr (2)
-### @vrumiantsev (1)
-### @whoschek (1)
 ### @WilliamBerryiii (5)
 ### @williammartin (2)
-### @wizardofosmium (1)
-### @wolfgangcolsman (1)
 ### @wtgodbe (4)
-### @xirzec (1)
-### @xpepper (1)
-### @yaananth (1)
-### @yldgio (1)
-### @YoavLax (1)
 ### @yosuakoeswandy (1)
 ### @Yoyokrazy (3)
 ### @yskopets (53)
-### @YuliiaKovalova (1)
 ### @zarenner (5)
-### @ZhouZihan37 (1)
 ### @zkoppert (2)
 
 ---
