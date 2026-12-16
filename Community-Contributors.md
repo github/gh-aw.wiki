@@ -2,161 +2,99 @@
 
 Updated: 2026-12-15
 
-Top **150 community members** by contribution count. See [README Community Contributions section](https://github.com/github/gh-aw#-community-contributions) for the complete list of 452 contributors.
+Top community members by contribution count.
+
+---
+### @IEvangelist
+- [50905](https://github.com/github/gh-aw/issues/50905) safe-outputs checkout auto-detection downgrades contents: write to read — 2026-08-07
+
+### @MattSkala
+- [85953](https://github.com/github/gh-aw/issues/85953) Daily AIC guardrail always misses cache on `pull_request`-only workflows (~2 min + ~250 API calls per push) — 2026-12-15
+
+### @alondahari
+- [73054](https://github.com/github/gh-aw/issues/73054) Send duplicate issue ID with close-issue intents — 2026-11-04
+
+### @anthonymastreanvae
+- [41043](https://github.com/github/gh-aw/issues/41043) engine: copilot never discovers APM-delivered skills (.agents/skills/) — supported, or inline-only? — 2026-06-27
+
+### @bbonafed
+- [29174](https://github.com/github/gh-aw/issues/29174) Feature: allow expression inputs for safe-output list constraints — 2026-04-30
+
+### @benissimo
+- [85912](https://github.com/github/gh-aw/issues/85912) Threat detection (Claude) records no verdict when the model runs any other Bash command first, and safe outputs are still published — 2026-12-15
+
+### @benvillalobos
+- [25717](https://github.com/github/gh-aw/issues/25717) `inputs.*` expressions in prompt body not resolved when called via `workflow_call` — 2026-04-11
+
+### @blozano-tt
+- [63980](https://github.com/github/gh-aw/issues/63980) assign-to-agent: add required-labels support (other safe-outputs already have it) — 2026-09-29
+
+### @bryanchen-d
+- [64566](https://github.com/github/gh-aw/issues/64566) gpt-6-astra stopped working with Actions-token auth on Sep 29: reduced catalog and retries exhausted — 2026-10-02
+
+### @corygehr
+- [64311](https://github.com/github/gh-aw/issues/64311) `gh aw --version` prints to stderr instead of stdout — 2026-09-29
+
+### @dsfaccini
+- [78600](https://github.com/github/gh-aw/issues/78600) Let a repository choose the label gh-aw uses for its own issues — 2026-11-17
+
+### @dsyme
+- [83380](https://github.com/github/gh-aw/issues/83380) Failure reporting: deduplicate recurring incidents and surface Copilot authentication errors instead of driver_crash — 2026-12-02
+
+### @ekbritecore
+- [88240](https://github.com/github/gh-aw/issues/88240) create-pull-request: recreate-ref deletes the existing branch before validation/push, so a refused push loses the branch (and closes its PR) — 2026-12-15
+
+### @github-actions
+- [51114](https://github.com/github/gh-aw/issues/51114) [deep-report] Investigate why the image/container/digest Copilot PR cluster has the lowest merge rate (58.8% vs 74.3% fleet average) — 2026-08-07
+
+### @ivancea
+- [72648](https://github.com/github/gh-aw/issues/72648) Step-output github-token on safe outputs is copied into the agent job's safe-outputs config, which then fails secret redaction and drops all agent outputs — 2026-10-30
+
+### @jaroslawgajewski
+- [69313](https://github.com/github/gh-aw/issues/69313) Allow fork PRs from trusted authors via author_association, not only fork owner patterns — 2026-10-16
+
+### @jeffhandley
+- [46499](https://github.com/github/gh-aw/issues/46499) Treat an empty expression-based engine.model as omitted — 2026-07-20
+
+### @johnwilliams-12
+- [78708](https://github.com/github/gh-aw/issues/78708) Status comment stays on "started" when the agent calls report_incomplete, because the conclusion step that updates it is skipped — 2026-11-22
+
+### @loganrosen
+- [69130](https://github.com/github/gh-aw/issues/69130) Schema-valid frontmatter shorthands make the compiler silently drop `excluded-env` — 2026-10-16
+
+### @microsasa
+- [83521](https://github.com/github/gh-aw/issues/83521) Document the GitHub App permissions required by the conclusion job — 2026-12-03
+
+### @mnkiefer
+- [56652](https://github.com/github/gh-aw/issues/56652) Safe-outputs JSON serialization escapes && as \u0026\u0026 and breaks compiled workflows — 2026-08-28
+
+### @niebloomj
+- [68702](https://github.com/github/gh-aw/issues/68702) Follow-up to #65058: intermittent missing tools in the agent image — 2026-10-14
+
+### @norrietaylor
+- [61490](https://github.com/github/gh-aw/issues/61490) Copilot harness classifies AWF `max_cache_misses_exceeded` HTTP 403 as `authentication_failed` and retries the spent proxy; detection job surfaces nothing — 2026-09-22
+
+### @samuelkahessay
+- [33016](https://github.com/github/gh-aw/issues/33016) Generated locks emit secret-shaped dummy COPILOT_API_KEY value — 2026-05-18
+
+### @sg650
+- [80542](https://github.com/github/gh-aw/issues/80542) Pinning `runtimes.node.version` also widens the threat-detection job's firewall — 2026-12-01
+
+### @strawgate
+- [51723](https://github.com/github/gh-aw/issues/51723) Skip ripgrep apt install when rg is already available on custom runners — 2026-08-11
+
+### @sudivate
+- [88674](https://github.com/github/gh-aw/issues/88674) azure-foundry-iq connector: support Azure OIDC instead of a stored Entra access token — 2026-12-15
+
+### @theletterf
+- [75203](https://github.com/github/gh-aw/issues/75203) [step-reference] warning on engine.env that references a step from the agent job (copied into activation secret validation) — 2026-11-06
+
+### @tore-unumed
+- [60021](https://github.com/github/gh-aw/issues/60021) safe-outputs: find_repo_checkout git-scan fallback cannot see step-cloned repositories inside the container (dubious ownership); error message points at actions/checkout which fails the same way — 2026-09-23
+
+### @yskopets
+- [49424](https://github.com/github/gh-aw/issues/49424) Non-Copilot stdio/container MCP server env secrets are raw-substituted into gateway JSON config, breaking on quote/backslash characters — 2026-08-02
 
 ---
 
-### @yskopets (53)
-### @strawgate (48)
-### @jaroslawgajewski (47)
-### @dsyme (44)
-### @ekbritecore (33)
-### @theletterf (30)
-### @samuelkahessay (30)
-### @bryanchen-d (25)
-### @bbonafed (23)
-### @corygehr (22)
-### @benissimo (21)
-### @alondahari (19)
-### @tore-unumed (17)
-### @sg650 (17)
-### @MattSkala (17)
-### @sudivate (15)
-### @johnwilliams-12 (15)
-### @IEvangelist (14)
-### @dsfaccini (14)
-### @mnkiefer (13)
-### @microsasa (13)
-### @norrietaylor (12)
-### @niebloomj (12)
-### @jeffhandley (12)
-### @benvillalobos (12)
-### @loganrosen (11)
-### @ivancea (11)
-### @github-actions (11)
-### @blozano-tt (11)
-### @anthonymastreanvae (11)
-### @PureWeen (10)
-### @mason-tim (10)
-### @deyaaeldeen (10)
-### @v1v (9)
-### @seesharprun (9)
-### @heiskr (9)
-### @grahame-white (9)
-### @danielmeppiel (9)
-### @Calidus (9)
-### @lpcox (8)
-### @arthurfvives (8)
-### @SivaKesava1 (7)
-### @mrjf (7)
-### @fr4nc1sc0-r4m0n (6)
-### @chrizbo (7)
-### @tsm-harmoney (6)
-### @straub (6)
-### @srgibbs99 (6)
-### @kdowswell (6)
-### @jitran (6)
-### @j-srodka (6)
-### @Evangelink (6)
-### @Etienne-M (6)
-### @DeagleGross (6)
-### @arezero (6)
-### @angelica-moreira (6)
-### @zarenner (5)
-### @WilliamBerryiii (5)
-### @rbstp (5)
-### @Nick-VdP (5)
-### @mrfelton (5)
-### @kbreit-insight (5)
-### @jonathanpeppers (5)
-### @johnpreed (5)
-### @JeffreyCA (5)
-### @JamesNK (5)
-### @ilja (5)
-### @ckittel (5)
-### @wtgodbe (4)
-### @trask (4)
-### @susmahad (4)
-### @sigh71 (4)
-### @seangibeault (4)
-### @rspurgeon (4)
-### @rhardouin (4)
-### @reggie-k (4)
-### @rabo-unumed (4)
-### @pholleran (4)
-### @MauroDruwel (4)
-### @matiloti (4)
-### @kkruel8100 (4)
-### @kaovilai (4)
-### @JanKrivanek (4)
-### @jamesadevine (4)
-### @gh-antoine-brechon (4)
-### @dsibilio (4)
-### @drehelis (4)
-### @davidslater (4)
-### @danquirk (4)
-### @Yoyokrazy (3)
-### @ViktorHofer (3)
-### @veverkap (3)
-### @timjansenortec (3)
-### @timdittler (3)
-### @Tarekchehahde (3)
-### @szabta89 (3)
-### @steliosfran (3)
-### @soarkit (3)
-### @shubhamtanwar23 (3)
-### @salekseev (3)
-### @Rubyj (3)
-### @romainh-betclic (3)
-### @ricohomewood (3)
-### @radiantspace (3)
-### @not-mksv (3)
-### @NicoAvanzDev (3)
-### @neta-vega (3)
-### @Mossaka (3)
-### @marekjagielski (3)
-### @lupinthe14th (3)
-### @jonas-harmoney (3)
-### @jansdhillon (3)
-### @igolaizola (3)
-### @holwerda (3)
-### @fbecar22 (3)
-### @envygit-bot (3)
-### @eedorenko (3)
-### @eaftan (3)
-### @dholmes (3)
-### @crmitchelmore (3)
-### @Corb3nik (3)
-### @consulthys (3)
-### @bmerkle (3)
-### @abbottships (3)
-### @zkoppert (2)
-### @williammartin (2)
-### @vishalagrawal-jisr (2)
-### @verkyyi (2)
-### @UncleBats (2)
-### @tspascoal (2)
-### @syarihu (2)
-### @shbernal (2)
-### @Shazwazza (2)
-### @SanthoshNandha (2)
-### @sabbasi3 (2)
-### @ryckmansm (2)
-### @rabeckett (2)
-### @r-garcia-de-oliveira (2)
-### @pvds (2)
-### @prpercival (2)
-### @polmichel (2)
-### @NikolajBjorner (2)
-### @nestele (2)
-### @mwpastore (2)
-### @mvdbos (2)
-### @MureedSultan (2)
-### @molson504x (2)
-### @mmatur (2)
-### @michen00 (2)
-
----
-
-**Total community contributors**: 452
-**Total issues resolved**: 1453
+**Total contributors featured**: 30
