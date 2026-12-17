@@ -1,100 +1,15 @@
 # Community Contributors
 
-Updated: 2026-12-15
+Updated: 2026-12-17
 
-Top community members by contribution count.
-
----
-### @IEvangelist
-- [50905](https://github.com/github/gh-aw/issues/50905) safe-outputs checkout auto-detection downgrades contents: write to read — 2026-08-07
-
-### @MattSkala
-- [85953](https://github.com/github/gh-aw/issues/85953) Daily AIC guardrail always misses cache on `pull_request`-only workflows (~2 min + ~250 API calls per push) — 2026-12-15
-
-### @alondahari
-- [73054](https://github.com/github/gh-aw/issues/73054) Send duplicate issue ID with close-issue intents — 2026-11-04
-
-### @anthonymastreanvae
-- [41043](https://github.com/github/gh-aw/issues/41043) engine: copilot never discovers APM-delivered skills (.agents/skills/) — supported, or inline-only? — 2026-06-27
-
-### @bbonafed
-- [29174](https://github.com/github/gh-aw/issues/29174) Feature: allow expression inputs for safe-output list constraints — 2026-04-30
-
-### @benissimo
-- [85912](https://github.com/github/gh-aw/issues/85912) Threat detection (Claude) records no verdict when the model runs any other Bash command first, and safe outputs are still published — 2026-12-15
-
-### @benvillalobos
-- [25717](https://github.com/github/gh-aw/issues/25717) `inputs.*` expressions in prompt body not resolved when called via `workflow_call` — 2026-04-11
-
-### @blozano-tt
-- [63980](https://github.com/github/gh-aw/issues/63980) assign-to-agent: add required-labels support (other safe-outputs already have it) — 2026-09-29
-
-### @bryanchen-d
-- [64566](https://github.com/github/gh-aw/issues/64566) gpt-6-astra stopped working with Actions-token auth on Sep 29: reduced catalog and retries exhausted — 2026-10-02
-
-### @corygehr
-- [64311](https://github.com/github/gh-aw/issues/64311) `gh aw --version` prints to stderr instead of stdout — 2026-09-29
-
-### @dsfaccini
-- [78600](https://github.com/github/gh-aw/issues/78600) Let a repository choose the label gh-aw uses for its own issues — 2026-11-17
-
-### @dsyme
-- [83380](https://github.com/github/gh-aw/issues/83380) Failure reporting: deduplicate recurring incidents and surface Copilot authentication errors instead of driver_crash — 2026-12-02
-
-### @ekbritecore
-- [88240](https://github.com/github/gh-aw/issues/88240) create-pull-request: recreate-ref deletes the existing branch before validation/push, so a refused push loses the branch (and closes its PR) — 2026-12-15
-
-### @github-actions
-- [51114](https://github.com/github/gh-aw/issues/51114) [deep-report] Investigate why the image/container/digest Copilot PR cluster has the lowest merge rate (58.8% vs 74.3% fleet average) — 2026-08-07
-
-### @ivancea
-- [72648](https://github.com/github/gh-aw/issues/72648) Step-output github-token on safe outputs is copied into the agent job's safe-outputs config, which then fails secret redaction and drops all agent outputs — 2026-10-30
-
-### @jaroslawgajewski
-- [69313](https://github.com/github/gh-aw/issues/69313) Allow fork PRs from trusted authors via author_association, not only fork owner patterns — 2026-10-16
-
-### @jeffhandley
-- [46499](https://github.com/github/gh-aw/issues/46499) Treat an empty expression-based engine.model as omitted — 2026-07-20
-
-### @johnwilliams-12
-- [78708](https://github.com/github/gh-aw/issues/78708) Status comment stays on "started" when the agent calls report_incomplete, because the conclusion step that updates it is skipped — 2026-11-22
-
-### @loganrosen
-- [69130](https://github.com/github/gh-aw/issues/69130) Schema-valid frontmatter shorthands make the compiler silently drop `excluded-env` — 2026-10-16
-
-### @microsasa
-- [83521](https://github.com/github/gh-aw/issues/83521) Document the GitHub App permissions required by the conclusion job — 2026-12-03
-
-### @mnkiefer
-- [56652](https://github.com/github/gh-aw/issues/56652) Safe-outputs JSON serialization escapes && as \u0026\u0026 and breaks compiled workflows — 2026-08-28
-
-### @niebloomj
-- [68702](https://github.com/github/gh-aw/issues/68702) Follow-up to #65058: intermittent missing tools in the agent image — 2026-10-14
-
-### @norrietaylor
-- [61490](https://github.com/github/gh-aw/issues/61490) Copilot harness classifies AWF `max_cache_misses_exceeded` HTTP 403 as `authentication_failed` and retries the spent proxy; detection job surfaces nothing — 2026-09-22
-
-### @samuelkahessay
-- [33016](https://github.com/github/gh-aw/issues/33016) Generated locks emit secret-shaped dummy COPILOT_API_KEY value — 2026-05-18
-
-### @sg650
-- [80542](https://github.com/github/gh-aw/issues/80542) Pinning `runtimes.node.version` also widens the threat-detection job's firewall — 2026-12-01
-
-### @strawgate
-- [51723](https://github.com/github/gh-aw/issues/51723) Skip ripgrep apt install when rg is already available on custom runners — 2026-08-11
-
-### @sudivate
-- [88674](https://github.com/github/gh-aw/issues/88674) azure-foundry-iq connector: support Azure OIDC instead of a stored Entra access token — 2026-12-15
-
-### @theletterf
-- [75203](https://github.com/github/gh-aw/issues/75203) [step-reference] warning on engine.env that references a step from the agent job (copied into activation secret validation) — 2026-11-06
-
-### @tore-unumed
-- [60021](https://github.com/github/gh-aw/issues/60021) safe-outputs: find_repo_checkout git-scan fallback cannot see step-cloned repositories inside the container (dubious ownership); error message points at actions/checkout which fails the same way — 2026-09-23
-
-### @yskopets
-- [49424](https://github.com/github/gh-aw/issues/49424) Non-Copilot stdio/container MCP server env secrets are raw-substituted into gateway JSON config, breaking on quote/backslash characters — 2026-08-02
+All community members whose issues were resolved in GitHub Agentic Workflows.
 
 ---
 
-**Total contributors featured**: 30
+## All Contributors by Issue Count
+
+a-sjogren-accenture (2), aaronspindler (1), abbottships (3), abillingsley (2), adam-cobb (1), adamhenson (2), adamtasteslikegood (1), Adarsh1999 (1), adhikjoshi (1), aharper-srsacquiom (1), ahmadabdalla (1), ajfeldman6 (2), akkikumar72 (1), AkshatRaj00 (1), alanpeabody (1), alcastaneda (1), AlexanderWert (1), AlexDeMichieli (1), alexsiilvaa (2), alirezamirian (1), alondahari (19), alvistar (2), AmoebaChant (1), AnandhaSivam-00 (1), angelica-moreira (6), anthonyhull-ford (2), anthonymastreanvae (11), aoxiangtianyu-go (1), apenab (1), arabkin (1), arezero (6), Arithmomaniac (1), arthurfvives (8), Artur- (1), asatara (1), askpaisa (1), askpt (1), astefan (1), awoisoak (1), b-dantas (1), b2pacific (1), babaakihiro (2), bartul (1), bbonafed (23), beardofedu (1), beingminimal (1), benissimo (21), BenjaminMichaelis (2), benvillalobos (12), bienehito (1), bindsi (1), bjartenilsen (1), blavity-machine-user (1), blozano-tt (11), bmerkle (3), boydj (2), Bra1nFartz (1), BrandonLewis (1), brendanlapuma (1), bryanchen-d (25), bryanknox (1), bshore-bf (1), bxm156 (1), Calidus (9), camposbrunocampos (2), carlincherry (1), carlosflorencio (1), CatsMiaow (2), chepa92 (1), chrisfregly (2), chrizbo (7), CiscoRob (2), CKGrafico (1), ckittel (5), cknight (2), clementbolin (1), cogni-ai-ee (2), consulthys (3), Corb3nik (3), corygehr (22), corymhall (2), cristiano-turba (2), crmitchelmore (3), DaanLucas (1), dagecko (1), Daidanny008 (1), Dan-Albrecht (1), Dan-Co (2), danielmarbach (1), danielmeppiel (9), danquirk (4), darwin-gonzales (1), davep95 (1), David-Taylor-Aurora (1), davidkarlsen (1), davidRchSenacor (1), davidslater (4), dbudym-cs (1), DeagleGross (7), dessertcode (1), devantler (2), deyaaeldeen (10), dfrysinger (2), dgolombek (1), dholmes (3), dhrapson (2), DimaBir (1), DjShah99 (1), dkurepa (1), dneimke (1), DogeAmazed (1), Dongbumlee (2), doughgle (1), drehelis (4), DrPye (1), dsfaccini (14), dsibilio (4), dsolteszopyn (2), dsyme (44), duncankmckinnon (1), eaftan (3), edburns (1), edgeq (2), eedorenko (3), ekbritecore (37), elefthei (1), elika56 (1), emexelem (1), enbw-mmattes (1), envygit-bot (3), eran-medan (1), ericchansen (1), EricSoder (1), ericstj (2), Esomoire-consultancy-Company (1), Etienne-M (6), Evangelink (6), fbecar22 (3), fchareyr (1), FDevTakima (1), ferryhinardi (1), flatiron32 (2), florianbader (1), foolishsailor (1), fr4nc1sc0-r4m0n (7), funkymonkeyjam (2), G1Vh (1), GandrotulaRajesh (1), gh-antoine-brechon (4), gilles-weber-ext (1), github-actions (11), GKersten (1), glitch-ux (1), golivax (2), grahame-white (9), graphaelli (1), GregoireW (2), gregsmi (3), h-no (1), h3y6e (2), haavamoa (1), haolpku (1), HardMax71 (2), harrisoncramer (2), heaversm (1), heiskr (9), hermanho (1), holwerda (3), holymaloney (1), hpsin (1), hrishikeshathalye (1), ianreay (1), IEvangelist (14), igolaizola (3), ilja (5), Infinnerty (1), insop (1), ivancea (11), j-srodka (6), JaganGopalkrish (1), jamesadevine (4), JamesNK (5), Janik135 (1), JanKrivanek (4), Janpot (2), JanProvaznik (1), jansdhillon (4), jaroslawgajewski (47), JasonYeMSFT (2), Jasper13006 (1), jbaruch (1), jcooklin (1), jeffhandley (12), JeffreyCA (5), jeremiah-snee-openx (1), jeremymeng (1), jfomhover (1), jhamon (2), jiec-msft (1), jitran (6), JKamsker (1), jkim323 (1), jkupaMSFT (1), jochenschmich-aeberle (1), joesturge (1), johndowns (2), JohnMarsden24 (2), johnpreed (5), johnwilliams-12 (15), jonas-harmoney (3), jonathanpeppers (5), joperezr (1), JoshGreenslade (2), joshjohanning (1), joshuadavidson (1), jpelgrom (1), jrobsonchase (1), jsalmassy (1), jsoref (2), jsphstls (1), jsquire (1), jtaylorisbell (1), jtempler (1), jtracey93 (1), JTrillo (1), jwulf (1), kaovilai (4), karl-petter-sj (1), katriendg (1), kaush (1), KB1RMA (1), kbreit-insight (5), kdowswell (6), KGoovaer (1), kkruel8100 (4), Knufle (1), Krzysztof-Cieslak (1), kthompson (1), kubaflo (1), KushnirT (1), l-trotta (1), labudis (2), ladamski (1), laysa-enmacc (1), lbenie (1), lecoursen (1), lfgcampos (1), lilseyi (2), lindeberg (1), lkraav (1), lluthus (1), loganrosen (11), look (1), Louibof (1), lpcox (8), ludoviclafole (1), lukeed (1), lumaxis (1), lupinthe14th (3), lutztech-ml (1), lw396 (1), lxghtless (1), m-titov (1), maikelvdh (2), marekjagielski (6), mark-hingston (1), mason-tim (10), massirr (1), matiloti (4), mattcosta7 (1), mattfrear (1), MatthewBunker (2), MatthewLabasan-NBCU (2), MattSkala (18), MauroDruwel (4), mavam (1), maxbeizer (1), maxknv (1), mcantrell (1), mdashrraf (1), MH0386 (2), mhavelock (1), michen00 (2), microsasa (13), misrarim (1), mlinksva (1), mmatur (2), mmeeuwa (1), mnkiefer (13), molson504x (2), morriq (1), Mossaka (3), mrfelton (5), mrjf (7), MrSanchez (1), MSroczynski3 (1), mstrathman (1), mthalman (1), mur6 (1), Muradbarakat1986 (1), MureedSultan (2), mvdbos (2), mwpastore (2), myaschmitz (2), NadyaDrozdova (1), nateberkopec (1), nestele (2), neta-vega (3), Nick-VdP (6), NicoAvanzDev (3), NicolasRannou (1), niebloomj (12), nihal467 (1), Nikhil-Anand-DSG (1), NikolajBjorner (2), nmeisenzahl (1), nodecoda (1), norrietaylor (12), not-mksv (3), ns-jcavarroc (1), octatone (1), olaservo (1), oscarvalenzuelab (1), patrickmontalto (1), PaulAylward2 (1), paxw-panevo (1), pelikhan (1), peter-hendy (1), petercort (1), pethers (1), pgaskin (1), pholleran (4), Phonesis (1), pickypg (1), Pierrci (1), plengauer (1), pmalarme (1), polmichel (2), ppusateri (1), praveenkuttappan (1), prinsloopieter (1), prpercival (2), PureWeen (10), pvds (2), qwert666 (1), r-garcia-de-oliveira (2), rabeckett (2), rabo-unumed (4), racedale (1), radiantspace (3), rafael-unloan (1), rbstp (5), rdoume (1), reggie-k (4), reiinoldo (1), remypanicker (1), rhardouin (4), ricohomewood (3), rmarinho (1), robertdewilde-dev (1), robinmam (1), romainh-betclic (3), rspurgeon (4), Rubyj (3), ruokun-niu (1), ryckmansm (2), sabbasi3 (3), SadriG91 (2), salekseev (3), salmanmkc (1), samuelkahessay (30), samus-aran (1), samvaity (1), SanthoshNandha (2), sbodapati-gfm (1), seangibeault (4), sebastianbiallas (1), seesharprun (9), sergei-matheson (1), sg650 (17), shaeck (1), shawnHartsell (1), Shazwazza (2), shbernal (2), shea-parkes (1), shiran-gutsy (1), sholub-dev (1), shubhamtanwar23 (3), sigh71 (4), SivaKesava1 (7), siyo-rms (1), soarkit (3), srgibbs99 (6), ssulei7 (1), stacktick (1), stefankrzyz (1), steliosfran (3), stephen2002119 (1), stephlocke (1), straub (6), strawgate (48), sudivate (15), suffianhamzah (1), susmahad (4), swimmesberger (1), syarihu (2), szabta89 (3), tadelesh (1), talk2MeGooseman (1), Tarekchehahde (3), tbrandenburg (1), ternarybits (1), tgrace-vl (1), thatapplefreak (1), theletterf (30), Thetanner (1), thi-feonir (1), ThomasStarkInc (1), timdittler (3), timjansenortec (3), tinytelly (1), tobio (1), tomasmed (1), tomforsell525 (1), tore-unumed (17), trask (4), tsm-harmoney (6), tsotnikov (1), tspascoal (2), tvu4-wowcorp (1), tylersmalley (1), ujjwalD16 (1), UncleBats (2), v1v (9), vchatela (1), verkyyi (2), veverkap (3), ViktorHofer (3), virenpepper (1), vishalagrawal-jisr (2), vrumiantsev (1), whoschek (1), WilliamBerryiii (5), williammartin (2), wizardofosmium (1), wolfgangcolsman (1), wtgodbe (4), xirzec (1), xpepper (2), yaananth (1), yldgio (1), YoavLax (1), yosuakoeswandy (1), Yoyokrazy (3), yskopets (53), YuliiaKovalova (1), zarenner (5), ZhouZihan37 (2), zkoppert (2)
+
+---
+
+**Total contributors featured**: 461
