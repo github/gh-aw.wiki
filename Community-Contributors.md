@@ -1,15 +1,157 @@
 # Community Contributors
 
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 All community members whose issues were resolved in GitHub Agentic Workflows.
 
 ---
 
-## All Contributors by Issue Count
+## @a-sjogren-accenture
+- [#56618](https://github.com/github/gh-aw/issues/56618) gh-aw workshop docs incorrect — 2026-08-30
 
-a-sjogren-accenture (2), aaronspindler (1), abbottships (3), abillingsley (2), adam-cobb (1), adamhenson (2), adamtasteslikegood (1), Adarsh1999 (1), adhikjoshi (1), aharper-srsacquiom (1), ahmadabdalla (1), ajfeldman6 (2), akkikumar72 (1), AkshatRaj00 (1), alanpeabody (1), alcastaneda (1), AlexanderWert (1), AlexDeMichieli (1), alexsiilvaa (2), alirezamirian (1), alondahari (19), alvistar (2), AmoebaChant (1), AnandhaSivam-00 (1), angelica-moreira (6), anthonyhull-ford (2), anthonymastreanvae (11), aoxiangtianyu-go (1), apenab (1), arabkin (1), arezero (6), Arithmomaniac (1), arthurfvives (8), Artur- (1), asatara (1), askpaisa (1), askpt (1), astefan (1), awoisoak (1), b-dantas (1), b2pacific (1), babaakihiro (2), bartul (1), bbonafed (23), beardofedu (1), beingminimal (1), benissimo (21), BenjaminMichaelis (2), benvillalobos (12), bienehito (1), bindsi (1), bjartenilsen (1), blavity-machine-user (1), blozano-tt (11), bmerkle (3), boydj (2), Bra1nFartz (1), BrandonLewis (1), brendanlapuma (1), bryanchen-d (25), bryanknox (1), bshore-bf (1), bxm156 (1), Calidus (9), camposbrunocampos (2), carlincherry (1), carlosflorencio (1), CatsMiaow (2), chepa92 (1), chrisfregly (2), chrizbo (7), CiscoRob (2), CKGrafico (1), ckittel (5), cknight (2), clementbolin (1), cogni-ai-ee (2), consulthys (3), Corb3nik (3), corygehr (22), corymhall (2), cristiano-turba (2), crmitchelmore (3), DaanLucas (1), dagecko (1), Daidanny008 (1), Dan-Albrecht (1), Dan-Co (2), danielmarbach (1), danielmeppiel (9), danquirk (4), darwin-gonzales (1), davep95 (1), David-Taylor-Aurora (1), davidkarlsen (1), davidRchSenacor (1), davidslater (4), dbudym-cs (1), DeagleGross (7), dessertcode (1), devantler (2), deyaaeldeen (10), dfrysinger (2), dgolombek (1), dholmes (3), dhrapson (2), DimaBir (1), DjShah99 (1), dkurepa (1), dneimke (1), DogeAmazed (1), Dongbumlee (2), doughgle (1), drehelis (4), DrPye (1), dsfaccini (14), dsibilio (4), dsolteszopyn (2), dsyme (44), duncankmckinnon (1), eaftan (3), edburns (1), edgeq (2), eedorenko (3), ekbritecore (37), elefthei (1), elika56 (1), emexelem (1), enbw-mmattes (1), envygit-bot (3), eran-medan (1), ericchansen (1), EricSoder (1), ericstj (2), Esomoire-consultancy-Company (1), Etienne-M (6), Evangelink (6), fbecar22 (3), fchareyr (1), FDevTakima (1), ferryhinardi (1), flatiron32 (2), florianbader (1), foolishsailor (1), fr4nc1sc0-r4m0n (7), funkymonkeyjam (2), G1Vh (1), GandrotulaRajesh (1), gh-antoine-brechon (4), gilles-weber-ext (1), github-actions (11), GKersten (1), glitch-ux (1), golivax (2), grahame-white (9), graphaelli (1), GregoireW (2), gregsmi (3), h-no (1), h3y6e (2), haavamoa (1), haolpku (1), HardMax71 (2), harrisoncramer (2), heaversm (1), heiskr (9), hermanho (1), holwerda (3), holymaloney (1), hpsin (1), hrishikeshathalye (1), ianreay (1), IEvangelist (14), igolaizola (3), ilja (5), Infinnerty (1), insop (1), ivancea (11), j-srodka (6), JaganGopalkrish (1), jamesadevine (4), JamesNK (5), Janik135 (1), JanKrivanek (4), Janpot (2), JanProvaznik (1), jansdhillon (4), jaroslawgajewski (47), JasonYeMSFT (2), Jasper13006 (1), jbaruch (1), jcooklin (1), jeffhandley (12), JeffreyCA (5), jeremiah-snee-openx (1), jeremymeng (1), jfomhover (1), jhamon (2), jiec-msft (1), jitran (6), JKamsker (1), jkim323 (1), jkupaMSFT (1), jochenschmich-aeberle (1), joesturge (1), johndowns (2), JohnMarsden24 (2), johnpreed (5), johnwilliams-12 (15), jonas-harmoney (3), jonathanpeppers (5), joperezr (1), JoshGreenslade (2), joshjohanning (1), joshuadavidson (1), jpelgrom (1), jrobsonchase (1), jsalmassy (1), jsoref (2), jsphstls (1), jsquire (1), jtaylorisbell (1), jtempler (1), jtracey93 (1), JTrillo (1), jwulf (1), kaovilai (4), karl-petter-sj (1), katriendg (1), kaush (1), KB1RMA (1), kbreit-insight (5), kdowswell (6), KGoovaer (1), kkruel8100 (4), Knufle (1), Krzysztof-Cieslak (1), kthompson (1), kubaflo (1), KushnirT (1), l-trotta (1), labudis (2), ladamski (1), laysa-enmacc (1), lbenie (1), lecoursen (1), lfgcampos (1), lilseyi (2), lindeberg (1), lkraav (1), lluthus (1), loganrosen (11), look (1), Louibof (1), lpcox (8), ludoviclafole (1), lukeed (1), lumaxis (1), lupinthe14th (3), lutztech-ml (1), lw396 (1), lxghtless (1), m-titov (1), maikelvdh (2), marekjagielski (6), mark-hingston (1), mason-tim (10), massirr (1), matiloti (4), mattcosta7 (1), mattfrear (1), MatthewBunker (2), MatthewLabasan-NBCU (2), MattSkala (18), MauroDruwel (4), mavam (1), maxbeizer (1), maxknv (1), mcantrell (1), mdashrraf (1), MH0386 (2), mhavelock (1), michen00 (2), microsasa (13), misrarim (1), mlinksva (1), mmatur (2), mmeeuwa (1), mnkiefer (13), molson504x (2), morriq (1), Mossaka (3), mrfelton (5), mrjf (7), MrSanchez (1), MSroczynski3 (1), mstrathman (1), mthalman (1), mur6 (1), Muradbarakat1986 (1), MureedSultan (2), mvdbos (2), mwpastore (2), myaschmitz (2), NadyaDrozdova (1), nateberkopec (1), nestele (2), neta-vega (3), Nick-VdP (6), NicoAvanzDev (3), NicolasRannou (1), niebloomj (12), nihal467 (1), Nikhil-Anand-DSG (1), NikolajBjorner (2), nmeisenzahl (1), nodecoda (1), norrietaylor (12), not-mksv (3), ns-jcavarroc (1), octatone (1), olaservo (1), oscarvalenzuelab (1), patrickmontalto (1), PaulAylward2 (1), paxw-panevo (1), pelikhan (1), peter-hendy (1), petercort (1), pethers (1), pgaskin (1), pholleran (4), Phonesis (1), pickypg (1), Pierrci (1), plengauer (1), pmalarme (1), polmichel (2), ppusateri (1), praveenkuttappan (1), prinsloopieter (1), prpercival (2), PureWeen (10), pvds (2), qwert666 (1), r-garcia-de-oliveira (2), rabeckett (2), rabo-unumed (4), racedale (1), radiantspace (3), rafael-unloan (1), rbstp (5), rdoume (1), reggie-k (4), reiinoldo (1), remypanicker (1), rhardouin (4), ricohomewood (3), rmarinho (1), robertdewilde-dev (1), robinmam (1), romainh-betclic (3), rspurgeon (4), Rubyj (3), ruokun-niu (1), ryckmansm (2), sabbasi3 (3), SadriG91 (2), salekseev (3), salmanmkc (1), samuelkahessay (30), samus-aran (1), samvaity (1), SanthoshNandha (2), sbodapati-gfm (1), seangibeault (4), sebastianbiallas (1), seesharprun (9), sergei-matheson (1), sg650 (17), shaeck (1), shawnHartsell (1), Shazwazza (2), shbernal (2), shea-parkes (1), shiran-gutsy (1), sholub-dev (1), shubhamtanwar23 (3), sigh71 (4), SivaKesava1 (7), siyo-rms (1), soarkit (3), srgibbs99 (6), ssulei7 (1), stacktick (1), stefankrzyz (1), steliosfran (3), stephen2002119 (1), stephlocke (1), straub (6), strawgate (48), sudivate (15), suffianhamzah (1), susmahad (4), swimmesberger (1), syarihu (2), szabta89 (3), tadelesh (1), talk2MeGooseman (1), Tarekchehahde (3), tbrandenburg (1), ternarybits (1), tgrace-vl (1), thatapplefreak (1), theletterf (30), Thetanner (1), thi-feonir (1), ThomasStarkInc (1), timdittler (3), timjansenortec (3), tinytelly (1), tobio (1), tomasmed (1), tomforsell525 (1), tore-unumed (17), trask (4), tsm-harmoney (6), tsotnikov (1), tspascoal (2), tvu4-wowcorp (1), tylersmalley (1), ujjwalD16 (1), UncleBats (2), v1v (9), vchatela (1), verkyyi (2), veverkap (3), ViktorHofer (3), virenpepper (1), vishalagrawal-jisr (2), vrumiantsev (1), whoschek (1), WilliamBerryiii (5), williammartin (2), wizardofosmium (1), wolfgangcolsman (1), wtgodbe (4), xirzec (1), xpepper (2), yaananth (1), yldgio (1), YoavLax (1), yosuakoeswandy (1), Yoyokrazy (3), yskopets (53), YuliiaKovalova (1), zarenner (5), ZhouZihan37 (2), zkoppert (2)
+## @aaronspindler
+- [#18714](https://github.com/github/gh-aw/issues/18714) MCP gateway /close teardown fails with invalid API key (gateway-api-key output quoted) — 2026-03-01
 
----
+## @abbottships
+- [#63416](https://github.com/github/gh-aw/issues/63416) push_repo_memory retry never refreshes its base: git ls-remote origin runs without credentials — 2026-09-25
 
-**Total contributors featured**: 461
+## @abillingsley
+- [#23736](https://github.com/github/gh-aw/issues/23736) Make `create-pull-request` auto-close issue behavior configurable — 2026-03-31
+
+## @abmantis
+- [#89502](https://github.com/github/gh-aw/issues/89502) Daily AIC guardrail rejects `workflow_run` snapshots and misses snapshots behind skipped runs — 2026-12-17
+
+## @adam-cobb
+- [#18295](https://github.com/github/gh-aw/issues/18295) MCP tool calling loop issues — 2026-03-13
+
+## @adamhenson
+- [#25345](https://github.com/github/gh-aw/issues/25345) compiled lock files hardcode github.token in Configure Git credentials steps -- breaks in sandboxed runners — 2026-04-10
+
+## @adamtasteslikegood
+- [#48751](https://github.com/github/gh-aw/issues/48751) Gemini engine: MCP gateway addressed as localhost:8080 is denied by the egress firewall (60+ TCP_DENIED per run) — 2026-07-29
+
+## @Adarsh1999
+- [#70273](https://github.com/github/gh-aw/issues/70273) Setup-only dependency upgrades pass activation but fail safe outputs: GH_AW_JOB_CHECK_RUN_ID — 2026-10-20
+
+## @adhikjoshi
+- [#18781](https://github.com/github/gh-aw/issues/18781) Add ModelsLab Engine for Multi-Modal AI Generation Support — 2026-03-09
+
+## @aharper-srsacquiom
+- [#63469](https://github.com/github/gh-aw/issues/63469) Activation job builds the agent prompt from PR-head content before base-branch restore runs, for pull_request-triggered workflows — 2026-09-26
+
+## @ahmadabdalla
+- [#27473](https://github.com/github/gh-aw/issues/27473) `list_commits` on a feature branch: my own commits get filtered out — 2026-04-22
+
+## @ajfeldman6
+- [#72489](https://github.com/github/gh-aw/issues/72489) Copilot CLI agent step fails with "Cannot find module '/gh-aw/actions/copilot_driver.cjs'" inside chroot sandbox — 2026-10-29
+
+## @akkikumar72
+- [#59992](https://github.com/github/gh-aw/issues/59992) zizmor github-env false positive on the generated "Set runtime paths" step — 2026-09-11
+
+## @AkshatRaj00
+- [#34302](https://github.com/github/gh-aw/issues/34302) Bug: `IsCompatible` returns `true` for two invalid/unparseable semver strings — 2026-05-23
+
+## @alanpeabody
+- [#44103](https://github.com/github/gh-aw/issues/44103) [bug] runtimes.elixir exposes mix but not erl inside AWF sandbox — 2026-07-09
+
+## @alcastaneda
+- [#43042](https://github.com/github/gh-aw/issues/43042) Make Copilot/Claude harness retry count and backoff cap configurable (transient API outages) — 2026-07-04
+
+## @AlexanderWert
+- [#18703](https://github.com/github/gh-aw/issues/18703) safeoutputs-push_to_pull_request_branch fails on fetch — 2026-03-05
+
+## @AlexDeMichieli
+- [#26645](https://github.com/github/gh-aw/issues/26645) environment: frontmatter does not propagate to activation job — environment-level secrets fail validation — 2026-04-16
+
+## @alexsiilvaa
+- [#20781](https://github.com/github/gh-aw/issues/20781) Issue #20664 still unresolved in v0.58.0: target-repo remains unsupported in safe-outputs.submit-pull-request-review — 2026-03-13
+
+## @alirezamirian
+- [#62971](https://github.com/github/gh-aw/issues/62971) threat-detection job's AWF sandbox images ignore `sandbox.agent.images` / `container_pins` (always resolve to `ghcr.io`) — 2026-09-23
+
+## @alondahari
+- [#73054](https://github.com/github/gh-aw/issues/73054) Send duplicate issue ID with close-issue intents — 2026-11-04
+
+## @alvistar
+- [#49952](https://github.com/github/gh-aw/issues/49952) Daily AI Credits guardrail permanently fails open under org-level required workflows — 2026-08-03
+
+## @AmoebaChant
+- [#17975](https://github.com/github/gh-aw/issues/17975) Code Simplification agent silently fails to create PRs when the repo stores line endings as CRLF — 2026-02-24
+
+## @AnandhaSivam-00
+- [#58445](https://github.com/github/gh-aw/issues/58445) Gemini CLI fails with `Invalid auth method selected` (exit code 41) — 2026-10-07
+
+## @angelica-moreira
+- [#78593](https://github.com/github/gh-aw/issues/78593) docs: stabilise the cracktro talk tests — 2026-11-17
+
+## @anthonyhull-ford
+- [#70267](https://github.com/github/gh-aw/issues/70267) allowed-repos as a single repository string compiles, but gh-proxy rejects the policy at start-up — 2026-10-22
+
+## @anthonymastreanvae
+- [#41043](https://github.com/github/gh-aw/issues/41043) engine: copilot never discovers APM-delivered skills (.agents/skills/) — supported, or inline-only? — 2026-06-27
+
+## @aoxiangtianyu-go
+- [#39479](https://github.com/github/gh-aw/issues/39479) Treat `CAPIError: 429 429 quota exceeded` as non-retryable in `copilot_harness.cjs` — 2026-06-16
+
+## @apenab
+- [#25626](https://github.com/github/gh-aw/issues/25626) MCP servers blocked by policy on GHE — unable to find "MCP servers in Copilot" policy setting — 2026-04-11
+
+## @arabkin
+- [#46807](https://github.com/github/gh-aw/issues/46807) cache-memory: update_cache_memory (+ conclusion AIC cache) save fails "token has no writable scopes" — job lacks actions: write — 2026-07-21
+
+## @arezero
+- [#20515](https://github.com/github/gh-aw/issues/20515) (Feature Request): `allowed-files` is an allowlist, not an "additionally allow" list — undocumented and counterintuitive — 2026-03-12
+
+## @Arithmomaniac
+- [#30106](https://github.com/github/gh-aw/issues/30106) Allow enabling web_search in Azure DevOps repositories — 2026-09-23
+
+## @arthurfvives
+- [#35682](https://github.com/github/gh-aw/issues/35682) `gh aw add` fails to parse valid workflow path when repository name contains multiple hyphens — 2026-06-08
+
+## @Artur-
+- [#39532](https://github.com/github/gh-aw/issues/39532) Injection warnings from Sonar in generated maintenance workflow — 2026-06-16
+
+## @asatara
+- [#54371](https://github.com/github/gh-aw/issues/54371) Artifact ZIP downloads always fail under sandbox: agent: awf with restricted network.allowed (cli-proxy egress vs. mcpg redirect passthrough) — 2026-08-27
+
+## @askpaisa
+- [#29240](https://github.com/github/gh-aw/issues/29240) Can GitHub Copilot Agent (Jira integration) use a branch specified in the Jira issue description? — 2026-05-16
+
+## @askpt
+- [#17763](https://github.com/github/gh-aw/issues/17763) Unable to use ci-coach — 2026-02-22
+
+## @astefan
+- [#41024](https://github.com/github/gh-aw/issues/41024) `gh aw` still hangs at startup under Windows ConPTY (Cursor integrated terminal) on v0.80.9 — PR #37823 guard doesn't cover live pseudo-consoles — 2026-06-23
+
+## @awoisoak
+- [#50217](https://github.com/github/gh-aw/issues/50217) [ARC/DinD] create_pull_request fails with "No patch file found" — 2026-08-05
+
+## @b-dantas
+- [#53204](https://github.com/github/gh-aw/issues/53204) Support github-app permissions in source frontmatter for secret-scanning-alerts (avoid lock-only workaround) — 2026-08-17
+
+## @b2pacific
+- [#28720](https://github.com/github/gh-aw/issues/28720) Agentic plan: strengthen engines table wrapper coverage (#28716) — 2026-04-28
+
+## @babaakihiro
+- [#45591](https://github.com/github/gh-aw/issues/45591) Bug: `gh aw` activation hash check still fails for symlinked imports even after #43897 fix — 2026-07-15
+
+## @bartul
+- [#29499](https://github.com/github/gh-aw/issues/29499) `Upload activation artifact` step missing `include-hidden-files: true` — silently drops `.claude`/`.github` from activation snapshot — 2026-05-01
+
+## @bbonafed
+- [#29174](https://github.com/github/gh-aw/issues/29174) Feature: allow expression inputs for safe-output list constraints — 2026-04-30
+
+## @beardofedu
+- [#18723](https://github.com/github/gh-aw/issues/18723) Feature Request: Option to suppress "Generated by..." text — 2026-03-01
+
+## @beingminimal
+- [#66713](https://github.com/github/gh-aw/issues/66713) feat: add first-class support for agy CLI (Google Antigravity) & update gemini CLI docs — 2026-10-12
+
+## @benissimo
+- [#85912](https://github.com/github/gh-aw/issues/85912) Threat detection (Claude) records no verdict when the model runs any other Bash command first, and safe outputs are still published — 2026-12-15
+
+## @BenjaminMichaelis
+- [#76961](https://github.com/github/gh-aw/issues/76961) Copilot auto model resolves to gpt-6-luna-decisions, then fails with unsupported reasoning.effort "medium" — 2026-11-20
+
+## @benvillalobos
+- [#25717](https://github.com/github/gh-aw/issues/25717) `inputs.*` expressions in prompt body not resolved when called via `workflow_call` — 2026-04-11
