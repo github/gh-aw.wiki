@@ -33,3 +33,4 @@
 - 2026-11-16 | sub-issue-closer
 - 2026-11-30 | daily-go-test-parallelizer
 - 2026-12-14 | pr-projections
+- 2026-12-21 | duplicate-code-detector
