@@ -41,6 +41,9 @@ This page tracks all 469 community contributors with resolved issues across the 
 ## @benissimo (21)
 - [#85912](https://github.com/github/gh-aw/issues/85912) Threat detection (Claude) records no verdict when the model runs any other Bash command first, and safe outputs are still published — 2026-12-08
 
+## @basher83 (1)
+- [#92139](https://github.com/github/gh-aw/issues/92139) App token mint failure is still not reported: hardcoded /opt/gh-aw/prompts path, and reaction-comment step has no fallback token (follow-up to #73075) — 2026-12-24 — direct issue
+
 ## @alondahari (19)
 - [#73054](https://github.com/github/gh-aw/issues/73054) Send duplicate issue ID with close-issue intents — 2026-10-29
 
@@ -142,3 +145,6 @@ This page tracks all 469 community contributors with resolved issues across the 
 
 ## @wvanvliemberge (5)
 - [#71078](https://github.com/github/gh-aw/issues/71078) `gh aw audit` times out for large repo with many PRs — 2026-10-24
+
+## @raimondasl (1)
+- [#91536](https://github.com/github/gh-aw/issues/91536) Extend gh aw audit to recover dependency failure evidence for npm, uv, and NuGet — 2026-12-24 — direct issue
